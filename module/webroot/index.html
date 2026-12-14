@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self';style-src 'unsafe-inline';connect-src 'none'">
+<title>耳机诊断</title>
+<style>
+:root{color-scheme:light dark;--bg:#f2f5f9;--card:white;--fg:#182437;--hint:#617089;--line:#e9edf4;--accent:#1564d9;--ok:#008576;--warn:#995800;--bad:#c03643}
+@media(prefers-color-scheme:dark){:root{--bg:#101115;--card:#1b1e25;--fg:#f1f5fc;--hint:#a1aec1;--line:#2c323c;--accent:#89b6ff;--ok:#54dab8;--warn:#ffca7a;--bad:#ff878c}}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--fg);font:15px/1.55 system-ui;margin:auto;max-width:740px;padding:32px 16px 54px;overflow-wrap:anywhere}
+header,section>div,.row,label{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1,h2,p{margin:0}h1{font-size:29px;letter-spacing:1px}h2,label{font-size:17px;font-weight:650}small,p{color:var(--hint);font-size:13px}small{letter-spacing:1px}
+section{background:var(--card);border-radius:22px;padding:18px;margin-top:16px}button,input{font:inherit;accent-color:var(--accent)}button{border:0;border-radius:18px;background:var(--bg);color:var(--accent);padding:9px 15px;font-weight:600}button:active{opacity:.6}button:disabled{opacity:.5}
+.row{padding:11px 0;border-bottom:1px solid var(--line);font-size:14px;align-items:baseline}.row b{flex:none;font-weight:500}.row span{text-align:right}.ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}.info{color:var(--hint)}
+#panel{margin-top:15px;width:100%}#save{appearance:none;width:48px;height:28px;background:#858e9e;border-radius:24px;padding:3px;margin:0}#save:checked{background:var(--ok)}#save:before{display:block;content:"";width:22px;height:22px;border-radius:50%;background:white}#save:checked:before{transform:translateX(20px)}p{margin-top:9px}#msg{color:var(--accent);white-space:pre-wrap}pre{white-space:pre-wrap;overflow:auto;max-height:54vh;background:#111824;color:#dbebff;padding:14px;border-radius:14px;font:12px/1.6 monospace;user-select:text;margin-bottom:0}#filter{width:100%;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--fg);padding:10px;margin-top:12px}
+dialog{background:var(--bg);color:inherit;border:0;border-radius:22px;max-width:85vw}dialog::backdrop{background:#0008}dialog form{display:flex;gap:8px;margin-top:16px}
+section{margin-top:13px;padding:17px;border:1px solid var(--line)}
+section>div{flex-wrap:wrap;gap:6px}
+button{min-height:44px;border-radius:14px}
+.action>button,.choice button{width:100%;margin-top:13px}
+.action p{margin-top:6px;line-height:1.65}
+.action button{background:color-mix(in srgb,var(--accent) 11%,var(--card))}
+#prepare{background:color-mix(in srgb,var(--warn) 12%,var(--card));color:var(--warn)}
+.badge{font-size:12px;letter-spacing:0;font-weight:550}
+.choice{border-top:1px solid var(--line);margin-top:14px;padding-top:13px}
+.choice h3{font-size:15px;margin:0;font-weight:600}
+.choice button{margin-top:8px}
+.feedback:not(:empty),#routeHelp:not(:empty){color:var(--accent);padding:9px 12px;background:var(--bg);border-radius:12px;margin-top:10px;white-space:pre-wrap}
+p:empty{display:none}
+.row b{max-width:44%}
+dialog{background:var(--card);color:var(--fg);padding:20px}
+dialog form{flex-wrap:wrap}dialog button{flex:1 0 auto}
+#refresh{font-size:12px;letter-spacing:0}
+#refresh:before{content:"";display:inline-block;background:var(--ok);height:7px;width:7px;border-radius:50%;margin-right:6px}
+
+body{padding-top:calc(22px + env(safe-area-inset-top));padding-bottom:calc(112px + env(safe-area-inset-bottom))}
+[hidden]{display:none!important}
+nav{position:fixed;z-index:5;bottom:0;left:0;right:0;max-width:740px;margin:auto;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1.35fr 1fr;padding:7px 8px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -4px 20px #08173009}
+nav button{display:grid;justify-items:center;gap:3px;padding:5px 0;font-weight:500;color:var(--hint);background:none;font-size:12px;line-height:1.45}
+nav svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav [aria-current]{color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent);font-weight:650}
+h1{font-size:25px}
+#raw{max-height:48vh}
+#summary{font-variant-numeric:tabular-nums}
+
+html,body{overflow:hidden;overscroll-behavior-x:none}
+body{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden;padding:calc(14px + env(safe-area-inset-top)) 0 0}
+header,#summary{margin-inline:16px}
+#summary{margin-bottom:4px}
+main{display:flex;flex:1;min-height:0;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:none;scrollbar-width:none}
+main::-webkit-scrollbar{display:none}
+main>div{flex:0 0 100%;min-width:0;height:100%;padding:0 16px 28px;overflow-y:auto;overflow-x:hidden;scroll-snap-align:start;overscroll-behavior-y:contain;contain:layout paint;overflow-anchor:none}
+nav{position:relative;flex:none;width:100%;margin:0}
+nav button{touch-action:manipulation;transition:background-color .18s,color .18s}
+nav svg{transition:transform .2s ease}
+nav [aria-current] svg{transform:translateY(-1px) scale(1.07)}
+#raw{overflow-wrap:anywhere;overflow-x:hidden;contain:layout paint;overflow-anchor:none}
+@media(prefers-reduced-motion:reduce){nav button,nav svg{transition:none}}
+.choice.selected{outline:2px solid var(--ok);outline-offset:-2px;border-radius:16px;padding:14px}
+.choice.selected button{color:var(--ok)}
+.choice.selected button::before{content:"✓ 已选 · "}
+p.selection{color:var(--ok);font-size:14px;font-weight:600}
+</style>
+<header><div><small>vivo / iQOO · KSU 0.2.33</small><h1 id="title">运行状态</h1></div><small id="refresh">自动刷新中</small></header>
+<p id="summary" role="status">正在读取模块状态…</p>
+<main><div id="statusPage"><section><h2>模块与耳机</h2><article id="rows"></article></section>
+<section class="action"><h2>耳机控制</h2>
+<p id="panelHelp">蓝牙设置里找不到「耳机功能」时，从这里进入原版控制页。此入口不提供系统编码切换。</p>
+<button id="panel" aria-describedby="panelHelp">打开耳机设置</button></section>
+</div><div id="lc3Page" inert><section class="action"><div><h2>耳机已连接但没声音</h2><small class="badge ok">无需重启蓝牙</small></div>
+<p id="reconnectHelp">恢复 LE 媒体输出，断开时尝试重新连接。后台执行，不跳转系统设置。</p>
+<p id="routeHelp"></p><button id="reconnect" aria-describedby="reconnectHelp routeHelp" disabled>恢复 LE 输出 / 重新连接</button></section>
+<section class="action"><div><h2>配对后找不到 LC3</h2><small id="prepareState" class="badge warn">检查中</small></div>
+<p id="prepareHelp">系统缺少 ASCS 或 PACS 时，先打开蓝牙设置，等「耳机实读」显示支持 LC3。确认后将备份配置、补齐服务并尝试切换。</p>
+<button disabled id="prepare" aria-describedby="prepareHelp">补齐服务并切换至 LC3</button></section>
+<dialog id="warning" aria-labelledby="warnTitle"><h2 id="warnTitle">重启蓝牙并切换？</h2><p>所有蓝牙设备会短暂断开，音乐会暂停。部分机型可能丢失配对。</p><form method="dialog"><button value="cancel">取消</button><button value="apply">重启蓝牙并切换</button></form></dialog>
+<section class="action"><div><h2>LC3 媒体偏好</h2><small class="badge warn">设置后手动关开蓝牙</small></div>
+<p class="selection" id="mediaState">正在读取偏好…</p><p>影响本次开机期间的所有 LE 耳机。实际码率以播放时的运行状态为准。</p>
+<article class="choice"><h3>系统默认</h3><p id="normalHelp">撤销模块的码率和帧长偏好，由系统与耳机协商。</p><button id="normal" aria-describedby="normalHelp">恢复系统默认</button></article>
+<article class="choice"><h3>音质优先</h3><p id="highHelp">优先使用 10 ms 帧长，适合听音乐。</p><button id="high" aria-describedby="highHelp">选择 124 kbps / 耳</button></article>
+<article class="choice"><h3>短帧优先 · 实验性</h3><p id="lowHelp">优先使用 7.5 ms 帧长。尚未实测游戏延迟。</p><button id="low" aria-describedby="lowHelp">选择 80 kbps / 耳</button></article></section>
+<section class="action"><h2>关盒保护</h2><p class="selection" id="guardState">正在读取保护状态…</p>
+<article class="choice"><p id="onHelp">减少关盒后系统删除配对的情况。需蓝牙组件兼容，且只配置一副 LE 耳机。检测到耳机链路后自动唤起回连监听。</p><button id="case_on" aria-describedby="onHelp">开启关盒保护</button></article>
+<article class="choice"><p id="offHelp">恢复系统原有处理方式。部分机型关盒后可能丢失配对。</p><button id="case_off" aria-describedby="offHelp">停止关盒保护</button></article></section>
+</div><div id="logsPage" inert><section><label>保存日志<input type="checkbox" role="switch" id="save" disabled></label><p>默认按小时轮换 12 个文件，每份最多 1 MiB。开启后归档现有和新增日志，约 64 MiB 自动停存。关闭不会清除已保存文件。</p><p id="path"></p><p id="msg" class="feedback" role="status"></p></section>
+<section><div><h2>原始日志</h2><button id="copy">复制可见日志</button></div><p>最近约 40 KB · 分享前请检查设备信息与地址。升级或卸载前请备份归档。</p><input id="filter" type="search" placeholder="过滤关键词，如 OriginLE、ART、error"><p id="copyMsg" role="status"></p><pre id="raw">等待读取</pre></section>
+</div></main>
+<nav aria-label="模块页面">
+<button aria-controls="statusPage" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="5"/><path d="M5 12h3l2-5 4 10 2-5h3"/></svg>运行状态</button>
+<button aria-controls="lc3Page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6M8 5v14M12 2v20M16 7v10M20 9v6"/></svg>LC3 媒体偏好</button>
+<button aria-controls="logsPage"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="4"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>日志</button>
+</nav>
+<script src="app.js"></script></html>

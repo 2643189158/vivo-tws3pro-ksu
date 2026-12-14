@@ -1,0 +1,13 @@
+# 设备端脚本由 /system/bin/sh 执行，必须保持 LF
+*.sh   text eol=lf
+*.awk  text eol=lf
+*.prop text eol=lf
+
+*.html text eol=lf
+*.js   text eol=lf
+*.md   text eol=lf
+
+*.apk  binary
+*.so   binary
+*.dex  binary
+*.zip  binary

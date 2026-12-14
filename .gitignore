@@ -1,0 +1,15 @@
+# 构建产物与二进制载荷（通过 Release 分发）
+module/payload/
+*.zip
+*.apk
+*.idsig
+*.dex
+*.so
+
+# 本地日志与临时文件
+*.log
+logs/
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

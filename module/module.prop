@@ -1,0 +1,6 @@
+id=vivotws_ksu
+name=vivo / iQOO TWS for ColorOS 17
+version=0.2.33-test
+versionCode=45
+author=local
+description=OriginOS headset controls, fast pair, audio diagnostics and KernelSU WebUI. ARM64 Android 17.
