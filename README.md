@@ -43,7 +43,7 @@
 
 - 模块把 `bridge.apk`（GAIA 协议桥）、`popup.apk`（连接动画 Activity）和 OriginOS 配套应用装成普通用户应用，并把设备协议定义 `device.dcpkg` 塞进桥接应用的数据目录。
 - 通过独立 ART hook 引擎把 `bootstrap.dex` 与 `libdexkit.so` 注入 `com.oplus.melody` 和 `com.oplus.wirelesssettings`，在这两个系统应用里接管耳机条目，转发到桥接应用。**没有注册 LSPosed 模块**，也不替换蓝牙/音频 HAL、APEX 或固件。
-- `monitor.sh` 常驻守护，负责进程存活、电量与链路回读、日志轮转；`caseguard.sh` 做进程级熔断：一分钟内同一目标最多注入三次，超限暂停，重新激活模块即重置。
+- `monitor.sh` 常驻守护：进程存活、电量与链路回读、日志轮转，并做进程级注入熔断——一分钟内同一目标最多注入三次，超限写 `guard/<进程>.blocked` 暂停，重新激活模块即清空重置。`caseguard.sh` 管的是另一件事：关盒或 LE 断连时向 `com.android.bluetooth` 注入 `libcaseguard.so`，保住已有配对不被清掉。
 - 连接动画是独立 Activity，用的是 ROM 里对应机型的开/盖素材，**不是 OriginOS 系统弹窗**。
 
 ## WebUI 诊断
@@ -65,8 +65,8 @@ module/
 ├── activate.sh          激活：铺脚本、装应用、注入目标进程、拉起守护
 ├── service.sh           开机完成后延迟激活
 ├── action.sh            管理器里点「操作」时手动激活
-├── monitor.sh           常驻守护：进程、电量/链路回读、日志
-├── caseguard.sh         注入熔断与恢复
+├── monitor.sh           常驻守护：进程、电量/链路回读、日志、注入熔断
+├── caseguard.sh         关盒/断连保护：向蓝牙服务注入 libcaseguard.so
 ├── discover.sh/.awk     目标进程与设备的发现
 ├── lc3.sh               LC3 / LE 编码相关检查
 ├── reconnect.sh         重连与连接动画触发
@@ -97,6 +97,18 @@ module/payload/
 ```
 
 然后从 `module/` 目录打包成 zip（注意保留 LF 换行，脚本用 `/system/bin/sh` 执行），结构即 zip 根目录下的 `module.prop` + 脚本 + `webroot/` + `payload/`。
+
+## 文档
+
+`docs/` 下是这套模块的研究与实现文档，全部中文：
+
+- [模块架构与注入流程](docs/模块实现/模块架构与注入流程.md) —— 从刷入到面板出现：安装、激活、守护、注入熔断、Hook 运行时、WebUI 取数，逐脚本对应到具体源码位置。
+- [GAIA 与 dcpkg 设备协议](docs/设备协议/GAIA与dcpkg设备协议.md) —— 电量、降噪、手势、测温这些功能在帧级别怎么走，设备定义包的结构与版本演进，以及哪些查询设备根本不回包。
+- [LEA 与 LC3 实测](docs/音频链路/LEA与LC3实测.md) —— LE Audio / LC3 各阶段实测到哪一步、码率与延迟的口径，以及与 aptX Adaptive 的对照。
+- [版本演进与界面迭代](docs/版本记录/版本演进与界面迭代.md) —— 两条发布线的逐版本差异、耳机面板入口与连接动画的实现取舍。
+- [vivo 双链路移植逆向成果](docs/逆向/vivo双链路移植-逆向成果.md) —— vivo / iQOO 侧 BR 与 LE 双链路的机制逆向、ColorOS 差异对照、各 codec 传输实现、私有 SPP 协议与 hook 点。
+
+逆向报告末尾「证据位置」里的 `vivo_port_research/…` 目录与 `ColorOS-BR-EDR与LE-Audio双链路共存-研究结论.md` 属于原始取证目录与文件，未随本仓库分发（体积大且含反编译产物），文中只保留路径与结论。
 
 ## 已知限制
 
