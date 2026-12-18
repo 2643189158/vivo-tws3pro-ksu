@@ -81,7 +81,7 @@ src/
 ├── popup/local/vivo/connection/  连接动画与 LE 探测 Activity
 └── native/                       ART 符号解析与 hook 引擎、twsrate
 
-docs/                             研究与实现文档（190 篇，全部随仓库分发）
+docs/                             研究与实现文档（192 个文件，全部随仓库分发）
 ├── 模块实现/ 设备协议/ 音频链路/  实现与使用说明
 ├── 版本记录/                     版本演进、当前快照、验收/ 逐版本验收单
 ├── 实机日志/                     原始日志、抓包与截图
@@ -133,7 +133,7 @@ python tools\pack.py --pair-reset pair-reset.dex --out build
 
 ## 文档
 
-`docs/` 下是这套模块的研究与实现文档，全部中文。**文字成果全部随仓库分发**（共 190 篇、约 5.7 MB），二进制成果——各版本模块安装包、全量反编译包、抓包包——走 [Releases](../../releases) 附件。
+`docs/` 下是这套模块的研究与实现文档，全部中文。**文字成果全部随仓库分发**（共 192 个文件、144 篇 Markdown，约 5.7 MB），二进制成果——各版本模块安装包、全量反编译包、抓包包——走 [Releases](../../releases) 附件。
 
 **实现与使用**
 
@@ -145,16 +145,16 @@ python tools\pack.py --pair-reset pair-reset.dex --out build
 
 **版本验收与证据**
 
-- [验收记录](docs/版本记录/验收/README.md) —— 35 篇逐版本验收单与交接文档，开头是一张「版本 → 结论（通过 / 部分通过 / 未通过 / 未验证）」总表；`0.3.x-回滚实验线/` 是已回滚的那条实验线。
+- [验收记录](docs/版本记录/验收/README.md) —— 34 篇逐版本验收单与交接文档，开头是一张「版本 → 结论（通过 / 部分通过 / 未通过 / 未验证）」总表；`0.3.x-回滚实验线/` 是已回滚的那条实验线。
 - [实机日志](docs/实机日志/README.md) —— LC3 编码、固件版本、QCC 映射、重连断链的原始日志与抓包记录，以及面板、弹窗、更新日志截图；是上面这些验收结论的底稿。
 - [工具脚本](docs/工具脚本/README.md) —— 现场用的诊断、组包、ADSP 读取脚本，附与 `tools/pack.py` 的差异说明。
 
 **逆向与协议**
 
 - [vivo 双链路移植逆向成果](docs/逆向/vivo双链路移植-逆向成果.md) —— vivo / iQOO 侧 BR 与 LE 双链路的机制逆向、ColorOS 差异对照、各 codec 传输实现、私有 SPP 协议与 hook 点。
-- [协议专章](docs/逆向/协议专章/README.md) —— 56 篇：Java 栈、native、配置策略、固件、SPP / GAIA / VSCP / VIPC 帧格式、真机帧取证与编解码落地。
-- [全量反编译](docs/逆向/全量反编译/README.md) —— 38 篇：反编译工程的组织方式与复核结论、系统适配、APK 二进制 XML 解码结果、固件版本记录与差分、A~E 五个方向的缺口闭环。
-- [双链路共存](docs/双链路共存/README.md) —— 12 篇 ColorOS 侧研究：框架层仲裁、CSIS/CSIP 取证、电量与提示音路由、OPlus 扩展层与 native 闸门，以及与 vivo 侧报告的对照结论。
+- [协议专章](docs/逆向/协议专章/README.md) —— 55 篇：Java 栈、native、配置策略、固件、SPP / GAIA / VSCP / VIPC 帧格式、真机帧取证与编解码落地。
+- [全量反编译](docs/逆向/全量反编译/README.md) —— 37 篇：反编译工程的组织方式与复核结论、系统适配、APK 二进制 XML 解码结果、固件版本记录与差分、A~E 五个方向的缺口闭环。
+- [双链路共存](docs/双链路共存/README.md) —— 11 篇 ColorOS 侧研究：框架层仲裁、CSIS/CSIP 取证、电量与提示音路由、OPlus 扩展层与 native 闸门，以及与 vivo 侧报告的对照结论。
 
 **索引**
 
