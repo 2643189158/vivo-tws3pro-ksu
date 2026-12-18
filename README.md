@@ -85,14 +85,13 @@ src/
 ├── popup/local/vivo/connection/  连接动画与 LE 探测 Activity
 └── native/                       ART 符号解析与 hook 引擎、twsrate
 
-docs/                             研究与实现文档（192 个文件，全部随仓库分发）
+docs/                             研究与实现文档（191 个文件，全部随仓库分发）
 ├── 模块实现/ 设备协议/ 音频链路/  实现与使用说明
 ├── 版本记录/                     版本演进、当前快照、验收/ 逐版本验收单
 ├── 实机日志/                     原始日志、抓包与截图
 ├── 逆向/                         主逆向报告、协议专章/、全量反编译/
 ├── 双链路共存/                   ColorOS 侧双链路研究
-├── 工具脚本/                     现场诊断与组包脚本
-└── 资料索引/                     发布资产清单
+└── 工具脚本/                     现场诊断与组包脚本
 
 tools/pack.py                     组包脚本（module/ + payload → 可刷入 zip）
 ```
@@ -139,7 +138,7 @@ python tools\pack.py --pair-reset pair-reset.dex --out build
 
 ## 文档
 
-`docs/` 下是这套模块的研究与实现文档，全部中文。**文字成果全部随仓库分发**（共 192 个文件、144 篇 Markdown，约 5.7 MB），二进制成果（全量反编译包、移植成果包、设备定义 `dcpkg`、抓包、增量 patch）走 [Releases](../../releases) 附件——但**不提供任何可刷入的模块安装包**，模块只能自己从源码构建。
+`docs/` 下是这套模块的研究与实现文档，全部中文。**文字成果全部随仓库分发**（共 191 个文件、143 篇 Markdown，约 5.7 MB），二进制成果（全量反编译包、移植成果包、设备定义 `dcpkg`、抓包、增量 patch）走 [Releases](../../releases) 附件——但**不提供任何可刷入的模块安装包**，模块只能自己从源码构建。
 
 **实现与使用**
 
@@ -162,11 +161,7 @@ python tools\pack.py --pair-reset pair-reset.dex --out build
 - [全量反编译](docs/逆向/全量反编译/README.md) —— 37 篇：反编译工程的组织方式与复核结论、系统适配、APK 二进制 XML 解码结果、固件版本记录与差分、A~E 五个方向的缺口闭环。
 - [双链路共存](docs/双链路共存/README.md) —— 11 篇 ColorOS 侧研究：框架层仲裁、CSIS/CSIP 取证、电量与提示音路由、OPlus 扩展层与 native 闸门，以及与 vivo 侧报告的对照结论。
 
-**索引**
-
-- [发布资产清单](docs/资料索引/发布资产清单.md) —— 全部二进制成果的绝对路径、大小、SHA256、重复副本判定与 Release 分组方案。
-
-原始取证目录（`vivo_port_research/`、`vivo_full_reverse/`、`coloros_dual_link_research/`）含反编译源码树、ROM 与固件镜像、APK/dex/so，体积数十 GB，按约定不进 git：其中的**文字结论**已全部导入上面的目录，**打包产物**（反编译包、移植成果包、设备定义与抓包）见 Releases 的 `archive-20261218`。各版本模块安装包既不在仓库里也不在 Release 里，它属于「自己用 `tools/pack.py` 组出来」的东西。
+原始取证目录（`vivo_port_research/`、`vivo_full_reverse/`、`coloros_dual_link_research/`）含反编译源码树、ROM 与固件镜像、APK/dex/so，体积数十 GB，按约定不进 git：其中的**文字结论**已全部导入上面的目录，**打包产物**（反编译包、移植成果包、设备定义与抓包）见 Releases 的 `archive-20261218`。各版本模块安装包既不在仓库里也不在 Release 里，它属于「自己用 `tools/pack.py` 组出来」的东西。文档中提到的 `工作区`、`原始取证` 指本地研究材料目录，未随仓库分发。
 
 ## 已知限制
 
