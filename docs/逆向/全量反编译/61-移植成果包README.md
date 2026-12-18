@@ -4,7 +4,9 @@
 
 所有代码只作为**参考实现/脚本**交付，不修改你现有的任何代码，不刷机，不写系统分区。
 
-> **可运行成品在 `07_实现模块/`**：KernelSU 模块 `vivotws_ksu 0.2.40-test` 已在一加 13（PJZ110 / ColorOS 17）真机安装运行，含可直接刷入的 zip（约 96 MB）与完整源码（HookRuntime/AudioRoute/LeReconnect/LeDiscovery/VolumeSync + native + 20 个模块脚本 + WebUI）。LE Audio/LC3 真机已连接（`mLeAudioConnectedDeviceNum: 1`、group `CODEC_CONFIGURED`），aptX-adaptive 协商带 Lossless 位（`specific3=8192`、`specific4=0x0A000000`），并实现关盒保护、电量/音量同步、GAIA SPP 桥接。详见 `07_实现模块/README_实现说明.md` 与 `00_成果总览.md`。
+> 说明：本仓库与 Release 只发布研究产出，**不提供可刷入的模块安装包**。下文提到的 `07_实现模块/` 是移植成果包内的归档目录，里面的成品 zip 仅作历史记录；要复现请按仓库 README 的「构建」自行用 `tools/pack.py` 组包、自行承担风险。
+
+> **可运行成品在 `07_实现模块/`**：KernelSU 模块 `vivotws_ksu 0.2.40-test` 已在一加 13（PJZ110 / ColorOS 17）真机安装运行，含当时的 zip（约 96 MB，归档记录，不再分发）与完整源码（HookRuntime/AudioRoute/LeReconnect/LeDiscovery/VolumeSync + native + 20 个模块脚本 + WebUI）。LE Audio/LC3 真机已连接（`mLeAudioConnectedDeviceNum: 1`、group `CODEC_CONFIGURED`），aptX-adaptive 协商带 Lossless 位（`specific3=8192`、`specific4=0x0A000000`），并实现关盒保护、电量/音量同步、GAIA SPP 桥接。详见 `07_实现模块/README_实现说明.md` 与 `00_成果总览.md`。
 
 ---
 

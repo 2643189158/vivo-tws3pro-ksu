@@ -15,7 +15,7 @@
 
 ## 已实测功能
 
-记录来自最近的实机测试，逐版本可能有细微差异，以 Release 为准。
+记录来自最近的实机测试，逐版本可能有细微差异，逐版本的结论以 [`docs/版本记录/验收/`](docs/版本记录/验收/README.md) 为准。
 
 | 功能 | 状态 |
 |---|---|
@@ -32,12 +32,16 @@
 
 ## 安装
 
-1. 从 [Releases](../../releases) 下载最新的 `vivo-iqoo-coloros17-ksu-vX-test.zip`。
-2. 在 KernelSU 管理器里刷入。
+**仓库和 Release 都不提供预编译的模块包。** 这个模块往系统进程里注入代码，刷入时还会清空全部蓝牙配对，把现成 zip 发出去让别人直接刷，风险由别人承担、出问题也没法复现——所以只发源码，要用就自己构建、自己刷。
+
+1. 按下面的[构建](#构建)备好 `module/payload/`，用 `python tools\pack.py --out build` 组出可刷入的 zip。
+2. 在 KernelSU 管理器里刷入这个 zip。
 3. 刷入过程中会要求确认：**15 秒内按一次音量减（−）**。这一步会清空手机里所有蓝牙配对记录并重启蓝牙，耳机、手表、车机都要重新配对，不可撤销。
 4. 装完直接生效，不用重启。回到系统蓝牙设置重新配对耳机，再进「耳机功能」查看面板。
 
 模块没生效时，先在 KernelSU 管理器里禁用再启用（会重置注入熔断），然后重进蓝牙设置。
+
+自己构建、自己刷入，刷坏了自己救：这条流程会改系统进程、清配对，没有回滚手段。
 
 ## 工作原理
 
@@ -131,9 +135,11 @@ Copy-Item route-dex\classes.dex module\payload\bootstrap.dex
 python tools\pack.py --pair-reset pair-reset.dex --out build
 ```
 
+`pair-reset.dex`（刷入时清配对的补丁 dex）不在仓库里，取自 Release `archive-20261218` 的同名附件。
+
 ## 文档
 
-`docs/` 下是这套模块的研究与实现文档，全部中文。**文字成果全部随仓库分发**（共 192 个文件、144 篇 Markdown，约 5.7 MB），二进制成果——各版本模块安装包、全量反编译包、抓包包——走 [Releases](../../releases) 附件。
+`docs/` 下是这套模块的研究与实现文档，全部中文。**文字成果全部随仓库分发**（共 192 个文件、144 篇 Markdown，约 5.7 MB），二进制成果（全量反编译包、移植成果包、设备定义 `dcpkg`、抓包、增量 patch）走 [Releases](../../releases) 附件——但**不提供任何可刷入的模块安装包**，模块只能自己从源码构建。
 
 **实现与使用**
 
@@ -160,7 +166,7 @@ python tools\pack.py --pair-reset pair-reset.dex --out build
 
 - [发布资产清单](docs/资料索引/发布资产清单.md) —— 全部二进制成果的绝对路径、大小、SHA256、重复副本判定与 Release 分组方案。
 
-原始取证目录（`vivo_port_research/`、`vivo_full_reverse/`、`coloros_dual_link_research/`）含反编译源码树、ROM 与固件镜像、APK/dex/so，体积数十 GB，按约定不进 git：其中的**文字结论**已全部导入上面的目录，**打包产物**见 Releases 的 `archive-20261218`。
+原始取证目录（`vivo_port_research/`、`vivo_full_reverse/`、`coloros_dual_link_research/`）含反编译源码树、ROM 与固件镜像、APK/dex/so，体积数十 GB，按约定不进 git：其中的**文字结论**已全部导入上面的目录，**打包产物**（反编译包、移植成果包、设备定义与抓包）见 Releases 的 `archive-20261218`。各版本模块安装包既不在仓库里也不在 Release 里，它属于「自己用 `tools/pack.py` 组出来」的东西。
 
 ## 已知限制
 
