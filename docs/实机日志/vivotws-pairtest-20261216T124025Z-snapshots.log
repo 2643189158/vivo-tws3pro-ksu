@@ -1,0 +1,31 @@
+# Snapshot UTC 2026-12-16T12:41:12.702317+00:00
+[bluetooth] rc=0
+  State:         ON
+Target ACL BR/EDR=Y LE=N
+  mActiveDevice: <peer>
+  === A2dpStateMachine for <peer> (Active) ===
+    mConnectionState: STATE_CONNECTED, mLastConnectionState: STATE_CONNECTING
+    mIsPlaying: true
+    mCodecConfig: {codecName:aptX-adaptive,mCodecType:16,mCodecPriority:5001,mSampleRate:0x1(44100),mBitsPerSample:0x2(24),mChannelMode:0x2(STEREO),mCodecSpecific1:0,mCodecSpecific2:0,mCodecSpecific3:8192,mCodecSpecific4:167772160}
+  mActiveDevice: <peer>
+    mConnectionState: 2
+    currentlyActiveGroupId: -1
+    mActiveAudioOutDevice: null
+  mA2dpConnectedDeviceNum: 1
+  mLeAudioConnectedDeviceNum: 0
+  Active group (gID): -1
+[media_policy] rc=0
+  5. Port ID: 86; "bt_a2dp_out"; {AUDIO_DEVICE_OUT_BLUETOOTH_A2DP, @:<peer>}
+        13. Port ID: 86; "bt_a2dp_out"; {AUDIO_DEVICE_OUT_BLUETOOTH_A2DP, @:<peer>}
+        13. Port ID: 86; "bt_a2dp_out"; {AUDIO_DEVICE_OUT_BLUETOOTH_A2DP, @:<peer>}
+        10. Port ID: 86; "bt_a2dp_out"; {AUDIO_DEVICE_OUT_BLUETOOTH_A2DP, @:<peer>}
+[software] rc=0
+PJZ110
+6620
+7739
+# Follow-up scoped observations (phone UTC+08)
+20:42:25 paired target=matches; bridge enabled/current case-guard PID/ready marker; earlier GATT-PAC verdict LC3 with services 1844 184e 1850.
+20:42:40 target ACL BR=Y LE=N; A2DP active/connected/playing; aptX-adaptive 44100 Hz 24 bit; LE count=0, active group=-1, output none.
+20:43:41 status.web age ~2s; codec aptX Adaptive 44.1 kHz; rate unknown. codec.live exact disconnected, age 228s; dsp.live not present, dsp worker inactive. An old LE fast.web expired; not used.
+20:45:13 targeted persisted Service: A2DP Y, ASCS 184e N, PACS 1850 N, CSIS 1846 N. This is not a live Java getter.
+20:45:29 final target ACL BR=Y LE=N; A2DP active/playing, aptX-adaptive 44100 Hz 24 bit; LE count=0, active group=-1, output none.

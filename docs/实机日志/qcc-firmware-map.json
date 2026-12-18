@@ -1,0 +1,2614 @@
+[
+  {
+    "name": "2.12.2.bin",
+    "sha256": "1ee048624fb970ed5cf4e1c4c61a5da29ae7c5e693dd868647640885099fb218",
+    "target": "QCC517Xx",
+    "parts": {
+      "0": [
+        "0x40",
+        16
+      ],
+      "1": [
+        "0x60",
+        304
+      ],
+      "4": [
+        "0x1a0",
+        8540
+      ],
+      "5": [
+        "0x230c",
+        591824
+      ],
+      "6": [
+        "0x92aec",
+        177608
+      ],
+      "7": [
+        "0xbe0c4",
+        727152
+      ],
+      "9": [
+        "0x16f944",
+        1497360
+      ],
+      "11": [
+        "0x2dd264",
+        131072
+      ]
+    },
+    "files": {
+      "subsys1_config1.hcf": [
+        6,
+        "0x92c00",
+        1308,
+        "b8a90128a3c684c6c1e10117305271cf9aa7ae6e17fbb6d6716d211d8e30d3ae"
+      ],
+      "subsys1_patch0_fw000031BB.hcf": [
+        6,
+        "0x9311c",
+        145884,
+        "f38f6807969e16036c1ebf162054972c2ca2815c421951d556d60a9d618fd120"
+      ],
+      "subsys3_config1.hcf": [
+        6,
+        "0xb6af8",
+        56,
+        "336f385a44ebf3051813f33c5d3cde0aa4a3323996ef1fc1ca22c8425cc95487"
+      ],
+      "subsys3_config2.hcf": [
+        6,
+        "0xb6b30",
+        144,
+        "365edb9f7ef6396585fba1d2da3e5337b5ef06e4ae8da4dba942617f1d11404c"
+      ],
+      "subsys3_patch0_fw00003914.hcf": [
+        6,
+        "0xb6bc0",
+        29844,
+        "f2119347a7d76da5024faca19920ade47be311c5f1ba56852634f842f78f50e7"
+      ],
+      "subsys7_config2.hcf": [
+        6,
+        "0xbe054",
+        46,
+        "b964c3dc2281d693bee4cf5aa82d690f65199e3583a5363442290b07f394d6db"
+      ],
+      "subsys7_config4.hcf": [
+        6,
+        "0xbe084",
+        24,
+        "b0626cc92654461bfb5a778cc7b8fb8855c1dd2ea132c3f5aa11e541c2abcfd4"
+      ],
+      "High_loudness_48k.sbc": [
+        7,
+        "0xbe5f4",
+        60138,
+        "1fb68755760dc2c0ff15b010b06677fbfa42afaf6095df0ffceccfbef9205c17"
+      ],
+      "High_loudness_all.sbc": [
+        7,
+        "0xcd0e0",
+        59592,
+        "e4de14723399d848923d2a3a41b9d124dc3bcf39009e28e680750503b00a3f76"
+      ],
+      "anc_off.sbc": [
+        7,
+        "0xdb9a8",
+        4836,
+        "f34258043525591dfd9b0549c9f56a6dd8cfcae4097d28da5786146df1c6075a"
+      ],
+      "anc_on.sbc": [
+        7,
+        "0xdcc8c",
+        5928,
+        "8932d6a2950baa7570b56a5e7d60302bf2313fa776be39b47a3c2c80239860cb"
+      ],
+      "battery_low.sbc": [
+        7,
+        "0xde3b4",
+        4602,
+        "3fde43dc8164895532faae35c7af1f690b9171d27551aa68cde5f0c025c12a5c"
+      ],
+      "button_press.sbc": [
+        7,
+        "0xdf5b0",
+        1860,
+        "2361a47d51ada418a9984904a3f030aa99bda5ae8cf65605f299f17f38c9bc74"
+      ],
+      "button_release.sbc": [
+        7,
+        "0xdfcf4",
+        1116,
+        "f8255fd9d18cd6384ffdf1b02a859f24fd4bcc7313f334f63d7954a4cbbecf1e"
+      ],
+      "connected.sbc": [
+        7,
+        "0xe0150",
+        3120,
+        "af53503d826055d1d1b8db38acf03e19e6654b47fec1dcdf7869e5873c1c72c1"
+      ],
+      "disconnected.sbc": [
+        7,
+        "0xe0d80",
+        3120,
+        "f0db4dce15c4d30f8f1091f52dd2352c74a1512b1ed6e120d9062e738bc0456c"
+      ],
+      "download_aah.edkcs": [
+        7,
+        "0xe19b0",
+        7636,
+        "08a4b1e8327c537b3fdf3f575791c9ea485f474b5a7a93546f2067b8164c08a8"
+      ],
+      "download_aanc.edkcs": [
+        7,
+        "0xe3784",
+        14128,
+        "397385ee3f633e5b744c02e15746930777ef240e9f716291021a95997b506bfb"
+      ],
+      "download_aanc2.edkcs": [
+        7,
+        "0xe6eb4",
+        12064,
+        "a8e8f3f3c707014cbb3738d73bf583c09bfe65bd938842c624a1c119ad5e0509"
+      ],
+      "download_anc_compander.edkcs": [
+        7,
+        "0xe9dd4",
+        5580,
+        "22b86a65982cf74202efe8cf5bf13d2297bea90b5cbb2bfd08978c5b06a7317c"
+      ],
+      "download_anc_hw_manager.edkcs": [
+        7,
+        "0xeb3a0",
+        11976,
+        "13df8e91c8d3cf05fddb95f7b0415b51fe355f3008560cbad3a53ed707c90358"
+      ],
+      "download_anc_tuning.edkcs": [
+        7,
+        "0xee268",
+        5220,
+        "5e6902d969efdbb4f306b062e73e321a64f63367ae0ea34efeefdd16bab57e9a"
+      ],
+      "download_aptx_adaptive_r3_decode.edkcs": [
+        7,
+        "0xef6cc",
+        37272,
+        "868d853681bd364ac36c06d9978f07ae3f0bd1137cf1486172bdcb08c66ddfe5"
+      ],
+      "download_atr_vad.edkcs": [
+        7,
+        "0xf8864",
+        5544,
+        "53caef55d31bc6a6c5045b995d55a8855dee86389eeef914262e424727a58935"
+      ],
+      "download_cvc_send.edkcs": [
+        7,
+        "0xf9e0c",
+        71020,
+        "df201c5aa174c9b3ab2fdc9dc9770679cceac55a2ddc460076a31e49265ccb42"
+      ],
+      "download_earbud_fit_test.edkcs": [
+        7,
+        "0x10b378",
+        6100,
+        "bde0fe102eb8b28525cead49b1cb1a0a6d0f9985d7947c0cfb2667f56a342e55"
+      ],
+      "download_hcgr.edkcs": [
+        7,
+        "0x10cb4c",
+        9132,
+        "592b5d34d028de197d435b927341e2bea0a7b55c5e500577a0b12ba6567b5f17"
+      ],
+      "download_lc3_decode_sco_iso.edkcs": [
+        7,
+        "0x10eef8",
+        18588,
+        "6d99d10f3f4c9df4f39715355cc51f27a29ee175d0ad0d3056ca0cb189a3c96e"
+      ],
+      "download_lc3_encode_sco_iso.edkcs": [
+        7,
+        "0x113794",
+        45608,
+        "e9f8d3866a45c99517b9234b8c5e358da411a05567b4edac358a3ff1f996bf0e"
+      ],
+      "download_noise_id.edkcs": [
+        7,
+        "0x11e9bc",
+        6964,
+        "93065fee5de20b16e2c3fd31aa6fc07e108213524e90864429fc9fcd47f62839"
+      ],
+      "download_peq.edkcs": [
+        7,
+        "0x1204f0",
+        3268,
+        "7c521fe8304e1e9748fefaba8a27cb52ba38001e34d6c04db1adde6a1b12de69"
+      ],
+      "download_splitter.edkcs": [
+        7,
+        "0x1211b4",
+        10676,
+        "1343d417261a09eeecb7354d50297b32fd47cd3cdc0c96f7bbd90b5e02366a80"
+      ],
+      "download_swbs.edkcs": [
+        7,
+        "0x123b68",
+        42076,
+        "da8236200d98dd77eab53b75202a4c55724ba84ad02fb13e2c219967c08eab3b"
+      ],
+      "download_va_graph_manager.edkcs": [
+        7,
+        "0x12dfc4",
+        2504,
+        "df09700f112524291d69b41232c818fe88ba6ea68d7fbdd3f5b3d9a84e12740f"
+      ],
+      "download_wind_noise_detect.edkcs": [
+        7,
+        "0x12e98c",
+        6332,
+        "0d54935a8a83845587fcc80291dc29d0d8c2c4282b05e80fed8e70dd056bb504"
+      ],
+      "fit_test.sbc": [
+        7,
+        "0x130248",
+        121674,
+        "3b4a0fab5752458d1f894d2827595cbecb981c98f9c673c310d15d764d52228f"
+      ],
+      "maximum_volume.sbc": [
+        7,
+        "0x14dd94",
+        4956,
+        "8564c30d89ef4c288e6d89205a54bb654da5984f44517dfe8d6973cafc3f8dda"
+      ],
+      "mute.sbc": [
+        7,
+        "0x14f0f0",
+        936,
+        "8874ed1ce3bd7141547239a03d472c9d9481357bdc536ba4d28b4df3a73d2394"
+      ],
+      "pass_through.sbc": [
+        7,
+        "0x14f498",
+        5538,
+        "14e282be6d0179d6c79f50f3d1b52a6a7a923d60ea3e1313919dab21594c0c74"
+      ],
+      "ringtone.sbc": [
+        7,
+        "0x150a3c",
+        40230,
+        "865f2f6134b1b2b0bb84974b2d43bd9b0f1e94a510e940ddc86c2702d362355f"
+      ],
+      "sbc1_adaptive_eq.sbc": [
+        7,
+        "0x15a764",
+        60680,
+        "aeb5d0fdc23e87668214b4bf6cd3512a78228bae01d2ff017ffc10ead9f5c41b"
+      ],
+      "sbc2_anc_off_oversea.sbc": [
+        7,
+        "0x16946c",
+        10080,
+        "07f332d2444b6c8069b2a8f65f322aea884654bac97b263e6bdc39378092d5eb"
+      ],
+      "sbc3_anc_on_oversea.sbc": [
+        7,
+        "0x16bbcc",
+        9024,
+        "5b83f65ae5e12b7b4bb2b781e991cfe66f208ea30dc063af0481e5cb5eab9f87"
+      ],
+      "sbc4_pass_through_oversea.sbc": [
+        7,
+        "0x16df0c",
+        6672,
+        "c76065bcb1ae533cf62d9b144116245cb8234aa4397809600f82fbad7371ed2c"
+      ]
+    },
+    "services": [
+      [
+        9,
+        "0x2dcd8c",
+        "0x1",
+        "1801"
+      ],
+      [
+        9,
+        "0x2dcda4",
+        "0x2",
+        "1800"
+      ],
+      [
+        9,
+        "0x2dcdbc",
+        "0x4",
+        "1846"
+      ],
+      [
+        9,
+        "0x2dcdd4",
+        "0x8",
+        "1850"
+      ],
+      [
+        9,
+        "0x2dcdec",
+        "0x10",
+        "184e"
+      ],
+      [
+        9,
+        "0x2dce04",
+        "0x20",
+        "1844"
+      ],
+      [
+        9,
+        "0x2dce1c",
+        "0x40",
+        "1849"
+      ],
+      [
+        9,
+        "0x2dce34",
+        "0x80",
+        "184f"
+      ],
+      [
+        9,
+        "0x2dce4c",
+        "0x100",
+        "2587db3cce704fc9935f777ab4188fd7"
+      ],
+      [
+        9,
+        "0x2dce64",
+        "0x200",
+        "184c"
+      ],
+      [
+        9,
+        "0x2dce7c",
+        "0x400",
+        "1824"
+      ],
+      [
+        9,
+        "0x2dce94",
+        "0x800",
+        "8fd0"
+      ],
+      [
+        9,
+        "0x2dceac",
+        "0x1000",
+        "1853"
+      ],
+      [
+        9,
+        "0x2dcec4",
+        "0x2000",
+        "1812"
+      ],
+      [
+        9,
+        "0x2dcedc",
+        "0x4000",
+        "180a"
+      ],
+      [
+        9,
+        "0x2dcef4",
+        "0x8000",
+        "180f"
+      ]
+    ],
+    "announcements": [
+      [
+        9,
+        "0x2d44fc",
+        "09164e1800000000000003164f18"
+      ]
+    ],
+    "refs": {
+      "BapServerUnicastInit": "0x2d45e5",
+      "BapServerGetAdvertisingData": "0x2d450a",
+      "csis_server_msg_handler": "0x2da0b4",
+      "l_lc3": "0x2b8f5a",
+      "r_lc3": "0x2b8e67",
+      "l_temper": "0x2b8f8a",
+      "l_inear": "0x2b8f93",
+      "download_lc3_decode_sco_iso.edkcs": "0x2af532"
+    }
+  },
+  {
+    "name": "2.12.6.bin",
+    "sha256": "a5be342e7a07a82128a6e5d5ec681cfb9b1a5687ccd890198c3405bce199464e",
+    "target": "QCC517Xx",
+    "parts": {
+      "0": [
+        "0x40",
+        16
+      ],
+      "1": [
+        "0x60",
+        304
+      ],
+      "4": [
+        "0x1a0",
+        8540
+      ],
+      "5": [
+        "0x230c",
+        591824
+      ],
+      "6": [
+        "0x92aec",
+        177608
+      ],
+      "7": [
+        "0xbe0c4",
+        728284
+      ],
+      "9": [
+        "0x16fdb0",
+        1500296
+      ],
+      "11": [
+        "0x2de248",
+        131072
+      ]
+    },
+    "files": {
+      "subsys1_config1.hcf": [
+        6,
+        "0x92c00",
+        1308,
+        "b8a90128a3c684c6c1e10117305271cf9aa7ae6e17fbb6d6716d211d8e30d3ae"
+      ],
+      "subsys1_patch0_fw000031BB.hcf": [
+        6,
+        "0x9311c",
+        145884,
+        "f38f6807969e16036c1ebf162054972c2ca2815c421951d556d60a9d618fd120"
+      ],
+      "subsys3_config1.hcf": [
+        6,
+        "0xb6af8",
+        56,
+        "336f385a44ebf3051813f33c5d3cde0aa4a3323996ef1fc1ca22c8425cc95487"
+      ],
+      "subsys3_config2.hcf": [
+        6,
+        "0xb6b30",
+        144,
+        "5139761ff0bb070ed438ad90e81ebe988bd593b82931a12d5082e70348c5f511"
+      ],
+      "subsys3_patch0_fw00003914.hcf": [
+        6,
+        "0xb6bc0",
+        29844,
+        "f2119347a7d76da5024faca19920ade47be311c5f1ba56852634f842f78f50e7"
+      ],
+      "subsys7_config2.hcf": [
+        6,
+        "0xbe054",
+        46,
+        "b964c3dc2281d693bee4cf5aa82d690f65199e3583a5363442290b07f394d6db"
+      ],
+      "subsys7_config4.hcf": [
+        6,
+        "0xbe084",
+        24,
+        "b0626cc92654461bfb5a778cc7b8fb8855c1dd2ea132c3f5aa11e541c2abcfd4"
+      ],
+      "High_loudness_48k.sbc": [
+        7,
+        "0xbe5f4",
+        60138,
+        "1fb68755760dc2c0ff15b010b06677fbfa42afaf6095df0ffceccfbef9205c17"
+      ],
+      "High_loudness_all.sbc": [
+        7,
+        "0xcd0e0",
+        59592,
+        "e4de14723399d848923d2a3a41b9d124dc3bcf39009e28e680750503b00a3f76"
+      ],
+      "anc_off.sbc": [
+        7,
+        "0xdb9a8",
+        4836,
+        "f34258043525591dfd9b0549c9f56a6dd8cfcae4097d28da5786146df1c6075a"
+      ],
+      "anc_on.sbc": [
+        7,
+        "0xdcc8c",
+        5928,
+        "8932d6a2950baa7570b56a5e7d60302bf2313fa776be39b47a3c2c80239860cb"
+      ],
+      "battery_low.sbc": [
+        7,
+        "0xde3b4",
+        4602,
+        "3fde43dc8164895532faae35c7af1f690b9171d27551aa68cde5f0c025c12a5c"
+      ],
+      "button_press.sbc": [
+        7,
+        "0xdf5b0",
+        1860,
+        "2361a47d51ada418a9984904a3f030aa99bda5ae8cf65605f299f17f38c9bc74"
+      ],
+      "button_release.sbc": [
+        7,
+        "0xdfcf4",
+        1116,
+        "f8255fd9d18cd6384ffdf1b02a859f24fd4bcc7313f334f63d7954a4cbbecf1e"
+      ],
+      "connected.sbc": [
+        7,
+        "0xe0150",
+        3120,
+        "af53503d826055d1d1b8db38acf03e19e6654b47fec1dcdf7869e5873c1c72c1"
+      ],
+      "disconnected.sbc": [
+        7,
+        "0xe0d80",
+        3120,
+        "f0db4dce15c4d30f8f1091f52dd2352c74a1512b1ed6e120d9062e738bc0456c"
+      ],
+      "download_aah.edkcs": [
+        7,
+        "0xe19b0",
+        7636,
+        "08a4b1e8327c537b3fdf3f575791c9ea485f474b5a7a93546f2067b8164c08a8"
+      ],
+      "download_aanc.edkcs": [
+        7,
+        "0xe3784",
+        14128,
+        "397385ee3f633e5b744c02e15746930777ef240e9f716291021a95997b506bfb"
+      ],
+      "download_aanc2.edkcs": [
+        7,
+        "0xe6eb4",
+        12064,
+        "a8e8f3f3c707014cbb3738d73bf583c09bfe65bd938842c624a1c119ad5e0509"
+      ],
+      "download_anc_compander.edkcs": [
+        7,
+        "0xe9dd4",
+        5580,
+        "22b86a65982cf74202efe8cf5bf13d2297bea90b5cbb2bfd08978c5b06a7317c"
+      ],
+      "download_anc_hw_manager.edkcs": [
+        7,
+        "0xeb3a0",
+        13108,
+        "a7c6c1a5c9b152e057c565552a2176bf32361b2f162e49a488e2f0beff18521c"
+      ],
+      "download_anc_tuning.edkcs": [
+        7,
+        "0xee6d4",
+        5220,
+        "5e6902d969efdbb4f306b062e73e321a64f63367ae0ea34efeefdd16bab57e9a"
+      ],
+      "download_aptx_adaptive_r3_decode.edkcs": [
+        7,
+        "0xefb38",
+        37272,
+        "868d853681bd364ac36c06d9978f07ae3f0bd1137cf1486172bdcb08c66ddfe5"
+      ],
+      "download_atr_vad.edkcs": [
+        7,
+        "0xf8cd0",
+        5544,
+        "53caef55d31bc6a6c5045b995d55a8855dee86389eeef914262e424727a58935"
+      ],
+      "download_cvc_send.edkcs": [
+        7,
+        "0xfa278",
+        71020,
+        "df201c5aa174c9b3ab2fdc9dc9770679cceac55a2ddc460076a31e49265ccb42"
+      ],
+      "download_earbud_fit_test.edkcs": [
+        7,
+        "0x10b7e4",
+        6100,
+        "bde0fe102eb8b28525cead49b1cb1a0a6d0f9985d7947c0cfb2667f56a342e55"
+      ],
+      "download_hcgr.edkcs": [
+        7,
+        "0x10cfb8",
+        9132,
+        "592b5d34d028de197d435b927341e2bea0a7b55c5e500577a0b12ba6567b5f17"
+      ],
+      "download_lc3_decode_sco_iso.edkcs": [
+        7,
+        "0x10f364",
+        18588,
+        "6d99d10f3f4c9df4f39715355cc51f27a29ee175d0ad0d3056ca0cb189a3c96e"
+      ],
+      "download_lc3_encode_sco_iso.edkcs": [
+        7,
+        "0x113c00",
+        45608,
+        "e9f8d3866a45c99517b9234b8c5e358da411a05567b4edac358a3ff1f996bf0e"
+      ],
+      "download_noise_id.edkcs": [
+        7,
+        "0x11ee28",
+        6964,
+        "93065fee5de20b16e2c3fd31aa6fc07e108213524e90864429fc9fcd47f62839"
+      ],
+      "download_peq.edkcs": [
+        7,
+        "0x12095c",
+        3268,
+        "7c521fe8304e1e9748fefaba8a27cb52ba38001e34d6c04db1adde6a1b12de69"
+      ],
+      "download_splitter.edkcs": [
+        7,
+        "0x121620",
+        10676,
+        "1343d417261a09eeecb7354d50297b32fd47cd3cdc0c96f7bbd90b5e02366a80"
+      ],
+      "download_swbs.edkcs": [
+        7,
+        "0x123fd4",
+        42076,
+        "da8236200d98dd77eab53b75202a4c55724ba84ad02fb13e2c219967c08eab3b"
+      ],
+      "download_va_graph_manager.edkcs": [
+        7,
+        "0x12e430",
+        2504,
+        "df09700f112524291d69b41232c818fe88ba6ea68d7fbdd3f5b3d9a84e12740f"
+      ],
+      "download_wind_noise_detect.edkcs": [
+        7,
+        "0x12edf8",
+        6332,
+        "0d54935a8a83845587fcc80291dc29d0d8c2c4282b05e80fed8e70dd056bb504"
+      ],
+      "fit_test.sbc": [
+        7,
+        "0x1306b4",
+        121674,
+        "3b4a0fab5752458d1f894d2827595cbecb981c98f9c673c310d15d764d52228f"
+      ],
+      "maximum_volume.sbc": [
+        7,
+        "0x14e200",
+        4956,
+        "8564c30d89ef4c288e6d89205a54bb654da5984f44517dfe8d6973cafc3f8dda"
+      ],
+      "mute.sbc": [
+        7,
+        "0x14f55c",
+        936,
+        "8874ed1ce3bd7141547239a03d472c9d9481357bdc536ba4d28b4df3a73d2394"
+      ],
+      "pass_through.sbc": [
+        7,
+        "0x14f904",
+        5538,
+        "14e282be6d0179d6c79f50f3d1b52a6a7a923d60ea3e1313919dab21594c0c74"
+      ],
+      "ringtone.sbc": [
+        7,
+        "0x150ea8",
+        40230,
+        "865f2f6134b1b2b0bb84974b2d43bd9b0f1e94a510e940ddc86c2702d362355f"
+      ],
+      "sbc1_adaptive_eq.sbc": [
+        7,
+        "0x15abd0",
+        60680,
+        "aeb5d0fdc23e87668214b4bf6cd3512a78228bae01d2ff017ffc10ead9f5c41b"
+      ],
+      "sbc2_anc_off_oversea.sbc": [
+        7,
+        "0x1698d8",
+        10080,
+        "07f332d2444b6c8069b2a8f65f322aea884654bac97b263e6bdc39378092d5eb"
+      ],
+      "sbc3_anc_on_oversea.sbc": [
+        7,
+        "0x16c038",
+        9024,
+        "5b83f65ae5e12b7b4bb2b781e991cfe66f208ea30dc063af0481e5cb5eab9f87"
+      ],
+      "sbc4_pass_through_oversea.sbc": [
+        7,
+        "0x16e378",
+        6672,
+        "c76065bcb1ae533cf62d9b144116245cb8234aa4397809600f82fbad7371ed2c"
+      ]
+    },
+    "services": [
+      [
+        9,
+        "0x2ddd70",
+        "0x1",
+        "1801"
+      ],
+      [
+        9,
+        "0x2ddd88",
+        "0x2",
+        "1800"
+      ],
+      [
+        9,
+        "0x2ddda0",
+        "0x4",
+        "1846"
+      ],
+      [
+        9,
+        "0x2dddb8",
+        "0x8",
+        "1850"
+      ],
+      [
+        9,
+        "0x2dddd0",
+        "0x10",
+        "184e"
+      ],
+      [
+        9,
+        "0x2ddde8",
+        "0x20",
+        "1844"
+      ],
+      [
+        9,
+        "0x2dde00",
+        "0x40",
+        "1849"
+      ],
+      [
+        9,
+        "0x2dde18",
+        "0x80",
+        "184f"
+      ],
+      [
+        9,
+        "0x2dde30",
+        "0x100",
+        "2587db3cce704fc9935f777ab4188fd7"
+      ],
+      [
+        9,
+        "0x2dde48",
+        "0x200",
+        "184c"
+      ],
+      [
+        9,
+        "0x2dde60",
+        "0x400",
+        "1824"
+      ],
+      [
+        9,
+        "0x2dde78",
+        "0x800",
+        "8fd0"
+      ],
+      [
+        9,
+        "0x2dde90",
+        "0x1000",
+        "1853"
+      ],
+      [
+        9,
+        "0x2ddea8",
+        "0x2000",
+        "1812"
+      ],
+      [
+        9,
+        "0x2ddec0",
+        "0x4000",
+        "180a"
+      ],
+      [
+        9,
+        "0x2dded8",
+        "0x8000",
+        "180f"
+      ]
+    ],
+    "announcements": [
+      [
+        9,
+        "0x2d54e0",
+        "09164e1800000000000003164f18"
+      ]
+    ],
+    "refs": {
+      "BapServerUnicastInit": "0x2d55c9",
+      "BapServerGetAdvertisingData": "0x2d54ee",
+      "csis_server_msg_handler": "0x2db098",
+      "l_lc3": "0x2b9f26",
+      "r_lc3": "0x2b9e33",
+      "l_temper": "0x2b9f56",
+      "l_inear": "0x2b9f5f",
+      "download_lc3_decode_sco_iso.edkcs": "0x2b04fe"
+    }
+  },
+  {
+    "name": "3Pro3.8.6.bin",
+    "sha256": "7c8b0b52129f6b5f1d9d2ad7719d7a712c981ba1dfae7a83e6e267b6ae97a2bc",
+    "target": "QCC517Xx",
+    "parts": {
+      "0": [
+        "0x40",
+        16
+      ],
+      "1": [
+        "0x60",
+        304
+      ],
+      "4": [
+        "0x1a0",
+        8540
+      ],
+      "5": [
+        "0x230c",
+        588400
+      ],
+      "6": [
+        "0x91d8c",
+        177116
+      ],
+      "7": [
+        "0xbd178",
+        928688
+      ],
+      "9": [
+        "0x19fd38",
+        1745056
+      ],
+      "11": [
+        "0x349de8",
+        131072
+      ]
+    },
+    "files": {
+      "subsys1_config1.hcf": [
+        6,
+        "0x91ec4",
+        1308,
+        "b8a90128a3c684c6c1e10117305271cf9aa7ae6e17fbb6d6716d211d8e30d3ae"
+      ],
+      "subsys1_patch0_fw000031BB.hcf": [
+        6,
+        "0x923e0",
+        145088,
+        "a1859cdff9b191f184d78b8e4bca8521890863f65efa5254bcafb12d65e78746"
+      ],
+      "subsys3_config1.hcf": [
+        6,
+        "0xb5aa0",
+        56,
+        "336f385a44ebf3051813f33c5d3cde0aa4a3323996ef1fc1ca22c8425cc95487"
+      ],
+      "subsys3_config10.hcf": [
+        6,
+        "0xb5ad8",
+        26,
+        "8f31fe1fdd3279fcb00306c0ecc62e9b2ddb5cca972bfce7ad857d49cda19054"
+      ],
+      "subsys3_config2.hcf": [
+        6,
+        "0xb5af4",
+        162,
+        "29ad654f3ebe9fb18aced505055e9b134bf15bab3019ec03d7763a947dcb7106"
+      ],
+      "subsys3_patch0_fw00003914.hcf": [
+        6,
+        "0xb5b98",
+        30064,
+        "9c999d07c32b18635d9800de639b9366d9305362054db9432c801897b48ca8f7"
+      ],
+      "subsys7_config2.hcf": [
+        6,
+        "0xbd108",
+        46,
+        "b964c3dc2281d693bee4cf5aa82d690f65199e3583a5363442290b07f394d6db"
+      ],
+      "subsys7_config4.hcf": [
+        6,
+        "0xbd138",
+        24,
+        "b0626cc92654461bfb5a778cc7b8fb8855c1dd2ea132c3f5aa11e541c2abcfd4"
+      ],
+      "High_loudness_48k.sbc": [
+        7,
+        "0xbd618",
+        60138,
+        "1fb68755760dc2c0ff15b010b06677fbfa42afaf6095df0ffceccfbef9205c17"
+      ],
+      "High_loudness_all.sbc": [
+        7,
+        "0xcc104",
+        59592,
+        "e4de14723399d848923d2a3a41b9d124dc3bcf39009e28e680750503b00a3f76"
+      ],
+      "anc_off.sbc": [
+        7,
+        "0xda9cc",
+        4836,
+        "f34258043525591dfd9b0549c9f56a6dd8cfcae4097d28da5786146df1c6075a"
+      ],
+      "anc_on.sbc": [
+        7,
+        "0xdbcb0",
+        5928,
+        "8932d6a2950baa7570b56a5e7d60302bf2313fa776be39b47a3c2c80239860cb"
+      ],
+      "battery_low.sbc": [
+        7,
+        "0xdd3d8",
+        4602,
+        "3fde43dc8164895532faae35c7af1f690b9171d27551aa68cde5f0c025c12a5c"
+      ],
+      "button_press.sbc": [
+        7,
+        "0xde5d4",
+        1118,
+        "42b1511c79895f3b12c20dcc429e9411e025780be0819faa9d9deffe5f1b95e3"
+      ],
+      "button_release.sbc": [
+        7,
+        "0xdea34",
+        1892,
+        "ad39152cb452ec1a64923512a6f6bb22f4c13805d076cdc1e667cd552576a335"
+      ],
+      "connected.sbc": [
+        7,
+        "0xdf198",
+        3120,
+        "af53503d826055d1d1b8db38acf03e19e6654b47fec1dcdf7869e5873c1c72c1"
+      ],
+      "disconnected.sbc": [
+        7,
+        "0xdfdc8",
+        3120,
+        "f0db4dce15c4d30f8f1091f52dd2352c74a1512b1ed6e120d9062e738bc0456c"
+      ],
+      "download_aah.edkcs": [
+        7,
+        "0xe09f8",
+        7660,
+        "ca5f5a52e5ad9c6ad93b6707002d2a76d8c9bcbbebda6f1a5c4867552ab89823"
+      ],
+      "download_aanc2.edkcs": [
+        7,
+        "0xe27e4",
+        12160,
+        "9b747722415ed523cb03f535f79e16e611f13590bb4717da88c17837b734105f"
+      ],
+      "download_anc_compander.edkcs": [
+        7,
+        "0xe5764",
+        5904,
+        "6520f49bc3cacd1dbf6ec7b6ae39accc4085a48ca08008dac87cd52a0cd261c9"
+      ],
+      "download_anc_hw_manager.edkcs": [
+        7,
+        "0xe6e74",
+        11636,
+        "7c69997039c0ff79398fa357d2154afb69f82451da766489cc61e825c5440dae"
+      ],
+      "download_anc_tuning.edkcs": [
+        7,
+        "0xe9be8",
+        5220,
+        "5e6902d969efdbb4f306b062e73e321a64f63367ae0ea34efeefdd16bab57e9a"
+      ],
+      "download_aptx_adaptive_r3_decode.edkcs": [
+        7,
+        "0xeb04c",
+        34876,
+        "0763b5aa54f20e33058847c22e8f342d5310d177677414a3d26b002b3f4d9959"
+      ],
+      "download_atr_vad.edkcs": [
+        7,
+        "0xf3888",
+        5792,
+        "018c2ffad20c706953fc1dd84cbee4de49de3ab43d58948200d0fdd48772e93f"
+      ],
+      "download_cvc_send.edkcs": [
+        7,
+        "0xf4f28",
+        71020,
+        "df201c5aa174c9b3ab2fdc9dc9770679cceac55a2ddc460076a31e49265ccb42"
+      ],
+      "download_hcgr.edkcs": [
+        7,
+        "0x106494",
+        9232,
+        "f6eea8ccaca6ef068036772293d8159a2072254f66973cebec0e9defe23c3ba8"
+      ],
+      "download_lc3_decode_sco_iso.edkcs": [
+        7,
+        "0x1088a4",
+        18588,
+        "6d99d10f3f4c9df4f39715355cc51f27a29ee175d0ad0d3056ca0cb189a3c96e"
+      ],
+      "download_lc3_encode_sco_iso.edkcs": [
+        7,
+        "0x10d140",
+        45608,
+        "e9f8d3866a45c99517b9234b8c5e358da411a05567b4edac358a3ff1f996bf0e"
+      ],
+      "download_mob_dsp_hijovi.dkcs": [
+        7,
+        "0x118368",
+        127528,
+        "af92379c8c7bb77bb26ab0342e96044b6336f9b58eb92d39c1845b6869496413"
+      ],
+      "download_mob_dsp_xiaovxiaov.dkcs": [
+        7,
+        "0x137590",
+        127528,
+        "fa8ac5c838786d6487057b6b36ac25c594fa6ccc0652a596d88a20b822b3f0ee"
+      ],
+      "download_peq.edkcs": [
+        7,
+        "0x1567b8",
+        3208,
+        "6814321dbad4425e82770f0975fa269ad88b7127d42813226873820bd1b838a5"
+      ],
+      "download_splitter.edkcs": [
+        7,
+        "0x157440",
+        10676,
+        "1343d417261a09eeecb7354d50297b32fd47cd3cdc0c96f7bbd90b5e02366a80"
+      ],
+      "download_swbs.edkcs": [
+        7,
+        "0x159df4",
+        42076,
+        "da8236200d98dd77eab53b75202a4c55724ba84ad02fb13e2c219967c08eab3b"
+      ],
+      "download_va_graph_manager.dkcs": [
+        7,
+        "0x164250",
+        3880,
+        "c46ed56db1e9f0c574b236e65e7ce2c07223fda7763e2247b92e78fec3c47817"
+      ],
+      "download_wind_noise_detect.edkcs": [
+        7,
+        "0x165178",
+        6516,
+        "6bbcd4810ce20ab515b55afb249abcd548cd07fe915bb297849a2474444177ac"
+      ],
+      "fit_test.sbc": [
+        7,
+        "0x166aec",
+        121674,
+        "3b4a0fab5752458d1f894d2827595cbecb981c98f9c673c310d15d764d52228f"
+      ],
+      "maximum_volume.sbc": [
+        7,
+        "0x184638",
+        4956,
+        "8564c30d89ef4c288e6d89205a54bb654da5984f44517dfe8d6973cafc3f8dda"
+      ],
+      "mute.sbc": [
+        7,
+        "0x185994",
+        936,
+        "8874ed1ce3bd7141547239a03d472c9d9481357bdc536ba4d28b4df3a73d2394"
+      ],
+      "pass_through.sbc": [
+        7,
+        "0x185d3c",
+        5538,
+        "14e282be6d0179d6c79f50f3d1b52a6a7a923d60ea3e1313919dab21594c0c74"
+      ],
+      "ringtone.sbc": [
+        7,
+        "0x1872e0",
+        40230,
+        "865f2f6134b1b2b0bb84974b2d43bd9b0f1e94a510e940ddc86c2702d362355f"
+      ],
+      "sbc1_adaptive_eq.sbc": [
+        7,
+        "0x191008",
+        60680,
+        "aeb5d0fdc23e87668214b4bf6cd3512a78228bae01d2ff017ffc10ead9f5c41b"
+      ]
+    },
+    "services": [
+      [
+        9,
+        "0x3493b4",
+        "0x1",
+        "1801"
+      ],
+      [
+        9,
+        "0x3493cc",
+        "0x2",
+        "1800"
+      ],
+      [
+        9,
+        "0x3493e4",
+        "0x4",
+        "1846"
+      ],
+      [
+        9,
+        "0x3493fc",
+        "0x8",
+        "1850"
+      ],
+      [
+        9,
+        "0x349414",
+        "0x10",
+        "184e"
+      ],
+      [
+        9,
+        "0x34942c",
+        "0x20",
+        "1844"
+      ],
+      [
+        9,
+        "0x349444",
+        "0x40",
+        "1849"
+      ],
+      [
+        9,
+        "0x34945c",
+        "0x80",
+        "184f"
+      ],
+      [
+        9,
+        "0x349474",
+        "0x100",
+        "2587db3cce704fc9935f777ab4188fd7"
+      ],
+      [
+        9,
+        "0x34948c",
+        "0x200",
+        "184c"
+      ],
+      [
+        9,
+        "0x3494a4",
+        "0x400",
+        "1824"
+      ],
+      [
+        9,
+        "0x3494bc",
+        "0x800",
+        "8fd0"
+      ],
+      [
+        9,
+        "0x3494d4",
+        "0x1000",
+        "1853"
+      ],
+      [
+        9,
+        "0x3494ec",
+        "0x2000",
+        "1812"
+      ],
+      [
+        9,
+        "0x349504",
+        "0x4000",
+        "180a"
+      ],
+      [
+        9,
+        "0x34951c",
+        "0x8000",
+        "180f"
+      ]
+    ],
+    "announcements": [
+      [
+        9,
+        "0x33c338",
+        "09164e1800000000000003164f18"
+      ]
+    ],
+    "refs": {
+      "BapServerUnicastInit": "0x33c421",
+      "BapServerGetAdvertisingData": "0x33c346",
+      "csis_server_msg_handler": "0x341b88",
+      "l_lc3": "0x31fac2",
+      "r_lc3": "0x31f9cf",
+      "l_temper": "0x31faf2",
+      "l_inear": "0x31fafb",
+      "download_lc3_decode_sco_iso.edkcs": "0x2e8075"
+    }
+  },
+  {
+    "name": "3Pro3.9.7.bin",
+    "sha256": "5e1c74fed7486cfb62e97775321f6d2b863773e4572334d3887a7f2a79f6bf02",
+    "target": "QCC517Xx",
+    "parts": {
+      "0": [
+        "0x40",
+        16
+      ],
+      "1": [
+        "0x60",
+        304
+      ],
+      "4": [
+        "0x1a0",
+        8540
+      ],
+      "5": [
+        "0x230c",
+        591824
+      ],
+      "6": [
+        "0x92aec",
+        177912
+      ],
+      "7": [
+        "0xbe1f4",
+        928688
+      ],
+      "9": [
+        "0x1a0db4",
+        1755384
+      ],
+      "11": [
+        "0x34d6bc",
+        131072
+      ]
+    },
+    "files": {
+      "subsys1_config1.hcf": [
+        6,
+        "0x92c24",
+        1308,
+        "b8a90128a3c684c6c1e10117305271cf9aa7ae6e17fbb6d6716d211d8e30d3ae"
+      ],
+      "subsys1_patch0_fw000031BB.hcf": [
+        6,
+        "0x93140",
+        145884,
+        "f38f6807969e16036c1ebf162054972c2ca2815c421951d556d60a9d618fd120"
+      ],
+      "subsys3_config1.hcf": [
+        6,
+        "0xb6b1c",
+        56,
+        "336f385a44ebf3051813f33c5d3cde0aa4a3323996ef1fc1ca22c8425cc95487"
+      ],
+      "subsys3_config10.hcf": [
+        6,
+        "0xb6b54",
+        26,
+        "8f31fe1fdd3279fcb00306c0ecc62e9b2ddb5cca972bfce7ad857d49cda19054"
+      ],
+      "subsys3_config2.hcf": [
+        6,
+        "0xb6b70",
+        162,
+        "29ad654f3ebe9fb18aced505055e9b134bf15bab3019ec03d7763a947dcb7106"
+      ],
+      "subsys3_patch0_fw00003914.hcf": [
+        6,
+        "0xb6c14",
+        30064,
+        "9c999d07c32b18635d9800de639b9366d9305362054db9432c801897b48ca8f7"
+      ],
+      "subsys7_config2.hcf": [
+        6,
+        "0xbe184",
+        46,
+        "b964c3dc2281d693bee4cf5aa82d690f65199e3583a5363442290b07f394d6db"
+      ],
+      "subsys7_config4.hcf": [
+        6,
+        "0xbe1b4",
+        24,
+        "b0626cc92654461bfb5a778cc7b8fb8855c1dd2ea132c3f5aa11e541c2abcfd4"
+      ],
+      "High_loudness_48k.sbc": [
+        7,
+        "0xbe694",
+        60138,
+        "1fb68755760dc2c0ff15b010b06677fbfa42afaf6095df0ffceccfbef9205c17"
+      ],
+      "High_loudness_all.sbc": [
+        7,
+        "0xcd180",
+        59592,
+        "e4de14723399d848923d2a3a41b9d124dc3bcf39009e28e680750503b00a3f76"
+      ],
+      "anc_off.sbc": [
+        7,
+        "0xdba48",
+        4836,
+        "f34258043525591dfd9b0549c9f56a6dd8cfcae4097d28da5786146df1c6075a"
+      ],
+      "anc_on.sbc": [
+        7,
+        "0xdcd2c",
+        5928,
+        "8932d6a2950baa7570b56a5e7d60302bf2313fa776be39b47a3c2c80239860cb"
+      ],
+      "battery_low.sbc": [
+        7,
+        "0xde454",
+        4602,
+        "3fde43dc8164895532faae35c7af1f690b9171d27551aa68cde5f0c025c12a5c"
+      ],
+      "button_press.sbc": [
+        7,
+        "0xdf650",
+        1118,
+        "42b1511c79895f3b12c20dcc429e9411e025780be0819faa9d9deffe5f1b95e3"
+      ],
+      "button_release.sbc": [
+        7,
+        "0xdfab0",
+        1892,
+        "ad39152cb452ec1a64923512a6f6bb22f4c13805d076cdc1e667cd552576a335"
+      ],
+      "connected.sbc": [
+        7,
+        "0xe0214",
+        3120,
+        "af53503d826055d1d1b8db38acf03e19e6654b47fec1dcdf7869e5873c1c72c1"
+      ],
+      "disconnected.sbc": [
+        7,
+        "0xe0e44",
+        3120,
+        "f0db4dce15c4d30f8f1091f52dd2352c74a1512b1ed6e120d9062e738bc0456c"
+      ],
+      "download_aah.edkcs": [
+        7,
+        "0xe1a74",
+        7660,
+        "ca5f5a52e5ad9c6ad93b6707002d2a76d8c9bcbbebda6f1a5c4867552ab89823"
+      ],
+      "download_aanc2.edkcs": [
+        7,
+        "0xe3860",
+        12160,
+        "9b747722415ed523cb03f535f79e16e611f13590bb4717da88c17837b734105f"
+      ],
+      "download_anc_compander.edkcs": [
+        7,
+        "0xe67e0",
+        5904,
+        "6520f49bc3cacd1dbf6ec7b6ae39accc4085a48ca08008dac87cd52a0cd261c9"
+      ],
+      "download_anc_hw_manager.edkcs": [
+        7,
+        "0xe7ef0",
+        11636,
+        "7c69997039c0ff79398fa357d2154afb69f82451da766489cc61e825c5440dae"
+      ],
+      "download_anc_tuning.edkcs": [
+        7,
+        "0xeac64",
+        5220,
+        "5e6902d969efdbb4f306b062e73e321a64f63367ae0ea34efeefdd16bab57e9a"
+      ],
+      "download_aptx_adaptive_r3_decode.edkcs": [
+        7,
+        "0xec0c8",
+        34876,
+        "0763b5aa54f20e33058847c22e8f342d5310d177677414a3d26b002b3f4d9959"
+      ],
+      "download_atr_vad.edkcs": [
+        7,
+        "0xf4904",
+        5792,
+        "018c2ffad20c706953fc1dd84cbee4de49de3ab43d58948200d0fdd48772e93f"
+      ],
+      "download_cvc_send.edkcs": [
+        7,
+        "0xf5fa4",
+        71020,
+        "df201c5aa174c9b3ab2fdc9dc9770679cceac55a2ddc460076a31e49265ccb42"
+      ],
+      "download_hcgr.edkcs": [
+        7,
+        "0x107510",
+        9232,
+        "f6eea8ccaca6ef068036772293d8159a2072254f66973cebec0e9defe23c3ba8"
+      ],
+      "download_lc3_decode_sco_iso.edkcs": [
+        7,
+        "0x109920",
+        18588,
+        "6d99d10f3f4c9df4f39715355cc51f27a29ee175d0ad0d3056ca0cb189a3c96e"
+      ],
+      "download_lc3_encode_sco_iso.edkcs": [
+        7,
+        "0x10e1bc",
+        45608,
+        "e9f8d3866a45c99517b9234b8c5e358da411a05567b4edac358a3ff1f996bf0e"
+      ],
+      "download_mob_dsp_hijovi.dkcs": [
+        7,
+        "0x1193e4",
+        127528,
+        "a4dec040634a767caa2f2524882ae1bdaa9671e502174b5faa73c9625bd034bd"
+      ],
+      "download_mob_dsp_xiaovxiaov.dkcs": [
+        7,
+        "0x13860c",
+        127528,
+        "89548bbf1c942692c9a4e8f4b2ca5a718297e25c376a0437ed84e0e3899891e4"
+      ],
+      "download_peq.edkcs": [
+        7,
+        "0x157834",
+        3208,
+        "6814321dbad4425e82770f0975fa269ad88b7127d42813226873820bd1b838a5"
+      ],
+      "download_splitter.edkcs": [
+        7,
+        "0x1584bc",
+        10676,
+        "1343d417261a09eeecb7354d50297b32fd47cd3cdc0c96f7bbd90b5e02366a80"
+      ],
+      "download_swbs.edkcs": [
+        7,
+        "0x15ae70",
+        42076,
+        "da8236200d98dd77eab53b75202a4c55724ba84ad02fb13e2c219967c08eab3b"
+      ],
+      "download_va_graph_manager.dkcs": [
+        7,
+        "0x1652cc",
+        3880,
+        "c46ed56db1e9f0c574b236e65e7ce2c07223fda7763e2247b92e78fec3c47817"
+      ],
+      "download_wind_noise_detect.edkcs": [
+        7,
+        "0x1661f4",
+        6516,
+        "6bbcd4810ce20ab515b55afb249abcd548cd07fe915bb297849a2474444177ac"
+      ],
+      "fit_test.sbc": [
+        7,
+        "0x167b68",
+        121674,
+        "3b4a0fab5752458d1f894d2827595cbecb981c98f9c673c310d15d764d52228f"
+      ],
+      "maximum_volume.sbc": [
+        7,
+        "0x1856b4",
+        4956,
+        "8564c30d89ef4c288e6d89205a54bb654da5984f44517dfe8d6973cafc3f8dda"
+      ],
+      "mute.sbc": [
+        7,
+        "0x186a10",
+        936,
+        "8874ed1ce3bd7141547239a03d472c9d9481357bdc536ba4d28b4df3a73d2394"
+      ],
+      "pass_through.sbc": [
+        7,
+        "0x186db8",
+        5538,
+        "14e282be6d0179d6c79f50f3d1b52a6a7a923d60ea3e1313919dab21594c0c74"
+      ],
+      "ringtone.sbc": [
+        7,
+        "0x18835c",
+        40230,
+        "865f2f6134b1b2b0bb84974b2d43bd9b0f1e94a510e940ddc86c2702d362355f"
+      ],
+      "sbc1_adaptive_eq.sbc": [
+        7,
+        "0x192084",
+        60680,
+        "aeb5d0fdc23e87668214b4bf6cd3512a78228bae01d2ff017ffc10ead9f5c41b"
+      ]
+    },
+    "services": [
+      [
+        9,
+        "0x34cc88",
+        "0x1",
+        "1801"
+      ],
+      [
+        9,
+        "0x34cca0",
+        "0x2",
+        "1800"
+      ],
+      [
+        9,
+        "0x34ccb8",
+        "0x4",
+        "1846"
+      ],
+      [
+        9,
+        "0x34ccd0",
+        "0x8",
+        "1850"
+      ],
+      [
+        9,
+        "0x34cce8",
+        "0x10",
+        "184e"
+      ],
+      [
+        9,
+        "0x34cd00",
+        "0x20",
+        "1844"
+      ],
+      [
+        9,
+        "0x34cd18",
+        "0x40",
+        "1849"
+      ],
+      [
+        9,
+        "0x34cd30",
+        "0x80",
+        "184f"
+      ],
+      [
+        9,
+        "0x34cd48",
+        "0x100",
+        "2587db3cce704fc9935f777ab4188fd7"
+      ],
+      [
+        9,
+        "0x34cd60",
+        "0x200",
+        "184c"
+      ],
+      [
+        9,
+        "0x34cd78",
+        "0x400",
+        "1824"
+      ],
+      [
+        9,
+        "0x34cd90",
+        "0x800",
+        "8fd0"
+      ],
+      [
+        9,
+        "0x34cda8",
+        "0x1000",
+        "1853"
+      ],
+      [
+        9,
+        "0x34cdc0",
+        "0x2000",
+        "1812"
+      ],
+      [
+        9,
+        "0x34cdd8",
+        "0x4000",
+        "180a"
+      ],
+      [
+        9,
+        "0x34cdf0",
+        "0x8000",
+        "180f"
+      ]
+    ],
+    "announcements": [
+      [
+        9,
+        "0x33fbb4",
+        "09164e1800000000000003164f18"
+      ]
+    ],
+    "refs": {
+      "BapServerUnicastInit": "0x33fc9d",
+      "BapServerGetAdvertisingData": "0x33fbc2",
+      "csis_server_msg_handler": "0x345400",
+      "l_lc3": "0x3232b2",
+      "r_lc3": "0x3231bf",
+      "l_temper": "0x3232e2",
+      "l_inear": "0x3232eb",
+      "download_lc3_decode_sco_iso.edkcs": "0x2eb6e5"
+    }
+  },
+  {
+    "name": "2.58.3.bin",
+    "sha256": "639cee03a1a8e469ae81fc8772b6730c5c19e0f98dbe11edae0b4164c9e2e218",
+    "target": "QCC308Xx",
+    "parts": {
+      "0": [
+        "0x44",
+        16
+      ],
+      "1": [
+        "0x64",
+        304
+      ],
+      "4": [
+        "0x1a4",
+        5052
+      ],
+      "5": [
+        "0x1570",
+        592336
+      ],
+      "6": [
+        "0x91f50",
+        176820
+      ],
+      "7": [
+        "0xbd214",
+        831480
+      ],
+      "9": [
+        "0x18821c",
+        1676004
+      ],
+      "11": [
+        "0x321510",
+        196608
+      ]
+    },
+    "files": {
+      "subsys1_config1.hcf": [
+        6,
+        "0x920c8",
+        918,
+        "530f27579d09491768bab027682707d5392a373db56f8c13b1f72ecf7355fdb0"
+      ],
+      "subsys1_config3.hcf": [
+        6,
+        "0x92460",
+        14,
+        "453a5a419d1ab987cebf65c6f9a870e089dd778675763b2be4d6577e3f60f942"
+      ],
+      "subsys1_patch0_fw00004897.hcf": [
+        6,
+        "0x92470",
+        133600,
+        "c5e770d215829e8566b87aa0ab099b0e1ddbefff49f84f40e5d0d7c8779af25c"
+      ],
+      "subsys3_config1.hcf": [
+        6,
+        "0xb2e50",
+        56,
+        "336f385a44ebf3051813f33c5d3cde0aa4a3323996ef1fc1ca22c8425cc95487"
+      ],
+      "subsys3_config10.hcf": [
+        6,
+        "0xb2e88",
+        8,
+        "b46e6bbd13fcfb63a3f9f155553ef650858fc440f2b2a0d0680c81c4923f4ea2"
+      ],
+      "subsys3_config2.hcf": [
+        6,
+        "0xb2e90",
+        146,
+        "947d807a0e25b8ccc41a802309c17db0564602e69bf261391304fae2da485c9e"
+      ],
+      "subsys3_patch0_fw00003914.hcf": [
+        6,
+        "0xb2f24",
+        41578,
+        "1475b5c618b8c33ada5898c585208210a130856c585f3408234e893a1be01404"
+      ],
+      "subsys7_config2.hcf": [
+        6,
+        "0xbd190",
+        52,
+        "14faa47ec509494919e522e76cfbee9ad20ddb44d6a96797e9c219b2d6309b02"
+      ],
+      "subsys7_config4.hcf": [
+        6,
+        "0xbd1c4",
+        24,
+        "b0626cc92654461bfb5a778cc7b8fb8855c1dd2ea132c3f5aa11e541c2abcfd4"
+      ],
+      "subsys7_config9.hcf": [
+        6,
+        "0xbd1dc",
+        14,
+        "58364e20844f292e6830fc0cc06ad0922a20aa731f3bd5e1629cbbe86957112a"
+      ],
+      "anc_off.aac": [
+        7,
+        "0xbd7c0",
+        4603,
+        "5ab558809e468cfa3ef8665bb3a8c8f0475214533903d41aebf78a540f5ba4c8"
+      ],
+      "anc_on.aac": [
+        7,
+        "0xbe9bc",
+        5461,
+        "7a9676f680033d62fc17e713d88a937d7c00a736da3a0e43e32b2eb4cb69d3fd"
+      ],
+      "battery_low.aac": [
+        7,
+        "0xbff14",
+        4237,
+        "b75bacb0059d3d3bb3279dde4455a0b8a587395fdbbffa748f525ca47b395f25"
+      ],
+      "button_press.sbc": [
+        7,
+        "0xc0fa4",
+        1720,
+        "b03a27d01ad40af7df3c9772b21c948bdd96335ec441f27edf09007172d63bcc"
+      ],
+      "button_release.sbc": [
+        7,
+        "0xc165c",
+        1462,
+        "b1e59b97c7cf856eb307f8d09de179824a93e1ef98d19e155e6f02d81254c7a1"
+      ],
+      "connected.aac": [
+        7,
+        "0xc1c14",
+        3890,
+        "0365f60a948153ec6109a552d69fd24c983502342c9b1b2583bf033db938a00f"
+      ],
+      "disconnected.aac": [
+        7,
+        "0xc2b48",
+        3525,
+        "54157273cf86133ffa6d3fd415b4277803a1804dd9a5d66116ebd9e48f1ff863"
+      ],
+      "download_aah.edkcs": [
+        7,
+        "0xc3910",
+        7688,
+        "684b26025d561386d9b7903f9c4bfaf911d10aa0c2570af85929b898efd45f46"
+      ],
+      "download_aanc2.edkcs": [
+        7,
+        "0xc5718",
+        13116,
+        "b61d7aec4438fb02ec8b1b963ec966ecf0704a622aefc017ae865995723ad489"
+      ],
+      "download_aec_reference.edkcs": [
+        7,
+        "0xc8a54",
+        20276,
+        "83c7c099e0a1b353eddfff30fa316e57242b8795733f88702ee2305ef196fe11"
+      ],
+      "download_anc_compander.edkcs": [
+        7,
+        "0xcd988",
+        5640,
+        "4cbdd52aca6156c74ab231f9e10b295efae4a86c47be05b27834f8bec28d2eb4"
+      ],
+      "download_anc_hw_manager.edkcs": [
+        7,
+        "0xcef90",
+        15084,
+        "14c9bccafd4b73885fa3621acee7700e645b8b0be75fd637a8341645149fca12"
+      ],
+      "download_anc_tuning.edkcs": [
+        7,
+        "0xd2a7c",
+        5220,
+        "2a718491f32468c7047bd2c4ca7aa0e882c771a720f7ce7f0cd724483cd6e36d"
+      ],
+      "download_aptx_adaptive_decode_sco_iso.edkcs": [
+        7,
+        "0xd3ee0",
+        41608,
+        "6cdfaa238c71804d3d7a1ab9223b624f000b4343a089d01b7f38afb586cd58d3"
+      ],
+      "download_aptx_adaptive_r3_decode.edkcs": [
+        7,
+        "0xde168",
+        39864,
+        "146ac843642c5dfc96f44f292d2e46249d6c226b85b4dd4587850618439bc4d6"
+      ],
+      "download_atr_vad.edkcs": [
+        7,
+        "0xe7d20",
+        5572,
+        "efccb925f048ff9e8c25da6401dd5c5b568b7afdfb5f3f4012ef8d89e0400ee7"
+      ],
+      "download_cvc_send.edkcs": [
+        7,
+        "0xe92e4",
+        71020,
+        "df201c5aa174c9b3ab2fdc9dc9770679cceac55a2ddc460076a31e49265ccb42"
+      ],
+      "download_earbud_fit_test.edkcs": [
+        7,
+        "0xfa850",
+        8832,
+        "796b2993cdbe40d5ed598daa914a3a1fd068f54f6776f4b2dc36cb3c06a2fc8f"
+      ],
+      "download_geq.edkcs": [
+        7,
+        "0xfcad0",
+        11440,
+        "c85cf00a98e947ef3fca333728ef64f274c6bcd41897ec25b2d6528854d48db4"
+      ],
+      "download_hcgr.edkcs": [
+        7,
+        "0xff780",
+        9356,
+        "072a07aeeaf01bf6d7008d5eb69a5477965b6c6ec626fe58cdfceaf46441f0d3"
+      ],
+      "download_lc3_decode_sco_iso.edkcs": [
+        7,
+        "0x101c0c",
+        18512,
+        "af23fdbe943957250e2f0dda58ee78a69ce37c33fda5c2ef3c82c8235dab0cec"
+      ],
+      "download_lc3_encode_sco_iso.edkcs": [
+        7,
+        "0x10645c",
+        44932,
+        "4da1237791b67b66740d46463abd4810e4a8c5095ea3a5fa69ac38b0ee3688e6"
+      ],
+      "download_ldac_decode_earbud.edkcs": [
+        7,
+        "0x1113e0",
+        26132,
+        "2ec764c2d64ffc07f648d862f405a3cb56505561c47c89d76e9944825931278d"
+      ],
+      "download_mips_monitor.edkcs": [
+        7,
+        "0x1179f4",
+        804,
+        "0c625df701136002ebe92053b1d2ce06bb8b1bf84cb4e07238c3b7760ebfc817"
+      ],
+      "download_noise_id.edkcs": [
+        7,
+        "0x117d18",
+        11044,
+        "958364ec71382ddca09894ebe8b4456ead6c0a18cca3c086503f597d8910fe9c"
+      ],
+      "download_passthrough.edkcs": [
+        7,
+        "0x11a83c",
+        4984,
+        "af2d86cf1af1262163532acf5734a2e48c1e636ff20f819eced600e25fccd71e"
+      ],
+      "download_rtp_decode.edkcs": [
+        7,
+        "0x11bbb4",
+        9696,
+        "0b1b26c132ed228c020e6ffcc5f72c9a9967818fc5935dcad4409e39ff8f0e4b"
+      ],
+      "download_sdp_send.edkcs": [
+        7,
+        "0x11e194",
+        131636,
+        "e2f87eb7fcbcc2b3200cf461805db707aa7c4154d217881045eed9c453ca5fa7"
+      ],
+      "download_sdp_send_3091.edkcs": [
+        7,
+        "0x13e3c8",
+        131636,
+        "14ef88da74f65fb8f96ae058af0f6143ed715f1d184210b20739d4615ab6fef7"
+      ],
+      "download_splitter.edkcs": [
+        7,
+        "0x15e5fc",
+        15524,
+        "8c1087345ab75f0f201b8b14fe4d1a06c9b6eb59ad0d88dab26a8d861a7aeca0"
+      ],
+      "download_switched_passthrough_consumer.edkcs": [
+        7,
+        "0x1622a0",
+        4320,
+        "525cf25a48df909ffc5caff20e442c08ace040db542a7f9e1a9dce752c55155e"
+      ],
+      "download_wind_noise_detect.edkcs": [
+        7,
+        "0x163380",
+        6868,
+        "e8f5e17ef05c9d25e03d2a353a07d08e90d2babb17dd305ee1496fb1b6510544"
+      ],
+      "find_me.aac": [
+        7,
+        "0x164e54",
+        9898,
+        "03f386c98bb2fca6f425826d9929d3cf3988f19dd9dcb957687fabdd2ecf5c63"
+      ],
+      "fit_test.aac": [
+        7,
+        "0x167500",
+        65560,
+        "2c1c3db4fb0e849035e49ba78902878bcd5e4ba92fd1f5a3d89d1a7dcec4a046"
+      ],
+      "link_loss.aac": [
+        7,
+        "0x177518",
+        7711,
+        "47fb70b818003360acd489250ed56e681c1e20d9a6406f5ef359476fdd290d4d"
+      ],
+      "maximum_volume.aac": [
+        7,
+        "0x179338",
+        4128,
+        "ebddb4b54b40857a9742eced8a760997b90cc8e4f93039c0f9a9830abdb16328"
+      ],
+      "pass_through.aac": [
+        7,
+        "0x17a358",
+        5108,
+        "185dbcdd0d08166e4b2a32a2bc6edfa171d2854d92a771e06ebf62fe489fc09c"
+      ],
+      "relax.aac": [
+        7,
+        "0x17b74c",
+        21524,
+        "07253378153c5b1191189f6438408ca21538a98e0a4d1828727ae712c29328b0"
+      ],
+      "ringtone.aac": [
+        7,
+        "0x180b60",
+        30353,
+        "a0d6b972f645e1cefc46ea70d346b2a6c812e55c8771e0a85f2d191c4633ed91"
+      ]
+    },
+    "services": [
+      [
+        9,
+        "0x3210b4",
+        "0x1",
+        "1801"
+      ],
+      [
+        9,
+        "0x3210cc",
+        "0x2",
+        "1800"
+      ],
+      [
+        9,
+        "0x3210e4",
+        "0x4",
+        "1846"
+      ],
+      [
+        9,
+        "0x3210fc",
+        "0x8",
+        "1850"
+      ],
+      [
+        9,
+        "0x321114",
+        "0x10",
+        "184e"
+      ],
+      [
+        9,
+        "0x32112c",
+        "0x20",
+        "1844"
+      ],
+      [
+        9,
+        "0x321144",
+        "0x40",
+        "1849"
+      ],
+      [
+        9,
+        "0x32115c",
+        "0x80",
+        "184f"
+      ],
+      [
+        9,
+        "0x321174",
+        "0x100",
+        "2587db3cce704fc9935f777ab4188fd7"
+      ],
+      [
+        9,
+        "0x32118c",
+        "0x200",
+        "184c"
+      ],
+      [
+        9,
+        "0x3211a4",
+        "0x400",
+        "1824"
+      ],
+      [
+        9,
+        "0x3211bc",
+        "0x800",
+        "1855"
+      ],
+      [
+        9,
+        "0x3211d4",
+        "0x1000",
+        "1853"
+      ],
+      [
+        9,
+        "0x3211ec",
+        "0x2000",
+        "1812"
+      ],
+      [
+        9,
+        "0x321204",
+        "0x4000",
+        "180a"
+      ],
+      [
+        9,
+        "0x32121c",
+        "0x8000",
+        "180f"
+      ],
+      [
+        9,
+        "0x321234",
+        "0x10000",
+        "1813"
+      ],
+      [
+        9,
+        "0x32124c",
+        "0x20000",
+        "89d3502b0f36433a8ef4c502ad55f8dc"
+      ],
+      [
+        9,
+        "0x321264",
+        "0x40000",
+        "7905f431b5ce4e99a40f4b1e122d00d0"
+      ],
+      [
+        9,
+        "0x32127c",
+        "0x80000",
+        "184d"
+      ],
+      [
+        9,
+        "0x321294",
+        "0x100000",
+        "1858"
+      ],
+      [
+        9,
+        "0x3212ac",
+        "0x200000",
+        "12994b7e6d4742158c9eaae9a1095ba3"
+      ]
+    ],
+    "announcements": [],
+    "refs": {
+      "BapServerUnicastInit": "0x319b25",
+      "l_lc3": "0x2f14cb",
+      "r_lc3": "0x2f13bc",
+      "l_temper": "0x2f14fb",
+      "l_inear": "0x2f1504",
+      "download_lc3_decode_sco_iso.edkcs": "0x308f3f"
+    }
+  },
+  {
+    "name": "2.58.5.bin",
+    "sha256": "2d077ef3e994b39938e9d236ddee4db44961a33015fa4bc95be8b6517f39cde8",
+    "target": "QCC308Xx",
+    "parts": {
+      "0": [
+        "0x44",
+        16
+      ],
+      "1": [
+        "0x64",
+        304
+      ],
+      "4": [
+        "0x1a4",
+        5052
+      ],
+      "5": [
+        "0x1570",
+        592336
+      ],
+      "6": [
+        "0x91f50",
+        178892
+      ],
+      "7": [
+        "0xbda2c",
+        938768
+      ],
+      "9": [
+        "0x1a2d4c",
+        1677056
+      ],
+      "11": [
+        "0x33c45c",
+        196608
+      ]
+    },
+    "files": {
+      "subsys1_config1.hcf": [
+        6,
+        "0x920c8",
+        918,
+        "530f27579d09491768bab027682707d5392a373db56f8c13b1f72ecf7355fdb0"
+      ],
+      "subsys1_config3.hcf": [
+        6,
+        "0x92460",
+        14,
+        "453a5a419d1ab987cebf65c6f9a870e089dd778675763b2be4d6577e3f60f942"
+      ],
+      "subsys1_patch0_fw00004897.hcf": [
+        6,
+        "0x92470",
+        133600,
+        "c5e770d215829e8566b87aa0ab099b0e1ddbefff49f84f40e5d0d7c8779af25c"
+      ],
+      "subsys3_config1.hcf": [
+        6,
+        "0xb2e50",
+        56,
+        "336f385a44ebf3051813f33c5d3cde0aa4a3323996ef1fc1ca22c8425cc95487"
+      ],
+      "subsys3_config10.hcf": [
+        6,
+        "0xb2e88",
+        8,
+        "b46e6bbd13fcfb63a3f9f155553ef650858fc440f2b2a0d0680c81c4923f4ea2"
+      ],
+      "subsys3_config2.hcf": [
+        6,
+        "0xb2e90",
+        146,
+        "947d807a0e25b8ccc41a802309c17db0564602e69bf261391304fae2da485c9e"
+      ],
+      "subsys3_patch0_fw00003914.hcf": [
+        6,
+        "0xb2f24",
+        43650,
+        "31bd040dd4c3b647ddc098e744fe95a784c9e008c7499101e12cba5c6e446524"
+      ],
+      "subsys7_config2.hcf": [
+        6,
+        "0xbd9a8",
+        52,
+        "14faa47ec509494919e522e76cfbee9ad20ddb44d6a96797e9c219b2d6309b02"
+      ],
+      "subsys7_config4.hcf": [
+        6,
+        "0xbd9dc",
+        24,
+        "b0626cc92654461bfb5a778cc7b8fb8855c1dd2ea132c3f5aa11e541c2abcfd4"
+      ],
+      "subsys7_config9.hcf": [
+        6,
+        "0xbd9f4",
+        14,
+        "58364e20844f292e6830fc0cc06ad0922a20aa731f3bd5e1629cbbe86957112a"
+      ],
+      "anc_off.aac": [
+        7,
+        "0xbe020",
+        4603,
+        "5ab558809e468cfa3ef8665bb3a8c8f0475214533903d41aebf78a540f5ba4c8"
+      ],
+      "anc_on.aac": [
+        7,
+        "0xbf21c",
+        5461,
+        "7a9676f680033d62fc17e713d88a937d7c00a736da3a0e43e32b2eb4cb69d3fd"
+      ],
+      "battery_low.aac": [
+        7,
+        "0xc0774",
+        4237,
+        "b75bacb0059d3d3bb3279dde4455a0b8a587395fdbbffa748f525ca47b395f25"
+      ],
+      "button_press.sbc": [
+        7,
+        "0xc1804",
+        1720,
+        "b03a27d01ad40af7df3c9772b21c948bdd96335ec441f27edf09007172d63bcc"
+      ],
+      "button_release.sbc": [
+        7,
+        "0xc1ebc",
+        1462,
+        "b1e59b97c7cf856eb307f8d09de179824a93e1ef98d19e155e6f02d81254c7a1"
+      ],
+      "connected.aac": [
+        7,
+        "0xc2474",
+        3890,
+        "0365f60a948153ec6109a552d69fd24c983502342c9b1b2583bf033db938a00f"
+      ],
+      "disconnected.aac": [
+        7,
+        "0xc33a8",
+        3525,
+        "54157273cf86133ffa6d3fd415b4277803a1804dd9a5d66116ebd9e48f1ff863"
+      ],
+      "download_aah.edkcs": [
+        7,
+        "0xc4170",
+        7696,
+        "cee383f9e21145e1f2f29fe41e437c6888b244d4afbb9f65c39e2470d1e15818"
+      ],
+      "download_aanc2.edkcs": [
+        7,
+        "0xc5f80",
+        13116,
+        "b61d7aec4438fb02ec8b1b963ec966ecf0704a622aefc017ae865995723ad489"
+      ],
+      "download_aec_reference.edkcs": [
+        7,
+        "0xc92bc",
+        20276,
+        "83c7c099e0a1b353eddfff30fa316e57242b8795733f88702ee2305ef196fe11"
+      ],
+      "download_anc_compander.edkcs": [
+        7,
+        "0xce1f0",
+        5640,
+        "4cbdd52aca6156c74ab231f9e10b295efae4a86c47be05b27834f8bec28d2eb4"
+      ],
+      "download_anc_hw_manager.edkcs": [
+        7,
+        "0xcf7f8",
+        15084,
+        "14c9bccafd4b73885fa3621acee7700e645b8b0be75fd637a8341645149fca12"
+      ],
+      "download_anc_tuning.edkcs": [
+        7,
+        "0xd32e4",
+        5208,
+        "fb84574d310fd602c37c5ff94211ac8bd75aa0ffc24a181d1a2ac476c0d6c7a1"
+      ],
+      "download_aptx_adaptive_decode_sco_iso.edkcs": [
+        7,
+        "0xd473c",
+        41408,
+        "4b97cd0148b3868f130869ec0540ff9864c48421929bc75f7771ac8fab7bad20"
+      ],
+      "download_aptx_adaptive_r3_decode.edkcs": [
+        7,
+        "0xde8fc",
+        39864,
+        "146ac843642c5dfc96f44f292d2e46249d6c226b85b4dd4587850618439bc4d6"
+      ],
+      "download_atr_vad.edkcs": [
+        7,
+        "0xe84b4",
+        5572,
+        "efccb925f048ff9e8c25da6401dd5c5b568b7afdfb5f3f4012ef8d89e0400ee7"
+      ],
+      "download_cvc_send.edkcs": [
+        7,
+        "0xe9a78",
+        118628,
+        "217c40487afe8fc035df7f55071225922b33c895cebef4ec9364d4ec00782e92"
+      ],
+      "download_earbud_fit_test.edkcs": [
+        7,
+        "0x1069dc",
+        8860,
+        "3d1902d50d972f2ea9181c523f1075105de362606828c8f91bc40d24942bfaa1"
+      ],
+      "download_geq.edkcs": [
+        7,
+        "0x108c78",
+        11440,
+        "c85cf00a98e947ef3fca333728ef64f274c6bcd41897ec25b2d6528854d48db4"
+      ],
+      "download_hcgr.edkcs": [
+        7,
+        "0x10b928",
+        9356,
+        "072a07aeeaf01bf6d7008d5eb69a5477965b6c6ec626fe58cdfceaf46441f0d3"
+      ],
+      "download_lc3_decode_sco_iso.edkcs": [
+        7,
+        "0x10ddb4",
+        18512,
+        "af23fdbe943957250e2f0dda58ee78a69ce37c33fda5c2ef3c82c8235dab0cec"
+      ],
+      "download_lc3_encode_sco_iso.edkcs": [
+        7,
+        "0x112604",
+        45628,
+        "50edd51843c458496c327b88e96b16eb7b50d103ba96fc67d434d0f6b6346c79"
+      ],
+      "download_ldac_decode_earbud.edkcs": [
+        7,
+        "0x11d840",
+        26656,
+        "aca205b8e18278f0395420316eb0449e9d80032937ac34db190cb4f6ee886635"
+      ],
+      "download_mips_monitor.edkcs": [
+        7,
+        "0x124060",
+        804,
+        "0c625df701136002ebe92053b1d2ce06bb8b1bf84cb4e07238c3b7760ebfc817"
+      ],
+      "download_noise_id.edkcs": [
+        7,
+        "0x124384",
+        11044,
+        "958364ec71382ddca09894ebe8b4456ead6c0a18cca3c086503f597d8910fe9c"
+      ],
+      "download_passthrough.edkcs": [
+        7,
+        "0x126ea8",
+        4984,
+        "af2d86cf1af1262163532acf5734a2e48c1e636ff20f819eced600e25fccd71e"
+      ],
+      "download_rtp_decode.edkcs": [
+        7,
+        "0x128220",
+        9696,
+        "0b1b26c132ed228c020e6ffcc5f72c9a9967818fc5935dcad4409e39ff8f0e4b"
+      ],
+      "download_sdp_send.edkcs": [
+        7,
+        "0x12a800",
+        131636,
+        "e2f87eb7fcbcc2b3200cf461805db707aa7c4154d217881045eed9c453ca5fa7"
+      ],
+      "download_sdp_send_3091.edkcs": [
+        7,
+        "0x14aa34",
+        131636,
+        "14ef88da74f65fb8f96ae058af0f6143ed715f1d184210b20739d4615ab6fef7"
+      ],
+      "download_source_sync.edkcs": [
+        7,
+        "0x16ac68",
+        16364,
+        "95bf16ff35969394f85f5c1041ae530c2163727cfc9b6c74d5c667e6ffd2e7f7"
+      ],
+      "download_splitter.edkcs": [
+        7,
+        "0x16ec54",
+        15524,
+        "8c1087345ab75f0f201b8b14fe4d1a06c9b6eb59ad0d88dab26a8d861a7aeca0"
+      ],
+      "download_swbs.edkcs": [
+        7,
+        "0x1728f8",
+        42200,
+        "d209d14dcde1988af77a304e0206f33c5e6c3a9249a3811c9b2b327e774b90f1"
+      ],
+      "download_switched_passthrough_consumer.edkcs": [
+        7,
+        "0x17cdd0",
+        4320,
+        "525cf25a48df909ffc5caff20e442c08ace040db542a7f9e1a9dce752c55155e"
+      ],
+      "download_wind_noise_detect.edkcs": [
+        7,
+        "0x17deb0",
+        6868,
+        "e8f5e17ef05c9d25e03d2a353a07d08e90d2babb17dd305ee1496fb1b6510544"
+      ],
+      "find_me.aac": [
+        7,
+        "0x17f984",
+        9898,
+        "03f386c98bb2fca6f425826d9929d3cf3988f19dd9dcb957687fabdd2ecf5c63"
+      ],
+      "fit_test.aac": [
+        7,
+        "0x182030",
+        65560,
+        "2c1c3db4fb0e849035e49ba78902878bcd5e4ba92fd1f5a3d89d1a7dcec4a046"
+      ],
+      "link_loss.aac": [
+        7,
+        "0x192048",
+        7711,
+        "47fb70b818003360acd489250ed56e681c1e20d9a6406f5ef359476fdd290d4d"
+      ],
+      "maximum_volume.aac": [
+        7,
+        "0x193e68",
+        4128,
+        "ebddb4b54b40857a9742eced8a760997b90cc8e4f93039c0f9a9830abdb16328"
+      ],
+      "pass_through.aac": [
+        7,
+        "0x194e88",
+        5108,
+        "185dbcdd0d08166e4b2a32a2bc6edfa171d2854d92a771e06ebf62fe489fc09c"
+      ],
+      "relax.aac": [
+        7,
+        "0x19627c",
+        21524,
+        "07253378153c5b1191189f6438408ca21538a98e0a4d1828727ae712c29328b0"
+      ],
+      "ringtone.aac": [
+        7,
+        "0x19b690",
+        30353,
+        "a0d6b972f645e1cefc46ea70d346b2a6c812e55c8771e0a85f2d191c4633ed91"
+      ]
+    },
+    "services": [
+      [
+        9,
+        "0x33c000",
+        "0x1",
+        "1801"
+      ],
+      [
+        9,
+        "0x33c018",
+        "0x2",
+        "1800"
+      ],
+      [
+        9,
+        "0x33c030",
+        "0x4",
+        "1846"
+      ],
+      [
+        9,
+        "0x33c048",
+        "0x8",
+        "1850"
+      ],
+      [
+        9,
+        "0x33c060",
+        "0x10",
+        "184e"
+      ],
+      [
+        9,
+        "0x33c078",
+        "0x20",
+        "1844"
+      ],
+      [
+        9,
+        "0x33c090",
+        "0x40",
+        "1849"
+      ],
+      [
+        9,
+        "0x33c0a8",
+        "0x80",
+        "184f"
+      ],
+      [
+        9,
+        "0x33c0c0",
+        "0x100",
+        "2587db3cce704fc9935f777ab4188fd7"
+      ],
+      [
+        9,
+        "0x33c0d8",
+        "0x200",
+        "184c"
+      ],
+      [
+        9,
+        "0x33c0f0",
+        "0x400",
+        "1824"
+      ],
+      [
+        9,
+        "0x33c108",
+        "0x800",
+        "1855"
+      ],
+      [
+        9,
+        "0x33c120",
+        "0x1000",
+        "1853"
+      ],
+      [
+        9,
+        "0x33c138",
+        "0x2000",
+        "1812"
+      ],
+      [
+        9,
+        "0x33c150",
+        "0x4000",
+        "180a"
+      ],
+      [
+        9,
+        "0x33c168",
+        "0x8000",
+        "180f"
+      ],
+      [
+        9,
+        "0x33c180",
+        "0x10000",
+        "1813"
+      ],
+      [
+        9,
+        "0x33c198",
+        "0x20000",
+        "89d3502b0f36433a8ef4c502ad55f8dc"
+      ],
+      [
+        9,
+        "0x33c1b0",
+        "0x40000",
+        "7905f431b5ce4e99a40f4b1e122d00d0"
+      ],
+      [
+        9,
+        "0x33c1c8",
+        "0x80000",
+        "184d"
+      ],
+      [
+        9,
+        "0x33c1e0",
+        "0x100000",
+        "1858"
+      ],
+      [
+        9,
+        "0x33c1f8",
+        "0x200000",
+        "12994b7e6d4742158c9eaae9a1095ba3"
+      ]
+    ],
+    "announcements": [],
+    "refs": {
+      "BapServerUnicastInit": "0x334a71",
+      "l_lc3": "0x30c35f",
+      "r_lc3": "0x30c250",
+      "l_temper": "0x30c38f",
+      "l_inear": "0x30c398",
+      "download_lc3_decode_sco_iso.edkcs": "0x323ddf"
+    }
+  }
+]

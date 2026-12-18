@@ -1,0 +1,78 @@
+{
+  "3Pro3.9.7.bin": {
+    "size": 3594184,
+    "counts": {
+      "sample48k": 2,
+      "edkcs": 22,
+      "aptx": 8,
+      "adaptive": 4,
+      "sqs": 2,
+      "qss": 1,
+      "qhs": 1
+    },
+    "rows": 40
+  },
+  "3Pro3.8.6.bin": {
+    "size": 3579636,
+    "counts": {
+      "sample48k": 2,
+      "edkcs": 22,
+      "aptx": 8,
+      "adaptive": 4,
+      "sqs": 1,
+      "qss": 1,
+      "qhs": 2
+    },
+    "rows": 40
+  },
+  "2.12.2.bin": {
+    "size": 3134320,
+    "counts": {
+      "sample48k": 3,
+      "edkcs": 35,
+      "aptx": 8,
+      "adaptive": 4,
+      "sqs": 1,
+      "qss": 1,
+      "qhs": 1
+    },
+    "rows": 53
+  },
+  "2.12.6.bin": {
+    "size": 3138388,
+    "counts": {
+      "sample48k": 3,
+      "edkcs": 35,
+      "aptx": 8,
+      "adaptive": 4,
+      "sqs": 1,
+      "qss": 1,
+      "qhs": 1
+    },
+    "rows": 53
+  },
+  "2.58.3.bin": {
+    "size": 3479068,
+    "counts": {
+      "edkcs": 48,
+      "aptx": 10,
+      "adaptive": 4,
+      "ldac": 5,
+      "qhs": 2,
+      "lossless": 1
+    },
+    "rows": 70
+  },
+  "2.58.5.bin": {
+    "size": 3589480,
+    "counts": {
+      "edkcs": 51,
+      "aptx": 10,
+      "adaptive": 4,
+      "ldac": 5,
+      "qhs": 2,
+      "lossless": 1
+    },
+    "rows": 73
+  }
+}

@@ -1,0 +1,12 @@
+    currentlyActiveGroupId: 1
+    mActiveAudioOutDevice: XX:XX:XX:XX:CD:AF
+    == Group (gID): 1 == 
+    ■ Group (gID): 1, Enabled, Active (confirmed)
+      Current state: STREAMING (0x04),	target state: STREAMING (0x04),	cig state: CREATED (0x02)
+      Configuration context type: MEDIA
+      Current Codec ID: 6,	pending reconfiguration: 0
+      Stream config: "Two-OneChan-SnkAse-Lc3_48_4_High_Reliability"
+      == CISes (2):
+	  Audio Locations: Sink= left/right, Source= left/right
+	    1    true     sink    0   / 9           120   120       15    STREAMING (0x04)         CONNECTED (0x03)        CONFIGURED (0x02)  
+	    2    true     sink    1   / 10          120   120       15    STREAMING (0x04)         CONNECTED (0x03)        CONFIGURED (0x02)  

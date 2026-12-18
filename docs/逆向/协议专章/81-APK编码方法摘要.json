@@ -1,0 +1,156 @@
+{
+  "Lcom/vivo/service/connection/profile/A2dpHelper;": [
+    {
+      "method": "getCodeNameFromBluetoothCodecConfigAndroidT(Landroid/bluetooth/BluetoothCodecConfig; I Ljava/lang/String; Landroid/bluetooth/BluetoothDevice; Z)Ljava/lang/String;",
+      "strings": [
+        "v0, \"AAC\"",
+        "v1, \"aptX Adaptive\"",
+        "v0, \"aptX\"",
+        "v2, \"LDAC\"",
+        "v5, \"aptX Lossless\"",
+        "v4, \"aptX HD\"",
+        "v4, \"aptX TWS+\"",
+        "v4, \"LHDC V5\"",
+        "v5, \"LHDC Lossless\"",
+        "v5, \"LHDC 5.0\""
+      ]
+    },
+    {
+      "method": "isConfigIsAdaptive(Landroid/bluetooth/BluetoothCodecConfig;)Z",
+      "strings": [
+        "v0, \"aptX Adaptive\""
+      ]
+    },
+    {
+      "method": "isSupportAPTXadaptive(Landroid/bluetooth/BluetoothDevice;)Z",
+      "strings": [
+        "v2, \"aptX Adaptive\""
+      ]
+    },
+    {
+      "method": "isSupportAptxLosslessAndroidT(Landroid/bluetooth/BluetoothDevice; Landroid/bluetooth/BluetoothCodecConfig; Z)Z",
+      "strings": [
+        "v1, \"isSupportAptxLosslessAndroidT, codecConfig: \""
+      ]
+    },
+    {
+      "method": "isSupportAptxLosslessUnderAndroidT(Landroid/bluetooth/BluetoothDevice; Z)Z",
+      "strings": [
+        "v1, \"isSupportAptxLosslessUnderAndroidT\""
+      ]
+    },
+    {
+      "method": "isAptXLosslessSelectable(Landroid/bluetooth/BluetoothDevice;)Z",
+      "strings": [
+        "v0, \"isAptXLosslessSelectable: \"",
+        "v2, \"isAptXLosslessSelectable\"",
+        "v0, \"isAptXLosslessSelectable error\""
+      ]
+    },
+    {
+      "method": "setPhoneLHDC(Landroid/bluetooth/BluetoothDevice;)V",
+      "strings": [
+        "v4, \"setPhoneLHDC， result: \"",
+        "v4, \"setPhoneLHDC, device null !\"",
+        "v5, \"setPhoneLHDC error:\""
+      ]
+    }
+  ],
+  "Lcom/vivo/tws/appfunctions/screenadapter/k;": [
+    {
+      "method": "k(Ljava/lang/String;)Ljava/lang/String;",
+      "strings": [
+        "v0, \"aptX Adaptive\"",
+        "v0, \"aptX Lossless\"",
+        "v0, \"LHDC 5.0\"",
+        "v0, \"LDAC\"",
+        "v0, \"AAC\"",
+        "v0, \"LHDC Lossless\"",
+        "v1, \"SBC\""
+      ]
+    }
+  ],
+  "Lur/a;": [
+    {
+      "method": "r(Landroid/bluetooth/BluetoothDevice; Z)Z",
+      "strings": [
+        "v1, \"isAptXLosslessSelectable: \"",
+        "v3, \"isAptXLosslessSelectable\"",
+        "v1, \"isAptXLosslessSelectable error:\""
+      ]
+    },
+    {
+      "method": "s(Landroid/bluetooth/BluetoothDevice; Landroid/bluetooth/BluetoothCodecConfig; Z)Z",
+      "strings": [
+        "v1, \"isSupportAptxLosslessAndroidT, codecConfig: \"",
+        "v2, \"dealLosslessNoCode, codecConfig: \"",
+        "v3, \"aptX Adaptive\""
+      ]
+    },
+    {
+      "method": "m(Landroid/bluetooth/BluetoothDevice; Z)Ljava/lang/String;",
+      "strings": [
+        "v12, \"AAC\"",
+        "v14, \"aptX Adaptive\"",
+        "v1, \"aptX\"",
+        "v8, \"LDAC\"",
+        "v11, \"aptX Lossless\"",
+        "v0, \"aptX HD\"",
+        "v0, \"aptX TWS+\"",
+        "v0, \"LHDC V5\"",
+        "v11, \"LHDC Lossless\"",
+        "v11, \"LHDC 5.0\"",
+        "v0, \"isSupportAptxLosslessUnderAndroidT\""
+      ]
+    }
+  ],
+  "Lyp/b;": [
+    {
+      "method": "a(Lyp/b;)V",
+      "strings": [
+        "v15, \"aptX Adaptive\"",
+        "v1, \"LDAC\""
+      ]
+    },
+    {
+      "method": "d(Ljava/lang/String;)I",
+      "strings": [
+        "v0, \"aptX Adaptive\"",
+        "v0, \"aptX Lossless\"",
+        "v0, \"LHDC 5.0\"",
+        "v0, \"LDAC\"",
+        "v0, \"SBC\"",
+        "v0, \"AAC\"",
+        "v0, \"LHDC Lossless\""
+      ]
+    },
+    {
+      "method": "g()V",
+      "strings": [
+        "v2, \"setPhoneLHDC, PROFILE: \"",
+        "v0, \"setPhoneLHDC， result: \"",
+        "v5, \"setPhoneLHDC, device null !\"",
+        "v0, \"setPhoneLHDC error:\""
+      ]
+    },
+    {
+      "method": "j(Z)V",
+      "strings": [
+        "v7, \"LDAC\"",
+        "v12, \"isSupportLDAC， earSupport: \"",
+        "v3, \"isSupportLDAC， codecStatus null \"",
+        "v11, \"isSupportLHDC， earSupport: \"",
+        "v3, \"isSupportLHDC， codecStatus null \"",
+        "v12, \"isSupportLHDC, codecConfigs:\"",
+        "v3, \"isSupportAptxLossless, codecConfig is null\"",
+        "v3, \"isSupportAptxLosslessUnderAndroidT\"",
+        "v3, \"aptX Adaptive\"",
+        "v4, \"SBC\"",
+        "v3, \"aptX Lossless\"",
+        "v3, \"AAC\"",
+        "v3, \"LHDC 5.0\"",
+        "v3, \"LHDC Lossless\""
+      ]
+    }
+  ]
+}

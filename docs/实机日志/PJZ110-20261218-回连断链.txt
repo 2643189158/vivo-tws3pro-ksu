@@ -1,0 +1,31 @@
+PJZ110 · 2026-12-18 · 耳机连接记录摘录（手机本地时间）
+BR 为经典蓝牙，LE 为低功耗蓝牙。末两列为连接句柄、状态或断开原因。
+断开原因 0x16 本机结束连接，0x13 对端结束连接，0x8 超时。仅据此无法判断提示次数或发起应用。
+
+18 05:24:24.698 BR connect 22 0
+18 05:24:26.032 BR disconnect 22 0x16
+18 05:24:30.280 BR connect 2 58
+18 05:24:30.499 BR connect 1 0
+18 05:24:32.738 LE connect 3 0
+18 08:36:09.877 LE disconnect 3 0x13
+18 08:36:10.142 BR disconnect 1 0x13
+18 08:36:18.355 BR connect 8 4
+18 12:04:24.947 BR connect 7 0
+18 12:04:27.298 LE connect 9 0
+18 12:04:59.615 LE disconnect 9 0x13
+18 12:05:00.169 BR disconnect 7 0x13
+18 12:05:05.825 BR connect 12 0
+18 12:05:08.072 LE connect 14 0
+18 12:05:28.421 BR connect 13 0
+18 12:05:29.881 BR disconnect 13 0x16
+18 12:05:30.369 BR connect 18 0
+18 12:05:53.631 LE disconnect 14 0x13
+18 12:05:54.138 BR disconnect 18 0x16
+18 12:06:16.859 BR connect 22 0
+18 12:06:19.346 LE connect 2 0
+18 12:06:39.074 BR disconnect 22 0x8
+18 12:06:45.839 BR connect 5 0
+18 12:06:47.386 BR disconnect 5 0x16
+18 12:06:48.450 BR connect 7 0
+18 12:07:08.566 LE disconnect 2 0x13
+18 12:07:08.823 BR disconnect 7 0x13

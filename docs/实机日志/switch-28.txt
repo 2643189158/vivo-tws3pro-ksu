@@ -1,0 +1,40 @@
+	    5    false    source  255 / 65535       0     0         0     IDLE (0x00)              IDLE (0x00)             IDLE (0x00)        
+	    6    false    source  255 / 65535       0     0         0     IDLE (0x00)              IDLE (0x00)             IDLE (0x00)        
+	    7    false    source  255 / 65535       0     0         0     IDLE (0x00)              IDLE (0x00)             IDLE (0x00)        
+	    8    false    source  255 / 65535       0     0         0     IDLE (0x00)              IDLE (0x00)             IDLE (0x00)        
+      ● PACS [xx:xx:xx:xx:cd:af]:
+	  == Sink PACs:
+	    • Value handle: 0x002e, CCC handle: 0x002f
+		· CodecId (Coding format: 0x06, Vendor company ID: 000000, Vendor codec ID: 000000)
+		    Codec specific capabilities:
+			Supported Sampling Frequencies: 48 [kHz]
+			Supported Frame Durations: 7.5|10|7.5 preferred [ms]
+			Supported Audio Channel Count: 1 channel/s
+			Supported Octets Per Codec Frame: Minimum: 75, Maximum: 100
+			Supported Max Codec Frames Per SDU: 2 frame/s
+		    Metadata: type: 1	len: 2	data: 9800
+
+		· CodecId (Coding format: 0x06, Vendor company ID: 000000, Vendor codec ID: 000000)
+		    Codec specific capabilities:
+			Supported Sampling Frequencies: 16|24|32 [kHz]
+			Supported Frame Durations: 7.5|10|10 preferred [ms]
+			Supported Audio Channel Count: 1 channel/s
+			Supported Octets Per Codec Frame: Minimum: 40, Maximum: 80
+			Supported Max Codec Frames Per SDU: 2 frame/s
+		    Metadata: type: 1	len: 2	data: D200
+
+	    • Value handle: 0x0031, CCC handle: 0x0032
+		· CodecId (Coding format: 0x06, Vendor company ID: 000000, Vendor codec ID: 000000)
+		    Codec specific capabilities:
+         1797144540.302 12984 13087 I TwsRoute: begin 1-1 rollback=false
+         1797144541.672 12984 12984 I TwsRoute: codec request 1-1
+         1797144543.482 12984 12984 I TwsRoute: 切换成功
+         1797144576.641 12984 14171 I TwsRoute: begin 16-1 rollback=false
+         1797144576.994 12984 12984 I TwsRoute: codec request 16-1
+         1797144578.804 12984 12984 I TwsRoute: 切换成功
+         1797144592.705 12984 14171 I TwsRoute: begin le rollback=false
+         1797144604.364 12984 12984 I TwsRoute: 切换成功
+ok|系统 LE 组 1|LC3 · 48 kHz · MEDIA · 正在传输，2 个下行端点
+ok|下行码率|124 kbps × 2 · 合计 248 kbps
+info|SDU|155 字节 · 间隔 10 ms
+info|呈现延迟|40 ms · 端到端延迟未测

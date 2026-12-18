@@ -1,0 +1,27 @@
+Thu Dec 17 20:55:18 CST 2026
+source|losslessFrames|25/25
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+source|rateEpoch|1797512120166
+source|rateTtl|0.3
+source|codec|aptX Adaptive · 44.1 kHz
+accepted|codec|aptX Adaptive
+event|wearLeft|1,75
+event|wearRight|1,2961
+mode6|1797512121|BR-cd:af-44100-18001.4261.19030
+source|losslessFrames|95/95
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+source|rateEpoch|1797512121213
+source|rateTtl|0.3
+[07:31:59.226][12-17 20:55:01.241][I][04432] [BluetoothQualityReportNativeCallback] BQR: {
+    mQualityReportId: Quality monitor(0x01), mPacketType: TYPE_DH3(0x13), mConnectionHandle: 0x0004, mConnectionRole: 0(0), mTxPowerLevel: 6, mRssi: -49, mSnr: 0, mUnusedAfhChannelCount
+    mAfhSelectUnidealChannelCount: 0, mLsto: 8000, mPiconetClock: 0x0554AAF5, mRetransmissionCount: 106, mNoRxCount: 106, mNakCount: 0, mLastTxAckTimestamp: 0x0554AACE, mFlowOffCount: 0
+[07:32:05.227][12-17 20:55:07.242][I][04432] [BluetoothQualityReportNativeCallback] BQR: {
+    mQualityReportId: Quality monitor(0x01), mPacketType: TYPE_DH3(0x13), mConnectionHandle: 0x0004, mConnectionRole: 0(0), mTxPowerLevel: 6, mRssi: -45, mSnr: 0, mUnusedAfhChannelCount
+    mAfhSelectUnidealChannelCount: 0, mLsto: 8000, mPiconetClock: 0x0554F5F5, mRetransmissionCount: 120, mNoRxCount: 120, mNakCount: 0, mLastTxAckTimestamp: 0x0554F5D2, mFlowOffCount: 0
+[07:32:11.226][12-17 20:55:13.242][I][04432] [BluetoothQualityReportNativeCallback] BQR: {
+    mQualityReportId: Quality monitor(0x01), mPacketType: TYPE_DH3(0x13), mConnectionHandle: 0x0004, mConnectionRole: 0(0), mTxPowerLevel: 6, mRssi: -47, mSnr: 0, mUnusedAfhChannelCount
+    mAfhSelectUnidealChannelCount: 0, mLsto: 8000, mPiconetClock: 0x055540F7, mRetransmissionCount: 105, mNoRxCount: 105, mNakCount: 0, mLastTxAckTimestamp: 0x055540DA, mFlowOffCount: 0
+[07:32:17.228][12-17 20:55:19.243][I][04432] [BluetoothQualityReportNativeCallback] BQR: {
+    mQualityReportId: Quality monitor(0x01), mPacketType: TYPE_DH3(0x13), mConnectionHandle: 0x0004, mConnectionRole: 0(0), mTxPowerLevel: 6, mRssi: -48, mSnr: 0, mUnusedAfhChannelCount
+    mAfhSelectUnidealChannelCount: 0, mLsto: 8000, mPiconetClock: 0x05558BF8, mRetransmissionCount: 121, mNoRxCount: 119, mNakCount: 2, mLastTxAckTimestamp: 0x05558BDA, mFlowOffCount: 0

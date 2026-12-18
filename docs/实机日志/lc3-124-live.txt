@@ -1,0 +1,14 @@
+Sun Dec 13 14:27:01 CST 2026
+    currentlyActiveGroupId: 1
+    mActiveAudioOutDevice: XX:XX:XX:XX:CD:AF
+      Current state: STREAMING (0x04),	target state: STREAMING (0x04),	cig state: CREATED (0x02)
+      Stream config: "Two-OneChan-SnkAse-Lc3_48_6_High_Reliability"
+      Presentation delay for playback (sink): 40000 us
+	    1    true     sink    0   / 5           155   120       15    STREAMING (0x04)         CONNECTED (0x03)        CONFIGURED (0x02)  
+	    2    true     sink    1   / 6           155   120       15    STREAMING (0x04)         CONNECTED (0x03)        CONFIGURED (0x02)  
+          SDU Interval: 10000
+          Sequence number mismatch (count): 0
+          Event lost (count): 0
+          SDU Interval: 10000
+          Sequence number mismatch (count): 0
+          Event lost (count): 0

@@ -1,0 +1,10 @@
+只保留目标配对与系统媒体阶段，不记录地址或密钥。时钟：中国标准时。
+2026-12-16T21:15:46+08:00 bonded_target_acl=['YN'] other_target_acl=[] media_counts={'currentlyActiveGroupId': '-1', 'mA2dpConnectedDeviceNum': '1', 'mLeAudioConnectedDeviceNum': '0'}
+2026-12-16T21:17:31+08:00 bonded_target_acl=['YN'] other_target_acl=[] media_counts={'currentlyActiveGroupId': '-1', 'mA2dpConnectedDeviceNum': '0', 'mLeAudioConnectedDeviceNum': '0'}
+2026-12-16T21:17:34+08:00 bonded_target_acl=[] other_target_acl=['NN'] media_counts={'currentlyActiveGroupId': '-1', 'mA2dpConnectedDeviceNum': '0', 'mLeAudioConnectedDeviceNum': '0'}
+2026-12-16T21:17:44+08:00 bonded_target_acl=['YN'] other_target_acl=[] media_counts={'currentlyActiveGroupId': '-1', 'mA2dpConnectedDeviceNum': '1', 'mLeAudioConnectedDeviceNum': '0'}
+2026-12-16T21:18:00+08:00 bonded_target_acl=[] other_target_acl=['NN'] media_counts={'currentlyActiveGroupId': '-1', 'mA2dpConnectedDeviceNum': '0', 'mLeAudioConnectedDeviceNum': '0'}
+2026-12-16T21:19:20+08:00 bonded_target_acl=[] other_target_acl=['NY'] media_counts={'currentlyActiveGroupId': '-1', 'mA2dpConnectedDeviceNum': '0', 'mLeAudioConnectedDeviceNum': '0'}
+2026-12-16T21:19:29+08:00 bonded_target_acl=['YY'] other_target_acl=[] media_counts={'currentlyActiveGroupId': '-1', 'mA2dpConnectedDeviceNum': '0', 'mLeAudioConnectedDeviceNum': '0'}
+2026-12-16T21:19:32+08:00 bonded_target_acl=['YY'] other_target_acl=[] media_counts={'currentlyActiveGroupId': '-1', 'mA2dpConnectedDeviceNum': '1', 'mLeAudioConnectedDeviceNum': '0'}
+2026-12-16T21:19:36+08:00 bonded_target_acl=['YN'] other_target_acl=[] media_counts={'currentlyActiveGroupId': '-1', 'mA2dpConnectedDeviceNum': '1', 'mLeAudioConnectedDeviceNum': '0'}

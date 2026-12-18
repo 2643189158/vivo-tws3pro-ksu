@@ -1,0 +1,6 @@
+[07:30:57.574][12-17 20:53:59.589][I][07267] [OplusHeadsetStateMachine] processVendorSpecificAt: unsupported command: +VLWEAR=0
+[07:30:57.631][12-17 20:53:59.646][W][04432] [OplusAvrcpTargetServiceExtImpl] oplusHandlePassthroughCmd  (event 70) pushed true
+[07:30:57.660][12-17 20:53:59.676][W][04432] [OplusAvrcpTargetServiceExtImpl] oplusHandlePassthroughCmd  (event 70) pushed false
+[07:31:02.078][12-17 20:54:04.093][I][07267] [OplusHeadsetStateMachine] processVendorSpecificAt: unsupported command: +VLWEAR=1
+[07:31:02.132][12-17 20:54:04.147][W][04432] [OplusAvrcpTargetServiceExtImpl] oplusHandlePassthroughCmd  (event 68) pushed true
+[07:31:02.146][12-17 20:54:04.162][W][04432] [OplusAvrcpTargetServiceExtImpl] oplusHandlePassthroughCmd  (event 68) pushed false

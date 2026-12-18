@@ -1,0 +1,30 @@
+			Supported Sampling Frequencies: 48 [kHz]
+			Supported Frame Durations: 7.5|10|7.5 preferred [ms]
+			Supported Audio Channel Count: 1 channel/s
+			Supported Octets Per Codec Frame: Minimum: 75, Maximum: 100
+			Supported Max Codec Frames Per SDU: 2 frame/s
+			Supported Sampling Frequencies: 16|24|32 [kHz]
+			Supported Frame Durations: 7.5|10|10 preferred [ms]
+			Supported Audio Channel Count: 1 channel/s
+			Supported Octets Per Codec Frame: Minimum: 40, Maximum: 80
+			Supported Max Codec Frames Per SDU: 2 frame/s
+			Supported Sampling Frequencies: 16|24|32|48 [kHz]
+			Supported Frame Durations: 7.5|10|10 preferred [ms]
+			Supported Audio Channel Count: 1 channel/s
+			Supported Octets Per Codec Frame: Minimum: 30, Maximum: 155
+			Supported Max Codec Frames Per SDU: 2 frame/s
+			Supported Sampling Frequencies: 16 [kHz]
+			Supported Frame Durations: 7.5|10|7.5 preferred [ms]
+			Supported Audio Channel Count: 1 channel/s
+			Supported Octets Per Codec Frame: Minimum: 30, Maximum: 40
+			Supported Max Codec Frames Per SDU: 2 frame/s
+			Supported Sampling Frequencies: 48 [kHz]
+			Supported Frame Durations: 7.5|10|10 preferred [ms]
+			Supported Audio Channel Count: 1 channel/s
+			Supported Octets Per Codec Frame: Minimum: 75, Maximum: 100
+			Supported Max Codec Frames Per SDU: 2 frame/s
+			Supported Sampling Frequencies: 16|24|32 [kHz]
+			Supported Frame Durations: 7.5|10|10 preferred [ms]
+			Supported Audio Channel Count: 1 channel/s
+			Supported Octets Per Codec Frame: Minimum: 40, Maximum: 80
+			Supported Max Codec Frames Per SDU: 2 frame/s

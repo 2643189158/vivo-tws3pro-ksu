@@ -1,0 +1,496 @@
+20:51:42
+20:51:43
+mode6|1797511902|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/8
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:43
+mode6|1797511903|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/16
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:43
+mode6|1797511903|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/28
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:43
+mode6|1797511903|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/36
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:44
+mode6|1797511904|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/48
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:44
+mode6|1797511904|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/56
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:44
+mode6|1797511904|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/64
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:44
+mode6|1797511904|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/76
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:45
+mode6|1797511905|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/84
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:45
+mode6|1797511905|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/93
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:45
+mode6|1797511905|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/103
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:45
+mode6|1797511905|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/114
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:46
+mode6|1797511906|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/121
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:46
+mode6|1797511906|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/134
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:46
+mode6|1797511906|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/8
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:47
+mode6|1797511907|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/19
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:47
+mode6|1797511907|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/28
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:47
+mode6|1797511907|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/36
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:47
+mode6|1797511907|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/48
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:48
+mode6|1797511908|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/56
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:48
+mode6|1797511908|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|0/68
+rate|frame|434.3 kbps
+source|rate|DSP L4 · 760 B × 2 路 / 28.0 ms · 帧参数换算
+20:51:48
+mode6|1797511908|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|7/77
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:48
+mode6|1797511908|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|27/97
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:49
+mode6|1797511909|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|45/115
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:49
+mode6|1797511909|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|62/132
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:49
+mode6|1797511909|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|18/18
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:50
+mode6|1797511909|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|36/36
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:50
+mode6|1797511910|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|54/54
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:50
+mode6|1797511910|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|71/71
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:50
+mode6|1797511910|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|89/89
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:51
+mode6|1797511911|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|106/106
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:51
+mode6|1797511911|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|126/126
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:51
+mode6|1797511911|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|10/10
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:51
+mode6|1797511911|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|24/24
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:52
+mode6|1797511912|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|45/45
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:52
+mode6|1797511912|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|65/65
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:52
+mode6|1797511912|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|82/82
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:53
+mode6|1797511912|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|100/100
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:53
+mode6|1797511913|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|115/115
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:53
+mode6|1797511913|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|1/1
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:53
+mode6|1797511913|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|22/22
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:54
+mode6|1797511914|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|36/36
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:54
+mode6|1797511914|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|57/57
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:54
+mode6|1797511914|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|75/75
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:54
+mode6|1797511914|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|93/93
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:55
+mode6|1797511915|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|109/109
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:55
+mode6|1797511915|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|128/128
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:55
+mode6|1797511915|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|15/15
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:56
+mode6|1797511915|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|29/29
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:56
+mode6|1797511916|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|49/49
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:56
+mode6|1797511916|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|70/70
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:56
+mode6|1797511916|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|84/84
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:57
+mode6|1797511917|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|105/105
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:57
+mode6|1797511917|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|119/119
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:57
+mode6|1797511917|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|6/6
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:57
+mode6|1797511917|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|25/25
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:58
+mode6|1797511918|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|40/40
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:58
+mode6|1797511918|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|57/57
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:58
+mode6|1797511918|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|76/76
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:58
+mode6|1797511918|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|97/97
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:59
+mode6|1797511919|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|117/117
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:59
+mode6|1797511919|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|133/133
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:51:59
+mode6|1797511919|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|19/19
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:00
+mode6|1797511920|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|35/35
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:00
+mode6|1797511920|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|53/53
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:00
+mode6|1797511920|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|71/71
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:00
+mode6|1797511920|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|88/88
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:01
+mode6|1797511921|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|109/109
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:01
+mode6|1797511921|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|128/128
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:01
+mode6|1797511921|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|10/10
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:02
+mode6|1797511921|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|30/30
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:02
+mode6|1797511922|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|48/48
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:02
+mode6|1797511922|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|66/66
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:02
+mode6|1797511922|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|85/85
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:03
+mode6|1797511923|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|100/100
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:03
+mode6|1797511923|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|120/120
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:03
+mode6|1797511923|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|1/1
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:03
+mode6|1797511923|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|22/22
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:04
+mode6|1797511924|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|41/41
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:04
+mode6|1797511924|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|56/56
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:04
+mode6|1797511924|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|78/78
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:05
+mode6|1797511924|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|95/95
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:05
+mode6|1797511925|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|113/113
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:05
+mode6|1797511925|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|131/131
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:05
+mode6|1797511925|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|17/17
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:06
+mode6|1797511926|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|35/35
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:06
+mode6|1797511926|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|52/52
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:06
+mode6|1797511926|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|70/70
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:06
+mode6|1797511926|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|84/84
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:07
+mode6|1797511927|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|109/109
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:07
+mode6|1797511927|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|126/126
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:07
+mode6|1797511927|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|12/12
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:08
+mode6|1797511928|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|31/31
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:08
+mode6|1797511928|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|49/49
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:08
+mode6|1797511928|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|64/64
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:08
+mode6|1797511928|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|83/83
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:09
+mode6|1797511929|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|104/104
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:09
+mode6|1797511929|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|120/120
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算
+20:52:09
+mode6|1797511929|BR-cd:af-44100-18001.4261.18922
+source|losslessFrames|133/133
+rate|frame|1024.0 kbps
+source|rate|DSP L5 Lossless · 960 B × 2 路 / 15.0 ms · 帧参数换算

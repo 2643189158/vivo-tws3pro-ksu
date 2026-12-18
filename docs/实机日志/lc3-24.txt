@@ -1,0 +1,5 @@
+4
+-13 14:11:40.948][D][21071] [client.cc:5548]connectionReady: group_id:1, deviceDualModeSupport: false CheckNeedBrCoexist: true
+-13 14:11:43.744][I][21071] [device_groups.cc:1349]UpdateAudioSetConfigurationCache: config: MEDIA -> Two-OneChan-SnkAse-Lc3_48_4_High_Reliability, use_preference: false
+-13 14:11:43.956][E][21071] [client.cc:1501]SetGameConfigAndStartStream: BR coexist not supported, skip
+-13 14:11:43.964][I][21071] [client.cc:4515]OnGattDisconnected: xx:xx:xx:xx:cd:af, autoconnect false, reason 0x16, connection state DISCONNECTING (0x03)

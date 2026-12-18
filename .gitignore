@@ -13,6 +13,8 @@ logs/
 *.bak
 .DS_Store
 Thumbs.db
+# docs/ 下的 .log 为归档取证证据，不按本地日志忽略
+!docs/**/*.log
 # 组包输出
 build/
 dist/

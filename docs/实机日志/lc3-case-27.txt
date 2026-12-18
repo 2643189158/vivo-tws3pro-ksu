@@ -1,0 +1,17 @@
+Sun Dec 13 14:37:26 CST 2026
+         1797143729.908 32164 32164 I TwsRoute: LC3 active group=1 output=BluetoothLeAudioCodecConfig [codecName=LC3,mCodecType=0,mCodecId=0,mCodecPrior
+         1797143807.691 23180 23180 I TwsRoute: LC3 case listener ready
+         1797143831.742  4284  4693 I VivoTwsKsu: TWS case guard: keep existing pairing on LE disconnect
+         1797143836.006 23180 23180 I TwsRoute: LC3 case ACL connected, checking policy
+         1797143836.017 23180 23180 I TwsRoute: LC3 policy=100 state=0
+         1797143836.017 23180 23180 I TwsRoute: LC3 reconnect=true
+         1797143839.023 23180 23180 I TwsRoute: LC3 activate=true
+         1797143840.027 23180 23180 I TwsRoute: LC3 active group=1 output=BluetoothLeAudioCodecConfig [codecName=LC3,mCodecType=0,mCodecId=0,mCodecPrior
+cd:af up 2026-12-13 14:37:24.592
+1
+    XX:XX:XX:XX:CD:AF(Public ) => XX:XX:XX:XX:CD:AF(Public ) [ DUAL ] [0x248404] [Pairing Algorithm BR/EDR: 3 LE: 3] [ACL BR/EDR:N LE:Y] [ Encryption status(BR/EDR): N/A LE: EncryptionStatus{keySize=16, algorithm=2]] vivo TWS 3 Pro
+    currentlyActiveGroupId: 1
+      Current state: STREAMING (0x04),	target state: STREAMING (0x04),	cig state: CREATED (0x02)
+      Stream config: "Two-OneChan-SnkAse-Lc3_48_6_High_Reliability"
+	    1    true     sink    0   / 6           155   120       15    STREAMING (0x04)         CONNECTED (0x03)        CONFIGURED (0x02)  
+	    2    true     sink    1   / 7           155   120       15    STREAMING (0x04)         CONNECTED (0x03)        CONFIGURED (0x02)  

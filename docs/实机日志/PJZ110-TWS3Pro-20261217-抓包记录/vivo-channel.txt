@@ -1,0 +1,13 @@
+12-17 20:50:11.972  6010  6010 I TwsPanel: origin query fetchHqCurrentCodec
+12-17 20:50:11.973  6010  8033 I VivoTrace80: TX v4 flags=0 cmd=604 rsp=0 len=0
+12-17 20:50:12.423  6010  6010 I TwsPanel: origin query fetchHqCodecIndex
+12-17 20:50:12.423  6010  8033 I VivoTrace80: TX v4 flags=0 cmd=599 rsp=0 len=0
+12-17 20:50:12.871  6010  6010 I TwsPanel: origin query fetchHqCodecConfig
+12-17 20:50:12.872  6010  8033 I VivoTrace80: TX v4 flags=0 cmd=600 rsp=0 len=0
+12-17 20:50:17.616  6010  8032 I VivoTrace80: RX v4 flags=0 cmd=576 rsp=1 len=18
+12-17 20:50:30.826  6010  6010 I TwsPanel: origin query fetchHqCurrentCodec
+12-17 20:50:30.826  6010  8033 I VivoTrace80: TX v4 flags=0 cmd=604 rsp=0 len=0
+12-17 20:50:31.277  6010  6010 I TwsPanel: origin query fetchHqCodecIndex
+12-17 20:50:31.278  6010  8033 I VivoTrace80: TX v4 flags=0 cmd=599 rsp=0 len=0
+12-17 20:50:31.727  6010  6010 I TwsPanel: origin query fetchHqCodecConfig
+12-17 20:50:31.727  6010  8033 I VivoTrace80: TX v4 flags=0 cmd=600 rsp=0 len=0

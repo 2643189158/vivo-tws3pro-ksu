@@ -1,0 +1,555 @@
+# libbluetooth_jni.so 决策/共存/编解码 字符串引用审计
+
+内部函数未导出符号，无法回溯函数名；`direct`=ADRP+ADD 直取，`indirect`=经 .data.rel.ro 指针表。
+
+## 决策相关引用点（115）
+
+- `0x30b174` [direct] `Error in deleting event flag group: %s`
+- `0x30b224` [direct] `Error in deleting event flag group: %s`
+- `0x30b6dc` [direct] `%s failed to release mutex`
+- `0x30b7b8` [direct] `%s failed to release mutex`
+- `0x30b7c0` [direct] `__cxa_guard_release`
+- `0x30b7d4` [direct] `__cxa_guard_release`
+- `0x30b854` [direct] `%s failed to release mutex`
+- `0x30b8b8` [direct] `%s failed to release mutex`
+- `0x30bef0` [direct] `out/llvm-project/libcxxabi/src/private_typeinfo.cpp`
+- `0x30d7e0` [direct] `out/llvm-project/libcxxabi/src/fallback_malloc.cpp`
+- `0x30d840` [direct] `out/llvm-project/libcxxabi/src/fallback_malloc.cpp`
+- `0x31a91c` [direct] `ios_base::clear`
+- `0x34a14c` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/ffi.rs`
+- `0x34a860` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/ffi.rs`
+- `0x34dbd8` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/ffi.rs`
+- `0x34dca0` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/ffi.rs`
+- `0x34e610` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/helpers/att_filter_by_size_type.rs`
+- `0x34ead0` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/read_request.rs`
+- `0x34eaf4` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/read_request.rs`
+- `0x34eb1c` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/read_request.rs`
+- `0x34eca4` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/find_by_type_value.rs`
+- `0x34fe70` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/helpers/payload_accumulator.rs`
+- `0x350430` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/request_handler.rs`
+- `0x350d7c` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/att_client.rs`
+- `0x351778` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/att_client.rs`
+- `0x3517f4` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/read_request.rs`
+- `0x351808` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/att_client.rs`
+- `0x351814` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/gatt_database.rs`
+- `0x351820` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/att_client.rs`
+- `0x35182c` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/helpers/payload_accumulator.rs`
+- `0x35183c` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/request_handler.rs`
+- `0x351850` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/read_by_group_type_request.rs`
+- `0x351860` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/find_by_type_value.rs`
+- `0x35186c` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/read_request.rs`
+- `0x351878` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/write_request.rs`
+- `0x351884` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/write_request.rs`
+- `0x351890` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/read_by_type_request.rs`
+- `0x35189c` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/read_by_group_type_request.rs`
+- `0x3518a8` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/find_by_type_value.rs`
+- `0x3518b4` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/write_request.rs`
+- `0x3518c0` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/read_by_type_request.rs`
+- `0x3518cc` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/read_by_type_request.rs`
+- `0x3518d8` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/read_request.rs`
+- `0x3518e4` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/read_request.rs`
+- `0x3518fc` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/read_by_group_type_request.rs`
+- `0x351908` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/read_by_group_type_request.rs`
+- `0x351920` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/read_request.rs`
+- `0x35192c` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/att_client.rs`
+- `0x351938` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/att_client.rs`
+- `0x351944` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/att_client.rs`
+- `0x351bf4` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/transactions/read_request.rs`
+- `0x351f00` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks/callback_transaction_manager.rs`
+- `0x352318` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks/callback_transaction_manager.rs`
+- `0x352410` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks/callback_transaction_manager.rs`
+- `0x352420` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks/callback_transaction_manager.rs`
+- `0x352488` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks/callback_transaction_manager.rs`
+- `0x352960` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/gatt_database.rs`
+- `0x352978` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/att_client.rs`
+- `0x3529e4` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/request_handler.rs`
+- `0x352a3c` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/att_server_bearer.rs`
+- `0x352bf0` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/att_server_bearer.rs`
+- `0x352ee4` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/att_server_bearer.rs`
+- `0x352fc8` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/att_server_bearer.rs`
+- `0x35302c` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/request_handler.rs`
+- `0x353060` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/att_server_bearer.rs`
+- `0x353080` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/att_server_bearer.rs`
+- `0x3538b0` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/att_server_bearer.rs`
+- `0x353b94` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/indication_handler.rs`
+- `0x353bec` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/att_server_bearer.rs`
+- `0x353de4` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/indication_handler.rs`
+- `0x353f4c` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/indication_handler.rs`
+- `0x354348` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/indication_handler.rs`
+- `0x3543f8` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/indication_handler.rs`
+- `0x354780` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/gatt_database.rs`
+- `0x354798` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/core/shared_mutex.rs`
+- `0x3547a4` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/att_server_bearer.rs`
+- `0x3547d4` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/mtu.rs`
+- `0x3547f0` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/core/shared_mutex.rs`
+- `0x35481c` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/core/shared_mutex.rs`
+- `0x35482c` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/indication_handler.rs`
+- `0x35484c` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/indication_handler.rs`
+- `0x354af4` [direct] `internal error: entered unreachable code: unexpected handle readinternal error: entered unreachable code: no GAP data should be writableReceived write request from disconnected client...bluetooth_private_gatt::gatt::callbacksbluetooth_private_gatt::gatt::mtuAccepted an MTU_REQ while our own MTU_REQ was outstandingSending MTU_REQ, pausing indications/notificationsSent ATT_EXCHANGE_MTU_REQ while an existing MTU exchange is taking placeGot ATT_EXCHANGE_MTU_RESP when transaction not taking placebluetooth_private_gatt::gatt::servernon-isolated servers are not yet supported (b/274945531)failed to parse WRITE_COMMAND packetbluetooth_private_gatt::gatt::server::command_handlerbluetooth_private_gatt::gatt::server::isolation_manager`
+- `0x354afc` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/services/gap.rs`
+- `0x354b34` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/services/gap.rs`
+- `0x354b6c` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/services/gap.rs`
+- `0x354b80` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/services/gap.rs`
+- `0x354e08` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/services/gatt.rs`
+- `0x354e18` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/services/gatt.rs`
+- `0x354e24` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/services/gatt.rs`
+- `0x3550fc` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/services/gatt.rs`
+- `0x35524c` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/services/gatt.rs`
+- `0x3552d0` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/services/gatt.rs`
+- `0x3552e0` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/services/gatt.rs`
+- `0x3552ec` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server/services/gatt.rs`
+- `0x35535c` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks/callback_transaction_manager.rs`
+- `0x355474` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks/callback_transaction_manager.rs`
+- `0x3554c8` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks/callback_transaction_manager.rs`
+- `0x355610` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks/callback_transaction_manager.rs`
+- `0x35565c` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks/callback_transaction_manager.rs`
+- `0x355780` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks/callback_transaction_manager.rs`
+- `0x35583c` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks.rs`
+- `0x35597c` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks.rs`
+- `0x355a68` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks.rs`
+- `0x355b74` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks.rs`
+- `0x355bac` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks.rs`
+- `0x355c5c` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks.rs`
+- `0x355d9c` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks.rs`
+- `0x355e8c` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks.rs`
+- `0x355fa4` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/callbacks.rs`
+- `0x3563cc` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/ffi.rs`
+- `0x3576cc` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/ffi.rs`
+- `0x357a0c` [indirect] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/ffi.rs`
+- `0x357b74` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/arbiter.rs`
+- `0x357c3c` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/arbiter.rs`
+- `0x357d28` [direct] `packages/modules/Bluetooth/system/rust/private_gatt/src/gatt/server.rs`
+
+## vivo/JNI 相关字符串（112）
+
+- ` is_vivo_earphone result: {}`
+- ` vivo_disable_abs_prop is {}`
+- ` vivo_set_a2dp_wait_startrsp waitrsp = {}`
+- ` {} has the vivo version prefix:{}`
+- `(Lcom/android/bluetooth/vivo/VivoEvt;)I`
+- `+VIVOACCEV=WIFI_AUDIO,`
+- `@vivov`
+- `AT+VIVOACCEV=WIFI_AUDIO,`
+- `Don`t initial auto-conn for VivoSmartKeyBoard`
+- `GATT fixed channel is no longer useful, start link idle timer for {} seconds (vivo_earphone={})`
+- `HandleVivoEvt`
+- `INTEROP_VIVO_CONFIG_FEATURE`
+- `INTEROP_VIVO_CONFIG_PAGESCAN_FASTER`
+- `INTEROP_VIVO_DEVICE`
+- `INTEROP_VIVO_EARPHONE`
+- `INTEROP_VIVO_HEAD_PHONE_HEADSET_LIST`
+- `INTEROP_VIVO_INEAR_HEADSET_LIST`
+- `INTEROP_VIVO_OWS_INEAR_HEADSET_LIST`
+- `INTEROP_VIVO_SEMI_INEAR_HEADSET_LIST`
+- `INTEROP_VIVO_SPORT_HEADSET_LIST`
+- `INTEROP_VIVO_WATCH`
+- `VivoAttachToGroup`
+- `VivoOnLocalAudioSinkMetadataUpdate`
+- `VivoOnLocalAudioSourceMetadataUpdate`
+- `VivoProcessStateCodecConfigured`
+- `VivoProcessStateIdle`
+- `VivoProcessStateQosConfigured`
+- `VivoQosConfigureGroup`
+- `VivoRestartAudioSession`
+- `VivoStartTransition`
+- `VivoStateCodecConfiguredDoQosConfigure`
+- `VivoStateIdleDoCodecConfigure`
+- `[%s(%d)] %s: %s: is_vivo_earphone result: %d`
+- `[%s(%d)] %s: %s: vivo_disable_abs_prop is %s`
+- `[%s(%d)] %s: vivo context=%04x`
+- `[%s(%d)] %s: vivo forbid auto connect`
+- `add LeAudio cod by vivo cod`
+- `bt_vivo`
+- `bt_vivo_iot_adapter_mtk`
+- `bt_vivo_lea`
+- `bta_dm_storage_gaia_feature`
+- `btif_ble_is_vivo_inear_headset`
+- `btif_is_gaia_feature_support`
+- `btif_update_vivo_config`
+- `btm_get_vivo_watch_br_addr`
+- `com/android/bluetooth/vivo/VivoEvt`
+- `device {} is listed under INTEROP_ENABLE_INBAND or vivo earphone`
+- `get vivo config file, {} value is {}`
+- `get_vivo_config_feature`
+- `groupStateMachine_->VivoAttachToGroup fail`
+- `idle_timeout={}, is_vivo_earphone={}, is_active={}, status={} (1-OK 0-not performed)`
+- `interop_vivo_extend`
+- `interop_vivo_is_carkit`
+- `is_gaia_feature_support_act`
+- `is_vivo_earphone result: {}`
+- `matched by: vivo_is_carkit`
+- `onVivoEvt`
+- `onds (vivo_earp`
+- `p_vivo_inear_flag: {} Result: {}`
+- `packages/modules/Bluetooth/system/vivo/src/vivo_interop_adapter_mtk.cc`
+- `persist.bluetooth.vivo.aac_whitelist`
+- `persist.bluetooth.vivo.btsnooplogmode`
+- `persist.bluetooth.vivo.disableabsvol`
+- `persist.bluetooth.vivo.inband_whitelist`
+- `persist.vivo.Lea.using_hap_dev`
+- `persist.vivo.autoplay.type`
+- `ro.vivo.device.type`
+- `ro.vivo.market.name`
+- `ro.vivo.os.name`
+- `ro.vivo.product.model`
+- `ro.vivo.product.overseas`
+- `ro.vivo.product.platform`
+- `ro.vivo.product.release.model`
+- `ro.vivo.product.release.name`
+- `set config p_vivo_inear_flag: {}`
+- `sys.vivo.abs_strategy_is_disable`
+- `sys.vivo.bt.no_vol_control_on_dev`
+- `sys.vivo.bt_for_private`
+- `sys.vivo.bt_for_private_format`
+- `vendor/vivo/bluetoothInteropConf/system/bt/vivo/src/apple_watch.cpp`
+- `vendor/vivo/bluetoothInteropConf/system/bt/vivo/src/camera_clock_sync.cpp`
+- `vendor/vivo/bluetoothInteropConf/system/bt/vivo/src/camera_gatt.cpp`
+- `vendor/vivo/bluetoothInteropConf/system/bt/vivo/src/dual_phone_interconn.cpp`
+- `vendor/vivo/bluetoothInteropConf/system/bt/vivo/src/event_account_sync.cpp`
+- `vendor/vivo/bluetoothInteropConf/system/bt/vivo/src/event_cd.cpp`
+- `vendor/vivo/bluetoothInteropConf/system/bt/vivo/src/event_lea.cpp`
+- `vendor/vivo/bluetoothInteropConf/system/bt/vivo/src/log.cpp`
+- `vendor/vivo/bluetoothInteropConf/system/bt/vivo/src/wifi_audio.cpp`
+- `vendor/vivo/bluetoothInteropConf/system/bt/vivo_common/src/vivo_earphone.cpp`
+- `vivo`
+- `vivo Bluetooth`
+- `vivo cancel inq rnr for security mananger`
+- `vivo::apple_watch::HandleLeAclDisconnect`
+- `vivo::dual_phone_interconn::HandleLeAclDisconnect`
+- `vivoBtLoggerNative`
+- `vivoEvtApp2StackNative`
+- `vivoVersion`
+- `vivo_avdt_start_check`
+- `vivo_conn_manager`
+- `vivo_evt_recv_callback`
+- `vivo_get_config_version`
+- `vivo_is_auto_aac_to_sbc`
+- `vivo_is_auto_aac_to_sbc not enabled`
+- `vivo_load_append_file`
+- `vivo_process_aac_failed`
+- `vivo_remote_caps: {}`
+- `vivo_select_proper_config_filepath`
+- `vivo_set_a2dp_wait_startrsp`
+- `vivo_set_carkit`
+- `vivo_set_qss_44_1k_dev`
+- `vivo_set_qss_96k_dev`
+- `void bluetooth::avrcp::ConnectionHandler::VivoUpdateRemoteCaps(RawAddress, tSDP_DISCOVERY_DB *)`
+
+## 属性字符串（316）
+
+- `bluetooth.avrcp.absolute_volume.enabled`
+- `bluetooth.avrcp.controller.browsing.enabled`
+- `bluetooth.avrcp.controller.coverart.enabled`
+- `bluetooth.avrcp.controller.playback_pos_update_interval_sec`
+- `bluetooth.ble.allow_enc_with_bredr`
+- `bluetooth.ble.client.subrate_le_audio_mode_cont_number.config`
+- `bluetooth.ble.client.subrate_le_audio_mode_max_subrate.config`
+- `bluetooth.ble.client.subrate_le_audio_mode_min_subrate.config`
+- `bluetooth.ble.client.subrate_mode_balanc`
+- `bluetooth.ble.client.subrate_mode_balanced_cont_number.config`
+- `bluetooth.ble.client.subrate_mode_balanced_max_subrate.config`
+- `bluetooth.ble.client.subrate_mode_balanced_min_subrate.config`
+- `bluetooth.ble.client.subrate_mode_high_cont_number.config`
+- `bluetooth.ble.client.subrate_mode_high_max_subrate.config`
+- `bluetooth.ble.client.subrate_mode_high_min_subrate.config`
+- `bluetooth.ble.client.subrate_mode_low_cont_number.config`
+- `bluetooth.ble.client.subrate_mode_low_max_subrate.config`
+- `bluetooth.ble.iso_aggressive_connection_threshold`
+- `bluetooth.ble.iso_max_connection_interval`
+- `bluetooth.ble.lecoc.fixed_psm_slots.config`
+- `bluetooth.ble.random_address_rotation_interval_max`
+- `bluetooth.ble.random_address_rotation_interval_min`
+- `bluetooth.ble.sm.balanced_mode_cont_num_ratio.config`
+- `bluetooth.ble.sm.high_mode_cont_num_max.config`
+- `bluetooth.ble.sm.high_mode_cont_num_ratio.config`
+- `bluetooth.ble.sm.lea_mode_cont_num_max.config`
+- `bluetooth.ble.sm.lea_mode_cont_num_ratio.config`
+- `bluetooth.ble.sm.lea_mode_fixed_flag.config`
+- `bluetooth.ble.sm.low_mode_cont_num_max.config`
+- `bluetooth.ble.sm.low_mode_cont_num_ratio.config`
+- `bluetooth.ble.sm.low_mode_fixed_flag.config`
+- `bluetooth.ble.vnd.included`
+- `bluetooth.bta.disable_delay.millis`
+- `bluetooth.bta_ftc_idle_to_sniff_delay_ms.config`
+- `bluetooth.bta_fts_ops_idle_to_sniff_delay_ms.config`
+- `bluetooth.bta_hs_sniff_delay_ms.config`
+- `bluetooth.btm.sec.concurrent_peer_auth.enabled`
+- `bluetooth.btm.sec.delay_auth_ms.value`
+- `bluetooth.btm.sec.handle_unexpected_encryption_change.enabled`
+- `bluetooth.core.classic.auto_flush_timeout`
+- `bluetooth.core.classic.inq_length`
+- `bluetooth.core.classic.inq_scan_interval`
+- `bluetooth.core.classic.inq_scan_type`
+- `bluetooth.core.classic.inq_scan_window`
+- `bluetooth.core.classic.page_scan_interval`
+- `bluetooth.core.classic.page_scan_type`
+- `bluetooth.core.classic.page_scan_window`
+- `bluetooth.core.classic.page_timeout`
+- `bluetooth.core.classic.preferred_role`
+- `bluetooth.core.classic.sniff_attempts`
+- `bluetooth.core.classic.sniff_max_intervals`
+- `bluetooth.core.classic.sniff_min_intervals`
+- `bluetooth.core.classic.sniff_offload_update_delay`
+- `bluetooth.core.classic.sniff_subrating_max_latency_default`
+- `bluetooth.core.classic.sniff_subrating_min_local_timeout_default`
+- `bluetooth.core.classic.sniff_subrating_min_remote_timeout_default`
+- `bluetooth.core.classic.sniff_timeouts`
+- `bluetooth.core.gap.io_capabilities`
+- `bluetooth.core.gap.le.conn.min.limit`
+- `bluetooth.core.gap.le.conn.only_init_1m_phy.enabled`
+- `bluetooth.core.gap.le.privacy.enabled`
+- `bluetooth.core.gap.le.privacy.own_address_type.enabled`
+- `bluetooth.core.le.aggressive_connection_threshold`
+- `bluetooth.core.le.connection_latency`
+- `bluetooth.core.le.connection_scan_interval_fast`
+- `bluetooth.core.le.connection_scan_interval_slow`
+- `bluetooth.core.le.connection_scan_interval_system_suspend`
+- `bluetooth.core.le.connection_scan_window_2m_fast`
+- `bluetooth.core.le.connection_scan_window_coded_fast`
+- `bluetooth.core.le.connection_scan_window_fast`
+- `bluetooth.core.le.connection_scan_window_slow`
+- `bluetooth.core.le.connection_scan_window_system_suspend`
+- `bluetooth.core.le.connection_supervision_timeout`
+- `bluetooth.core.le.direct_connection_timeout`
+- `bluetooth.core.le.inquiry_scan_interval`
+- `bluetooth.core.le.inquiry_scan_window`
+- `bluetooth.core.le.max_connection_interval`
+- `bluetooth.core.le.max_connection_interval_aggressive`
+- `bluetooth.core.le.max_connection_interval_relaxed`
+- `bluetooth.core.le.max_number_of_concurrent_connections`
+- `bluetooth.core.le.min_connection_interval`
+- `bluetooth.core.le.min_connection_interval_aggressive`
+- `bluetooth.core.le.min_connection_interval_relaxed`
+- `bluetooth.core.le.rpa_offload`
+- `bluetooth.core.le.vendor_capabilities.enabled`
+- `bluetooth.core.le_audio.codec_extension_aidl.enabled`
+- `bluetooth.core.smp.le.ctkd.quirk_disable_csrk_distribution`
+- `bluetooth.device.class_of_device`
+- `bluetooth.device.default_duplex_audio_profile`
+- `bluetooth.device.default_output_only_audio_profile`
+- `bluetooth.device_id.product_id`
+- `bluetooth.device_id.vendor_id`
+- `bluetooth.device_id.vendor_id_source`
+- `bluetooth.device_id.version`
+- `bluetooth.gap.min_key_size`
+- `bluetooth.gatt.default_start_handle_for_srvc_change.value`
+- `bluetooth.gatt.delay_close.enabled`
+- `bluetooth.gatt.last_handle_for_srvc_change.value`
+- `bluetooth.gatt.load_bonded.e`
+- `bluetooth.gatt.load_bonded.enabled`
+- `bluetooth.gatt.over_bredr.enabled`
+- `bluetooth.gatt.pts.disable.non_core_services`
+- `bluetooth.gd.start_timeout`
+- `bluetooth.hardware.degraded_performance_mode.enabled`
+- `bluetooth.hardware.radio.le_rx_path_loss`
+- `bluetooth.hardware.radio.le_rx_path_loss_comp_db`
+- `bluetooth.hardware.radio.le_tx_path_loss_comp_db`
+- `bluetooth.hardware.wakeup_supported`
+- `bluetooth.hci.msft_vendor_opcode`
+- `bluetooth.hci.restart_timeout_milliseconds`
+- `bluetooth.hci.timeout_milliseconds`
+- `bluetooth.headset_client.disable_indicator.position`
+- `bluetooth.headset_client.exit_sniff_while_ring`
+- `bluetooth.headset_client.indicator.enhanced_driver_safety.enabled`
+- `bluetooth.hfp.hf_client_features.config`
+- `bluetooth.hfp.hf_features.config`
+- `bluetooth.hfp.hf_services_mask.config`
+- `bluetooth.hfp.software_datapath.enabled`
+- `bluetooth.hfp.swb.supported`
+- `bluetooth.hfp.version.config`
+- `bluetooth.hid.wait_ms_after_uhid_open`
+- `bluetooth.inband.in.use`
+- `bluetooth.l2cap.le.credit_default.value`
+- `bluetooth.l2cap.le.credit_threshold.value`
+- `bluetooth.le_audio.dynamic_direction_opening_test.enabled`
+- `bluetooth.le_audio.iso_interleaved_packing.enabled`
+- `bluetooth.le_audio.peripheral.caching.enabled`
+- `bluetooth.le_audio.software_datapath_test.enabled`
+- `bluetooth.leaudio.dual_bidirection_swb.supported`
+- `bluetooth.profile.a2dp.sink.enabled`
+- `bluetooth.profile.a2dp.source.enabled`
+- `bluetooth.profile.avrcp.target.enabled`
+- `bluetooth.profile.bap.broadcast.assist.enabled`
+- `bluetooth.profile.bap.broadcast.source.enabled`
+- `bluetooth.profile.bap.unicast.client.enabled`
+- `bluetooth.profile.gmap.enabled`
+- `bluetooth.profile.hfp.ag.enabled`
+- `bluetooth.profile.hfp.hf.enabled`
+- `bluetooth.profile.pan.nap.enabled`
+- `bluetooth.pts.avrcp_ct.support`
+- `bluetooth.pts.force_a2dp_abort`
+- `bluetooth.restrict_discovered_device.enabled`
+- `bluetooth.rfcomm.sysproxy.rx.exit_sniff`
+- `bluetooth.sco.disable_enhanced_connection`
+- `bluetooth.test.bt.max`
+- `bluetooth.test.wifi.max`
+- `persist.`
+- `persist.bluetooth.Lea.connect.enable`
+- `persist.bluetooth.a2dp_aac.vbr_supported`
+- `persist.bluetooth.a2dp_ldac.default_quality_mode`
+- `persist.bluetooth.a2dp_offload.disabled`
+- `persist.bluetooth.asha.enabled`
+- `persist.bluetooth.autoAacToSbc`
+- `persist.bluetooth.autoplay`
+- `persist.bluetooth.autoplay.callendfirsttimeout`
+- `persist.bluetooth.autoplay.callendtimeout`
+- `persist.bluetooth.autoplay.rcconfirsttimeout`
+- `persist.bluetooth.avrcpcontrolversion`
+- `persist.bluetooth.avrcpversion`
+- `persist.bluetooth.bcs.max_proc_count`
+- `persist.bluetooth.bcs.max_proc_count overriding max_proc_count to {}`
+- `persist.bluetooth.bcs.proc_buffer_size`
+- `persist.bluetooth.blr.enable.ibf`
+- `persist.bluetooth.bluetooth_audio_hal.enabled`
+- `persist.bluetooth.bqr.choppy_threshold`
+- `persist.bluetooth.bqr.event_mask`
+- `persist.bluetooth.bqr.interval_multiple`
+- `persist.bluetooth.bqr.min_interval_ms`
+- `persist.bluetooth.bqr.vnd_quality_mask`
+- `persist.bluetooth.btsnoopdefaultmode`
+- `persist.bluetooth.btsnooplogmode`
+- `persist.bluetooth.btsnooplogpersists`
+- `persist.bluetooth.btsnoopsize`
+- `persist.bluetooth.btsnoopsocket.enabled`
+- `persist.bluetooth.camera.offset.dcal_us`
+- `persist.bluetooth.camera.offset.mode`
+- `persist.bluetooth.camera.offset.send`
+- `persist.bluetooth.camera.use_kalman`
+- `persist.bluetooth.cap_no_audio_loc`
+- `persist.bluetooth.core.dump`
+- `persist.bluetooth.core.hasdump`
+- `persist.bluetooth.disableabsvol`
+- `persist.bluetooth.disabledelayreports`
+- `persist.bluetooth.disabledevicefilter`
+- `persist.bluetooth.enablebitpool`
+- `persist.bluetooth.floatingWindow.enabled`
+- `persist.bluetooth.floatingWindow.print.mode`
+- `persist.bluetooth.gameModeIn`
+- `persist.bluetooth.has.always_use_preset_cache`
+- `persist.bluetooth.hearing_aid_max_ce_len`
+- `persist.bluetooth.hearing_aid_min_ce_len`
+- `persist.bluetooth.hearingaid.interval`
+- `persist.bluetooth.hfp.codec_neg`
+- `persist.bluetooth.hwerr.count`
+- `persist.bluetooth.hwerr.occur`
+- `persist.bluetooth.inband.whitelist`
+- `persist.bluetooth.inq_by_rssi`
+- `persist.bluetooth.inquiry.rssi_limit`
+- `persist.bluetooth.is_pts_execution`
+- `persist.bluetooth.iso_link_quality_report`
+- `persist.bluetooth.lc3_conf_to_be_selected`
+- `persist.bluetooth.le.tx.pwr.max`
+- `persist.bluetooth.lea.game.walt.mode`
+- `persist.bluetooth.leaudio.allow.multiple.contexts`
+- `persist.bluetooth.leaudio.audio.suspend.timeoutms`
+- `persist.bluetooth.leaudio.bap.pts.pref.rtn`
+- `persist.bluetooth.leaudio.bap_enableQoS`
+- `persist.bluetooth.leaudio.bap_enableQoS_src`
+- `persist.bluetooth.leaudio.cap.pts`
+- `persist.bluetooth.leaudio.device.set.state.timeoutms`
+- `persist.bluetooth.leaudio.enforce.contexts.pts`
+- `persist.bluetooth.leaudio.notify.idle.during.call`
+- `persist.bluetooth.leaudio.pts.set.capAudio.context`
+- `persist.bluetooth.leaudio.pts.set.ccid.list`
+- `persist.bluetooth.leaudio.tmap_vrc_05`
+- `persist.bluetooth.leaudio.tmap_vrc_05_08`
+- `persist.bluetooth.leaudio_lex_l_r.enabled`
+- `persist.bluetooth.leaudio_lex_voice.enabled`
+- `persist.bluetooth.leaudio_offload.disabled`
+- `persist.bluetooth.limit_min_powerDone`
+- `persist.bluetooth.multA2dp`
+- `persist.bluetooth.multA2dp_version`
+- `persist.bluetooth.name`
+- `persist.bluetooth.opus.enabled`
+- `persist.bluetooth.pl10.whitelist`
+- `persist.bluetooth.pts.add_empty_folder`
+- `persist.bluetooth.pts.supported`
+- `persist.bluetooth.scantime`
+- `persist.bluetooth.service.bdroid.soclog`
+- `persist.bluetooth.sniff_offload.enabled`
+- `persist.bluetooth.snooplogfilter.headers.enabled`
+- `persist.bluetooth.snooplogfilter.profiles.a2dp.enabled`
+- `persist.bluetooth.snooplogfilter.profiles.map`
+- `persist.bluetooth.snooplogfilter.profiles.pbap`
+- `persist.bluetooth.snooplogfilter.profiles.rfcomm.enabled`
+- `persist.bluetooth.soc.alwayson`
+- `persist.bluetooth.tmap.pts`
+- `persist.bluetooth.usercodecselected`
+- `persist.bluetooth.vivo.aac_whitelist`
+- `persist.bluetooth.vivo.btsnooplogmode`
+- `persist.bluetooth.vivo.disableabsvol`
+- `persist.bluetooth.vivo.inband_whitelist`
+- `persist.sys.bluetooth.btsnooplogmode`
+- `persist.sys.log.ctrl`
+- `persist.vendor.bluetooth.haltest`
+- `persist.vendor.bt.a2dp.aac_whitelist`
+- `persist.vendor.bt.a2dp.addr_check_enabled_for_aac`
+- `persist.vendor.bt.a2dp.ca_attribute_forced_flag`
+- `persist.vendor.bt.a2dp.pts_enable`
+- `persist.vendor.bt.a2dp.pts_no_cover_art`
+- `persist.vendor.bt.a2dp.set_config_error_code`
+- `persist.vendor.btstack.bis_audio_config.enabled`
+- `persist.vendor.btstack.bis_audio_config_setting`
+- `persist.vendor.btstack.bis_qos_config.enabled`
+- `persist.vendor.btstack.bis_rtn`
+- `persist.vendor.btstack.enable.twsplus`
+- `persist.vendor.btstack.send_new_ltv_values`
+- `persist.vendor.btstack.sequential_packing_enable`
+- `persist.vendor.btstack.transport_latency`
+- `persist.vendor.qcom.b`
+- `persist.vendor.qcom.bluetooth.a2dp_offload_cap`
+- `persist.vendor.qcom.bluetooth.a2dp_offload_codec_extensibility`
+- `persist.vendor.qcom.bluetooth.aac_abr_support`
+- `persist.vendor.qcom.bluetooth.aac_vbr_ctl.enabled`
+- `persist.vendor.qcom.bluetooth.aptxadaptiver2_1_support`
+- `persist.vendor.qcom.bluetooth.aptxadaptiver2_2_support`
+- `persist.vendor.qcom.bluetooth.dual_sco_enabled`
+- `persist.vendor.qcom.bluetooth.enable.splita2dp`
+- `persist.vendor.qcom.bluetooth.enable.swb`
+- `persist.vendor.qcom.bluetooth.hdt.enabled`
+- `persist.vendor.qcom.bluetooth.hdt_rate`
+- `persist.vendor.qcom.bluetooth.l2c_conn_sec_block`
+- `persist.vendor.qcom.bluetooth.l2c_enable_flow_control`
+- `persist.vendor.qcom.bluetooth.max_power_support`
+- `persist.vendor.qcom.bluetooth.max_tx_power`
+- `persist.vendor.qcom.bluetooth.pts_gmap`
+- `persist.vendor.qcom.bluetooth.pts_gmap_mxlt`
+- `persist.vendor.qcom.bluetooth.qhs_enable`
+- `persist.vendor.qcom.bluetooth.qhs_support`
+- `persist.vendor.qcom.bluetooth.socinfo`
+- `persist.vendor.qcom.bluetooth.vsc_enabled`
+- `persist.vendor.s`
+- `persist.vendor.service.bt.adv_transport`
+- `persist.vendor.service.bt.cis_param_update_enabled`
+- `persist.vendor.service.bt.config.local`
+- `persist.vivo.Lea.using_hap_dev`
+- `persist.vivo.autoplay.type`
+- `ro.arch`
+- `ro.bluetooth.leaudio_offload.supported`
+- `ro.bluetooth.t`
+- `ro.build.type`
+- `ro.build.version.codename`
+- `ro.build.version.sdk`
+- `ro.hw_timeout_multiplier`
+- `ro.product.board`
+- `ro.product.customize.bbk`
+- `ro.product.manufacturer`
+- `ro.product.model`
+- `ro.traced.hypervisor`
+- `ro.vendor.bluetooth.btconfigstore`
+- `ro.vendor.bluetooth.enable_dual_mode_audio`
+- `ro.vendor.bt.enablelazyhal`
+- `ro.vendor.qcom.bluetooth.lossless_aptx_adaptive_le.enabled`
+- `ro.vivo.device.type`
+- `ro.vivo.market.name`
+- `ro.vivo.os.name`
+- `ro.vivo.product.model`
+- `ro.vivo.product.overseas`
+- `ro.vivo.product.platform`
+- `ro.vivo.product.release.model`
+- `ro.vivo.product.release.name`
+- `ro.vndk.version`
+- `sys.vivo.abs_strategy_is_disable`
+- `sys.vivo.bt.no_vol_control_on_dev`
+- `sys.vivo.bt_for_private`
+- `sys.vivo.bt_for_private_format`

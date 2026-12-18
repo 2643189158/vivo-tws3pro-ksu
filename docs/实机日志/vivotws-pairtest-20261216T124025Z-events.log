@@ -1,0 +1,20 @@
+# paired TWS transition capture only: start UTC 2026-12-16T12:40:25.796344+00:00 cap 660s; tags and messages filtered; no payload logging.
+12-16 20:40:25.384 30739 30795 D BluetoothAdapter: A2DP connected
+12-16 20:40:34.370  6620  8099 I A2dpStateMachine: Connected: started playing: <peer-1>
+12-16 20:40:55.054  8095  8129 D BluetoothAdapter: A2DP connected
+12-16 20:40:55.058  8095  8130 D BluetoothAdapter: A2DP connected
+12-16 20:40:55.062  8095  8150 D BluetoothAdapter: A2DP connected
+12-16 20:40:55.072  8095  8150 D BluetoothAdapter: A2DP connected
+12-16 20:40:55.107  8095  8150 D BluetoothAdapter: A2DP connected
+12-16 20:41:16.328  7739 13204 I TwsRoute: v67 paired status confirmed=8/11 failed=false
+12-16 20:41:59.281  7739 22460 I TwsRoute: v67 paired status confirmed=8/11 failed=false
+12-16 20:42:12.450  7739 26952 I TwsRoute: v67 paired status confirmed=8/11 failed=false
+12-16 20:42:49.914  7739  4947 I TwsRoute: v67 paired status confirmed=8/11 failed=false
+12-16 20:43:04.576  7739 11704 I TwsRoute: v67 paired status confirmed=8/11 failed=false
+12-16 20:43:17.377  7739 16188 I TwsRoute: v67 paired status confirmed=8/11 failed=false
+12-16 20:43:31.517  7739 21684 I TwsRoute: v67 paired status confirmed=8/11 failed=false
+12-16 20:44:19.794  7739  2512 I TwsRoute: v67 paired status confirmed=8/11 failed=false
+12-16 20:44:48.624  7739 13263 I TwsRoute: v67 paired status confirmed=8/11 failed=false
+12-16 20:45:03.059  7739 18210 I TwsRoute: v67 paired status confirmed=8/11 failed=false
+12-16 20:45:24.736  7739 24564 I TwsRoute: v67 paired status confirmed=8/11 failed=false
+# End UTC 2026-12-16T12:45:30.938587+00:00 events=18

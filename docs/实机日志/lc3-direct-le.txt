@@ -1,0 +1,57 @@
+--------- beginning of main
+12-13 09:32:59.325 31458 31458 I TwsLeCheck: 正在扫描 vivo / iQOO 耳机 · 不修改配对
+12-13 09:32:59.334 31458 31458 I TwsLeCheck: 已配对 CD:AF BR=BondStatus{pairingAlgorithm=3, pairingVariant=3) LE=BondStatus{pairingAlgorithm=3, pairingVariant=3)
+12-13 09:33:01.372 31458 31458 I TwsLeCheck: CD:AF vivo TWS 3 Pro type=3 addrType=0 bond=12 connectable=true flags=26 ids= rssi=-38
+12-13 09:33:19.647 31458 31458 I TwsLeCheck: CD:AF vivo TWS 3 Pro type=3 addrType=0 bond=12 connectable=true flags=26 ids=1853 184f 184e 1844  rssi=-33
+12-13 09:33:26.527  8387  8387 I TwsLeCheck: 正在扫描 vivo / iQOO 耳机 · 不修改配对
+12-13 09:33:26.531  8387  8387 I TwsLeCheck: 已配对 CD:AF BR=BondStatus{pairingAlgorithm=3, pairingVariant=3) LE=BondStatus{pairingAlgorithm=3, pairingVariant=3)
+12-13 09:33:26.571  8387  8387 I TwsLeCheck: CD:AF vivo TWS 3 Pro type=3 addrType=0 bond=12 connectable=true flags=26 ids= rssi=-29
+12-13 09:33:26.578  8387  8387 I TwsLeCheck: CD:AF vivo TWS 3 Pro type=3 addrType=0 bond=12 connectable=true flags=26 ids=1853 184f 184e 1844  rssi=-28
+12-13 09:33:38.534  8387  8387 I TwsLeCheck: 扫描结束 · 收到 536 条广播
+12-13 09:33:38.536  8387  8387 I TwsLeCheck: 读取服务 CD:AF
+12-13 09:33:38.652  8387  8387 I TwsLeCheck: GATT 0 state=2
+12-13 09:33:38.695  8387  8387 I TwsLeCheck: services status=0
+12-13 09:33:38.696  8387  8387 I TwsLeCheck: service=00001801 type=0
+12-13 09:33:38.696  8387  8387 I TwsLeCheck: service=00001800 type=0
+12-13 09:33:38.696  8387  8387 I TwsLeCheck: service=00001100 type=0
+12-13 09:33:38.696  8387  8387 I TwsLeCheck: service=0000eb10 type=0
+12-13 09:33:38.696  8387  8387 I TwsLeCheck: service=0000fd92 type=0
+12-13 09:33:38.696  8387  8387 I TwsLeCheck: service=00001850 type=0
+12-13 09:33:38.696  8387  8387 I TwsLeCheck: service=00001844 type=0
+12-13 09:33:38.696  8387  8387 I TwsLeCheck: service=00008fd0 type=0
+12-13 09:33:38.696  8387  8387 I TwsLeCheck: service=00001853 type=0
+12-13 09:33:38.696  8387  8387 I TwsLeCheck: service=0000184f type=0
+12-13 09:33:38.696  8387  8387 I TwsLeCheck: service=0000184e type=0
+12-13 09:33:38.697  8387  8387 I TwsLeCheck: service=2587db3c type=0
+12-13 09:33:38.697  8387  8387 I TwsLeCheck: service=12994b7e type=0
+12-13 09:33:38.697  8387  8387 I TwsLeCheck: service=00000837 type=0
+12-13 09:34:03.751 15920 15920 I TwsLeCheck: 正在扫描 vivo / iQOO 耳机 · 不修改配对
+12-13 09:34:03.771 15920 15920 I TwsLeCheck: 已配对 CD:AF BR=BondStatus{pairingAlgorithm=3, pairingVariant=3) LE=BondStatus{pairingAlgorithm=3, pairingVariant=3)
+12-13 09:34:03.847 15920 15920 I TwsLeCheck: CD:AF vivo TWS 3 Pro type=3 addrType=0 bond=12 connectable=true flags=26 ids= rssi=-47
+12-13 09:34:03.965 15920 15920 I TwsLeCheck: CD:AF vivo TWS 3 Pro type=3 addrType=0 bond=12 connectable=true flags=26 ids=1853 184f 184e 1844  rssi=-48
+12-13 09:34:09.986 18226 18226 I TwsLeCheck: 等待已核实的 vivo TWS 3 Pro 配对广播
+12-13 09:34:10.015 18226 18226 I TwsLeCheck: 已配对 CD:AF BR=BondStatus{pairingAlgorithm=3, pairingVariant=3) LE=BondStatus{pairingAlgorithm=3, pairingVariant=3)
+12-13 09:34:10.102 18226 18226 I TwsLeCheck: CD:AF vivo TWS 3 Pro type=3 addrType=0 bond=12 connectable=true flags=26 ids= rssi=-56
+12-13 09:34:10.129 18226 18226 I TwsLeCheck: 匹配到已核实的 LE Audio 广播，配对前状态=12
+12-13 09:34:10.136 18226 18226 I TwsLeCheck: createBond LE=false
+12-13 09:34:10.137 18226 18226 I TwsLeCheck: CD:AF vivo TWS 3 Pro type=3 addrType=0 bond=12 connectable=true flags=26 ids=1853 184f 184e 1844  rssi=-58
+12-13 09:34:19.141 18226 18226 I TwsLeCheck: bond=12 uuids=[00000837-d102-11e1-9b23-00025b00a5a5, 0000110b-0000-1000-8000-00805f9b34fb, 0000110e-0000-1000-8000-00805f9b34fb, 0000111e-0000-1000-8000-00805f9b34fb, 0000eb05-d102-11e1-9b23-00025b00a5a5, 0000eb06-d102-11e1-9b23-00025b00a5a5, 0000eb07-d102-11e1-9b23-00025b00a5a5, 8486eb04-d102-11e1-9b23-00025b00a5a5]
+12-13 09:34:33.023 22833 22833 I TwsLeCheck: 等待已核实的 vivo TWS 3 Pro 配对广播
+12-13 09:34:33.090 22833 22833 I TwsLeCheck: 匹配到已核实的 LE Audio 广播，配对前状态=10
+12-13 09:34:33.096 22833 22833 I TwsLeCheck: createBond LE=true
+12-13 09:34:33.097 22833 22833 I TwsLeCheck: CD:AF vivo TWS 3 Pro type=3 addrType=0 bond=10 connectable=true flags=26 ids=1853 184f 184e 1844  rssi=-59
+12-13 09:34:42.102 22833 22833 I TwsLeCheck: bond=11 uuids=null
+12-13 09:35:33.050 22833 22833 I TwsLeCheck: 扫描结束 · 收到 3 条广播
+
+[17:20:42.477][12-13 09:34:10.136][I][17408] [BluetoothAdapterServiceBinder] createBond: device=XX:XX:XX:XX:CD:AF transport=2 from uid/pid=10548/18226
+[17:20:59.523][12-13 09:34:27.182][W][23657] [btif_dm.cc:714][bt_btif_dm] bond_state_changed: Clearing security flags for xx:xx:xx:xx:cd:af on pairing failure
+[17:20:59.523][12-13 09:34:27.182][I][23657] [btif_dm.cc:718][bt_btif_dm] bond_state_changed: xx:xx:xx:xx:cd:af[BT_TRANSPORT_AUTO] Bond state changed to state=BT_BOND_STATE_NONE(0x0)[0:none, 1:bonding, 2:bonded],prev_state=BT_BOND_STATE_NONE(0x0), sdp_attempts=0, (native_)pairing_algorithm=PairingAlgorithm::NONE(0x0), (API_)pairing_algorithm=PairingAlgorithm::NONE(0x0)
+[17:21:05.437][12-13 09:34:33.095][I][23919] [BluetoothAdapterServiceBinder] createBond: device=XX:XX:XX:XX:CD:AF transport=2 from uid/pid=10548/22833
+[17:21:05.437][12-13 09:34:33.096][V][23657] [btif_dm.cc:3089][bt_btif_dm] btif_dm_create_bond: bd_addr=xx:xx:xx:xx:cd:af, transport=2
+[17:21:05.437][12-13 09:34:33.096][I][23657] [btif_dm.cc:718][bt_btif_dm] bond_state_changed: xx:xx:xx:xx:cd:af[BT_TRANSPORT_LE] Bond state changed to state=BT_BOND_STATE_BONDING(0x1)[0:none, 1:bonding, 2:bonded],prev_state=BT_BOND_STATE_NONE(0x0), sdp_attempts=0, (native_)pairing_algorithm=PairingAlgorithm::NONE(0x0), (API_)pairing_algorithm=PairingAlgorithm::NONE(0x0)
+[17:21:19.323][12-13 09:34:46.981][I][23657] [btif_dm.cc:718][bt_btif_dm] bond_state_changed: xx:xx:xx:xx:cd:af[BT_TRANSPORT_LE] Bond state changed to state=BT_BOND_STATE_BONDED(0x2)[0:none, 1:bonding, 2:bonded],prev_state=BT_BOND_STATE_BONDING(0x1), sdp_attempts=1, (native_)pairing_algorithm=PairingAlgorithm::SC(0x4), (API_)pairing_algorithm=PairingAlgorithm::SC(0x4)
+[17:21:19.437][12-13 09:34:47.096][I][23657] [bta_gattc_cache.cc:106][bt_bta_gattc] bta_gattc_display_cache_server: Service: handle=0x67, end_handle=0x82, uuid=0000184e-0000-1000-8000-00805f9b34fb
+[17:21:19.437][12-13 09:34:47.096][I][23657] [btif_dm.cc:2352][bt_btif_dm] btif_on_gatt_results: New GATT over LE UUIDs for xx:xx:xx:xx:cd:af
+[17:21:19.437][12-13 09:34:47.096][I][23657] [btif_dm.cc:2423][bt_btif_dm] btif_on_gatt_results: LE audio not supported, no need to report any UUIDs
+[17:21:19.817][12-13 09:34:47.476][D][23657] [btif_dm.cc:2380][bt_btif_dm] btif_on_gatt_results: New GATT over SDP UUIDs for xx:xx:xx:xx:cd:af
+[17:21:19.834][12-13 09:34:47.493][I][23556] [BluetoothAdapterService] deviceUuidsUpdated: ACTION_UUID Intent: device: XX:XX:XX:XX:CD:AF count: 8

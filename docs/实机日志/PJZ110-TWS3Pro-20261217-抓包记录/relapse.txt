@@ -1,0 +1,25 @@
+Thu Dec 17 20:55:03 CST 2026
+XX:XX:XX:XX:CD:AF 4208 23136 44100 18001.4261.19030 1797512047 1797512101
+           1115    yes   28879/  10460   10465    1234 A  0x000 00000001 00000003  44100  3   1  0  -1.5     0     0     0         -1.5      false 00A9E5A0  58344   51288 A         0        0      false        false 1651.71 t    0    1   2      0    0
+    mIsPlaying: true
+    mCodecConfig: {codecName:aptX-adaptive,mCodecType:16,mCodecPriority:1000000,mSampleRate:0x1(44100),mBitsPerSample:0x2(24),mChannelMode:0x2(STEREO),mCodecSpecific1:0,mCodecSpecific2:0,mCo
+    currentlyActiveGroupId: -1
+    mActiveAudioOutDevice: null
+a2dp-connected cd:af
+cap cd:af 16 0xb aptX-adaptive
+cap cd:af 1 0x1 AAC
+cap cd:af 0 0x1 SBC
+le-profile cd:af
+control cd:af
+control cd:af
+acl-confirmed cd:af BR LE
+path cd:af BR LE A2DP busy
+guard CD:AF
+[07:30:04.608][12-17 20:53:06.624][I][04383] [btif_a2dp_sink.cc:627][bluetooth-a2dp] btif_a2dp_sink_set_rx_flush: enable=false
+[07:30:57.574][12-17 20:53:59.589][I][07267] [OplusHeadsetStateMachine] processVendorSpecificAt: unsupported command: +VLWEAR=0
+[07:30:57.631][12-17 20:53:59.646][W][04432] [OplusAvrcpTargetServiceExtImpl] oplusHandlePassthroughCmd  (event 70) pushed true
+[07:30:57.660][12-17 20:53:59.676][W][04432] [OplusAvrcpTargetServiceExtImpl] oplusHandlePassthroughCmd  (event 70) pushed false
+[07:31:02.078][12-17 20:54:04.093][I][07267] [OplusHeadsetStateMachine] processVendorSpecificAt: unsupported command: +VLWEAR=1
+[07:31:02.132][12-17 20:54:04.147][W][04432] [OplusAvrcpTargetServiceExtImpl] oplusHandlePassthroughCmd  (event 68) pushed true
+[07:31:02.146][12-17 20:54:04.162][W][04432] [OplusAvrcpTargetServiceExtImpl] oplusHandlePassthroughCmd  (event 68) pushed false
+[07:31:02.556][12-17 20:54:04.571][I][04383] [btif_a2dp_sink.cc:627][bluetooth-a2dp] btif_a2dp_sink_set_rx_flush: enable=false

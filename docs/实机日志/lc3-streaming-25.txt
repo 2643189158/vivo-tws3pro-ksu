@@ -1,0 +1,29 @@
+    currentlyActiveGroupId: 1
+    mActiveAudioOutDevice: XX:XX:XX:XX:CD:AF
+      Current state: STREAMING (0x04),	target state: STREAMING (0x04),	cig state: CREATED (0x02)
+      Configuration context type: MEDIA
+      Stream config: "Two-OneChan-SnkAse-Lc3_48_4_High_Reliability"
+12-13 14:14:41.527 12686  9503 I TwsLeCheck: media block=0 confirmed=true type=26 frames=0
+12-13 14:14:42.739 12686  9503 I TwsLeCheck: media block=5 confirmed=true type=26 frames=15360
+12-13 14:14:43.220 12686  9503 I TwsLeCheck: media block=10 confirmed=true type=26 frames=38400
+12-13 14:14:43.700 12686  9503 I TwsLeCheck: media block=15 confirmed=true type=26 frames=61440
+12-13 14:14:44.180 12686  9503 I TwsLeCheck: media block=20 confirmed=true type=26 frames=84480
+12-13 14:14:44.819 12686  9503 I TwsLeCheck: media block=25 confirmed=true type=26 frames=115200
+12-13 14:14:45.299 12686  9503 I TwsLeCheck: media block=30 confirmed=true type=26 frames=138240
+12-13 14:14:45.779 12686  9503 I TwsLeCheck: media block=35 confirmed=true type=26 frames=161280
+12-13 14:14:46.259 12686  9503 I TwsLeCheck: media block=40 confirmed=true type=26 frames=184320
+12-13 14:14:46.739 12686  9503 I TwsLeCheck: media block=45 confirmed=true type=26 frames=207360
+12-13 14:14:47.220 12686  9503 I TwsLeCheck: media block=50 confirmed=true type=26 frames=230400
+12-13 14:14:47.699 12686  9503 I TwsLeCheck: media block=55 confirmed=true type=26 frames=253440
+12-13 14:14:48.179 12686  9503 I TwsLeCheck: media block=60 confirmed=true type=26 frames=276480
+12-13 14:14:48.819 12686  9503 I TwsLeCheck: media block=65 confirmed=true type=26 frames=307200
+12-13 14:14:49.299 12686  9503 I TwsLeCheck: media block=70 confirmed=true type=26 frames=330240
+12-13 14:14:49.780 12686  9503 I TwsLeCheck: media block=75 confirmed=true type=26 frames=353280
+7
+-13 14:14:40.056][I][31797] [device_groups.cc:1349]UpdateAudioSetConfigurationCache: config: MEDIA -> Two-OneChan-SnkAse-Lc3_48_4_High_Reliability, use_preference: false
+-13 14:14:40.981][E][31797] [client.cc:1501]SetGameConfigAndStartStream: BR coexist not supported, skip
+-13 14:14:41.580][D][31797] [devices.cc:584]ConfigureAses: device=xx:xx:xx:xx:cd:af, activated ASE id=1, direction=Sink, max_sdu_size=120, cis_id=255, target_latency=3
+-13 14:14:41.580][D][31797] [devices.cc:584]ConfigureAses: device=xx:xx:xx:xx:cd:af, activated ASE id=2, direction=Sink, max_sdu_size=120, cis_id=255, target_latency=3
+-13 14:14:41.580][I][31797] [device_groups.h:430]SetTargetState: group_id: 1 target state: IDLE (0x00), new target state: STREAMING (0x04), in_transition_ false
+-13 14:14:41.799][W][31797] [state_machine.cc:1929]ProcessHciNotifCisEstablished: CIS established status:0
+-13 14:14:41.986][W][31797] [state_machine.cc:1929]ProcessHciNotifCisEstablished: CIS established status:0
