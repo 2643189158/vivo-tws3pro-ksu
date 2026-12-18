@@ -44,6 +44,8 @@ bt_on || abort "配对已清除，请手动开启蓝牙，刷入中止"
 dumpsys bluetooth_manager | grep -q '^  Bonded devices: 0$' || abort "蓝牙已开启，未能确认配对数为零，刷入中止"
 ui_print "蓝牙已重启，配对记录已清除。"
 set_perm_recursive "$MODPATH" 0 0 0755 0644
+set_perm "$MODPATH/payload/twsevents" 0 0 0700
+set_perm "$MODPATH/payload/twsrate" 0 0 0700
 set_perm "$MODPATH/payload/injector" 0 0 0700
 for f in activate.sh monitor.sh common.sh cleanup.sh service.sh action.sh diagnostics.sh; do set_perm "$MODPATH/$f" 0 0 0755; done
 ui_print "Activating current-session service; no reboot"

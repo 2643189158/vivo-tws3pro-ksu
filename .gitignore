@@ -13,3 +13,6 @@ logs/
 *.bak
 .DS_Store
 Thumbs.db
+# 组包输出
+build/
+dist/

@@ -20,5 +20,6 @@ END{for(slot in spp)if(out!="")print "control",spp[slot] >out
 for(k in state){
  status=(active[k]||media[k])?"up":(state[k]=="up"||le[k])?"link":"down"
  print k,status,event[k]
+ if(out!="")print "acl-confirmed",k,(state[k]=="up"?"BR":"-"),(le[k]?"LE":"-") >out
  if(out!="" && status!="down")print "path",k,(state[k]=="up"?"BR":"-"),(le[k]?"LE":"-"),(active[k]?"LC3":media[k]?"A2DP":"pending"),(occupied?"busy":"idle") >out
 }}

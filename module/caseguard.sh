@@ -48,9 +48,7 @@ if [ "$1" = start ] && [ "$(cat case.pid 2>/dev/null || true)" = "$pid" ] && [ -
 if [ "$1" = status ]; then
  if [ -s case.pid ] && [ "$(cat case.pid)" = "$pid" ];then
   echo 'ok|关盒保护|已加载 · 仅处理目标耳机的 LE 断开'
-  if pidof com.oplus.wirelesssettings >/dev/null && [ -s /data/user_de/0/com.oplus.wirelesssettings/cache/vivotws-ksu/case-auto ];then
-   echo 'info|开盖回连|蓝牙设置进程运行中 · 等待耳机连接信号'
-  else echo 'info|开盖回连|检测到耳机链路后自动唤起监听';fi
+  echo 'info|开盖回连|由系统处理 · 模块不唤醒设置或更改离线策略'
  else echo 'info|关盒保护|本次蓝牙进程未启用';fi
  exit 0
 fi

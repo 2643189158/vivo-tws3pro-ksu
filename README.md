@@ -2,7 +2,7 @@
 
 在跑 ColorOS 17 的一加等机型上，把 vivo / iQOO TWS 耳机重新接回 OriginOS 那套耳机控制面板：降噪切换、手势、电量、测温、连接动画，以及 LE Audio / LC3 的调试入口。
 
-当前版本 **v0.2.33-test**（versionCode 45），是一个 KernelSU 模块，安装即生效，不需要整机重启。
+当前版本 **v0.2.70-test**（versionCode 87），是一个 KernelSU 模块，安装即生效，不需要整机重启。
 
 ```
 机型   一加 13（PJZ110）
@@ -74,6 +74,14 @@ module/
 ├── cleanup.sh           清理自身缓存
 ├── webroot/             WebUI（index.html + app.js）
 └── licenses/            第三方组件许可原文
+
+src/
+├── java/org/local/vivotws/ksu/   注入运行时（12 个类：HookRuntime、AudioRoute、
+│                                 VolumeSync、LeDiscovery、LeReconnect、LiveServices 等）
+├── popup/local/vivo/connection/  连接动画与 LE 探测 Activity
+└── native/                       ART 符号解析与 hook 引擎、twsrate
+
+tools/pack.py                     组包脚本（module/ + payload → 可刷入 zip）
 ```
 
 音频适配的边界很清楚：不替换一加原生 Bluetooth APK、蓝牙/音频 HAL、APEX、DSP 固件，也不改系统全局蓝牙配置。TWS 3 Pro 标称的 55 ms 延迟取决于手机侧适配，BLE / GATT 能连上不等于达到这个指标。
@@ -96,7 +104,23 @@ module/payload/
 └── initial.preferences_pb
 ```
 
-然后从 `module/` 目录打包成 zip（注意保留 LF 换行，脚本用 `/system/bin/sh` 执行），结构即 zip 根目录下的 `module.prop` + 脚本 + `webroot/` + `payload/`。
+然后把 `src/java` 编成注入 dex（JDK 17 + build-tools d8）：
+
+```powershell
+$sdk = "C:\path\to\android-build-env"
+& "$sdk\jdk-17.0.20.1+1\bin\javac.exe" -encoding UTF-8 --release 11 `
+  -cp "$sdk\android-sdk\platforms\android-37.0\android.jar;api.jar" -d route-classes `
+  src/java/org/local/vivotws/ksu/*.java
+& "$sdk\android-sdk\build-tools\36.0.0\d8.bat" --lib "$sdk\android-sdk\platforms\android-37.0\android.jar" `
+  --min-api 31 --output route-dex api.jar route-classes/org/local/vivotws/ksu/*.class
+Copy-Item route-dex\classes.dex module\payload\bootstrap.dex
+```
+
+最后组包（版本号从 `module/module.prop` 读取）：
+
+```powershell
+python tools\pack.py --pair-reset pair-reset.dex --out build
+```
 
 ## 文档
 
@@ -106,6 +130,7 @@ module/payload/
 - [GAIA 与 dcpkg 设备协议](docs/设备协议/GAIA与dcpkg设备协议.md) —— 电量、降噪、手势、测温这些功能在帧级别怎么走，设备定义包的结构与版本演进，以及哪些查询设备根本不回包。
 - [LEA 与 LC3 实测](docs/音频链路/LEA与LC3实测.md) —— LE Audio / LC3 各阶段实测到哪一步、码率与延迟的口径，以及与 aptX Adaptive 的对照。
 - [版本演进与界面迭代](docs/版本记录/版本演进与界面迭代.md) —— 两条发布线的逐版本差异、耳机面板入口与连接动画的实现取舍。
+- [当前状态快照 v0.2.70](docs/版本记录/当前状态-v0.2.70.md) —— 这一版对应哪份产物、相对 v0.2.33 的包内字节差异、源码规模，以及 VCS 音量这条未结的问题。
 - [vivo 双链路移植逆向成果](docs/逆向/vivo双链路移植-逆向成果.md) —— vivo / iQOO 侧 BR 与 LE 双链路的机制逆向、ColorOS 差异对照、各 codec 传输实现、私有 SPP 协议与 hook 点。
 
 逆向报告末尾「证据位置」里的 `vivo_port_research/…` 目录与 `ColorOS-BR-EDR与LE-Audio双链路共存-研究结论.md` 属于原始取证目录与文件，未随本仓库分发（体积大且含反编译产物），文中只保留路径与结论。
@@ -115,6 +140,7 @@ module/payload/
 - 只覆盖 arm64-v8a / SDK 37 的组合，换机型或跨大版本 OTA 都没保证。
 - vivo 官方 App 与 GAIA 桥同时占用控制通道可能让请求超时，不建议同时开。
 - 少数查询（抗风噪、游戏低延迟、耳机专有编码）设备无状态回包，界面只能给只读提示。
+- 音量同步还没打通：`VolumeSync` 按 0x1844（SIG 上是 VOCS）取服务再找 0x2B7D，而 0x2B7D 挂在 VCS 0x1843 上，实测日志里只有"发起"没有 `VCS actual=`，所以手机音量能调、耳机侧可能不跟随。细节见 [当前状态快照](docs/版本记录/当前状态-v0.2.70.md)。
 - 刷入会清空全部蓝牙配对，这是为了避开旧的配对缓存，属于有意设计。
 
 ## 第三方组件
